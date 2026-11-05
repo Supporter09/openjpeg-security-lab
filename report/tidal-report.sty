@@ -1,0 +1,72 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tidal-report}[2026/11/05 v0.1.1 Tidal academic reports]
+\newif\iftidalfinal
+\DeclareOption{progress}{\tidalfinalfalse}
+\DeclareOption{final}{\tidalfinaltrue}
+\DeclareOption*{\PackageError{tidal-report}{Unknown option \CurrentOption}{Use progress or final.}}
+\ExecuteOptions{progress}\ProcessOptions\relax
+\RequirePackage{iftex}
+\RequirePackage{amsmath}
+\ifPDFTeX
+  \RequirePackage[T1]{fontenc}
+  \RequirePackage[utf8]{inputenc}
+  \RequirePackage{libertinus}
+\else
+  \RequirePackage{fontspec}
+  \RequirePackage{unicode-math}
+  \IfFontExistsTF{Libertinus Serif}{\setmainfont{Libertinus Serif}}{
+    \setmainfont{LibertinusSerif-Regular.otf}[Path=fonts/,
+      BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,
+      BoldItalicFont=LibertinusSerif-BoldItalic.otf]}
+  \IfFontExistsTF{Libertinus Math}{\setmathfont{Libertinus Math}}{\setmathfont{LibertinusMath-Regular.otf}[Path=fonts/]}
+  \setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase,ItalicFont=lmmono10-italic.otf,BoldFont=lmmonolt10-bold.otf]
+\fi
+\RequirePackage{microtype,etoolbox}
+\RequirePackage[a4paper,left=27mm,right=27mm,top=25mm,bottom=25mm]{geometry}
+\RequirePackage[table]{xcolor}
+\RequirePackage{array,tabularx,longtable}
+\RequirePackage{graphicx,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\RequirePackage{setspace,titlesec,caption}
+\RequirePackage{tcolorbox}
+\tcbuselibrary{breakable}
+\RequirePackage[numbers,sort&compress]{natbib}
+\RequirePackage[hidelinks]{hyperref}
+\definecolor{TidalInk}{HTML}{182A37}
+\definecolor{TidalBlue}{HTML}{315F86}
+\definecolor{TidalPale}{HTML}{EFF5FA}
+\definecolor{TidalHeader}{HTML}{EAF2F8}
+\definecolor{TidalBorder}{HTML}{CBD8E2}
+\color{TidalInk}
+\setstretch{1.2}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\setlength{\arrayrulewidth}{0.35pt}
+\setlength{\tabcolsep}{7pt}
+\renewcommand{\arraystretch}{1.35}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.3em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1em}{0.35em}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=7pt}
+\captionsetup[table]{position=top}
+\pagestyle{plain}
+\newcommand{\ReportTitle}[3]{%
+  \begin{center}{\LARGE\bfseries #1\par}\vspace{0.65em}%
+  {\normalsize #2\par}\vspace{0.4em}{\small #3\par}\end{center}\vspace{0.8em}}
+\newcommand{\TableHead}{\rowcolor{TidalHeader}}
+\newcommand{\TableNote}[1]{\par\vspace{0.4em}\noindent{\footnotesize\textit{Note.} #1}\par}
+\newenvironment{researchnote}[1]{%
+  \begin{tcolorbox}[breakable,colback=TidalPale,colframe=TidalBorder,boxrule=0.45pt,
+  arc=1.5pt,left=9pt,right=9pt,top=8pt,bottom=8pt,before skip=10pt,after skip=10pt]
+  {\bfseries\color{TidalBlue}#1\par}\smallskip\noindent\ignorespaces
+}{\end{tcolorbox}}
+\tikzset{tidal node/.style={draw=TidalBorder,fill=TidalPale,rounded corners=1.5pt,
+  align=center,inner sep=7pt,font=\small},tidal arrow/.style={-{Latex[length=2mm]},draw=TidalBlue}}
+\iftidalfinal\hypersetup{pdfsubject={Final technical report}}
+\else\hypersetup{pdfsubject={Research progress report}}\fi
+\AtBeginEnvironment{thebibliography}{\raggedright}
+% Prefer descriptive labels over parenthesized bare URLs in prose.
+\newcommand{\ReportLink}[2]{\href{#1}{#2}}
+\endinput

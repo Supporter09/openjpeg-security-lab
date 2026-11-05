@@ -1,0 +1,22 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tidal-code}[2026/11/05 v0.1.0 Tidal code components]
+% Project-local extension to tidal-report v0.1.0; no shell escape required.
+\RequirePackage{tidal-report}
+\RequirePackage{listings}
+\tcbuselibrary{listings,breakable,skins}
+\lstdefinestyle{tidal}{
+ basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,
+ breaklines=true,breakatwhitespace=false,showstringspaces=false,
+ tabsize=2,upquote=true,numbers=none,xleftmargin=1.2em,numbersep=5pt,numberstyle=\tiny,
+ keywordstyle=\bfseries\color{TidalBlue},
+ commentstyle=\itshape\color{TidalBlue},stringstyle=\color{TidalInk},
+ aboveskip=0pt,belowskip=0pt}
+\tcbset{tidal listing/.style={enhanced,breakable,listing only,
+ colback=TidalPale,colframe=TidalBorder,colbacktitle=TidalPale,
+ coltitle=TidalBlue,fonttitle=\small\bfseries,boxrule=0.35pt,
+ arc=1.5pt,left=8pt,right=8pt,top=7pt,bottom=7pt,
+ before skip=9pt,after skip=9pt,listing options={style=tidal}}}
+\newtcblisting{ReportCommand}[1]{tidal listing,title={#1},listing options={style=tidal,language=bash}}
+\newtcblisting{ReportOutput}[1]{tidal listing,title={#1}}
+\newtcblisting{ReportCode}[2][]{tidal listing,title={#2},listing options={style=tidal,#1}}
+\endinput

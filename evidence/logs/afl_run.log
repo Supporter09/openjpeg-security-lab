@@ -1,0 +1,391 @@
+[1;92m[+] [0mLoaded environment variable AFL_SKIP_CPUFREQ with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_NO_AFFINITY with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_NO_UI with value 1[0m
+[0;36mafl-fuzz++4.00c[0m based on afl by Michal Zalewski and a large online community
+[1;92m[+] [0mafl++ is maintained by Marc "van Hauser" Heuse, Heiko "hexcoder" Eißfeldt, Andrea Fioraldi and Dominik Maier[0m
+[1;92m[+] [0mafl++ is open source, get it at https://github.com/AFLplusplus/AFLplusplus[0m
+[1;92m[+] [0mNOTE: This is v3.x which changes defaults and behaviours - see README.md[0m
+[1;92m[+] [0mNo -M/-S set, autoconfiguring for "-S default"[0m
+[1;94m[*] [0mGetting to work...[0m
+[1;92m[+] [0mUsing exponential power schedule (FAST)[0m
+[1;92m[+] [0mEnabled testcache with 50 MB[0m
+[1;94m[*] [0mChecking core_pattern...[0m
+[1;92m[+] [0mDisabling the UI because AFL_NO_UI is set.[0m
+[1;92m[+] [0mYou have 10 CPU cores and 1 runnable tasks (utilization: 10%).[0m
+[1;92m[+] [0mTry parallel jobs - see docs/parallel_fuzzing.md.[0m
+[1;94m[*] [0mSetting up output directories...[0m
+[1;92m[+] [0mOutput directory exists, will attempt session resume.[0m
+[1;94m[*] [0mDeleting old session data...[0m
+[1;92m[+] [0mOutput dir cleanup successful.[0m
+[1;93m[!] [1;97mWARNING: [0mNot binding to a CPU core (AFL_NO_AFFINITY set).[0m
+[1;94m[*] [0mScanning '/workspace/corpus/afl_findings/default/_resume'...[0m
+[1;92m[+] [0mLoaded a total of 168 seeds.[0m
+[1;94m[*] [0mCreating hard links for all input files...[0m
+[1;94m[*] [0mValidating target binary...[0m
+[1;94m[*] [0mSpinning up the fork server...[0m
+[1;92m[+] [0mAll right - fork server is up.[0m
+[1;94m[*] [0mTarget map size: 16481[0m
+[1;94m[*] [0mNo auto-generated dictionary tokens to reuse.[0m
+[1;94m[*] [0mLoading extra dictionary from '/workspace/corpus/jp2.dict' (level 0)...[0m
+[1;94m[*] [0mLoaded 38 extra tokens, size range 2 B to 4 B.[0m
+[1;92m[+] [0mLoaded a total of 38 extras.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000000,time:0,execs:0,orig:id:000167,src:000001,time:176065,execs:2665,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 101702 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000001,time:0,execs:0,orig:id:000166,src:000001,time:175189,execs:2656,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 99123 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000002,time:0,execs:0,orig:id:000165,src:000001,time:174473,execs:2647,op:havoc,rep:8'...[0m
+[1;90m    len = 150629, map size = 2314, exec speed = 78617 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000003,time:0,execs:0,orig:id:000164,src:000001,time:173780,execs:2638,op:havoc,rep:4'...[0m
+[1;90m    len = 150638, map size = 2318, exec speed = 77972 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000004,time:0,execs:0,orig:id:000163,src:000001,time:173108,execs:2629,op:havoc,rep:4'...[0m
+[1;90m    len = 150647, map size = 2324, exec speed = 78711 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000005,time:0,execs:0,orig:id:000162,src:000001,time:172259,execs:2620,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 117483 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000006,time:0,execs:0,orig:id:000161,src:000001,time:171705,execs:2611,op:havoc,rep:8'...[0m
+[1;90m    len = 150647, map size = 2321, exec speed = 57073 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000007,time:0,execs:0,orig:id:000160,src:000001,time:171222,execs:2602,op:havoc,rep:8'...[0m
+[1;90m    len = 150595, map size = 2230, exec speed = 56900 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000008,time:0,execs:0,orig:id:000159,src:000001,time:171080,execs:2593,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150625, map size = 221, exec speed = 11522 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000009,time:0,execs:0,orig:id:000158,src:000001,time:170466,execs:2584,op:havoc,rep:8'...[0m
+[1;90m    len = 150597, map size = 2316, exec speed = 76813 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000010,time:0,execs:0,orig:id:000157,src:000001,time:169808,execs:2575,op:havoc,rep:16'...[0m
+[1;90m    len = 150615, map size = 2280, exec speed = 75019 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000011,time:0,execs:0,orig:id:000156,src:000001,time:169290,execs:2566,op:havoc,rep:8'...[0m
+[1;90m    len = 150597, map size = 2230, exec speed = 54808 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000012,time:0,execs:0,orig:id:000155,src:000001,time:168464,execs:2557,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150619, map size = 2381, exec speed = 98121 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000013,time:0,execs:0,orig:id:000154,src:000001,time:167598,execs:2548,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 96996 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000014,time:0,execs:0,orig:id:000153,src:000001,time:166733,execs:2539,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98021 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000015,time:0,execs:0,orig:id:000152,src:000001,time:165848,execs:2530,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 97950 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000016,time:0,execs:0,orig:id:000151,src:000001,time:164946,execs:2521,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 97209 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000017,time:0,execs:0,orig:id:000150,src:000001,time:164082,execs:2512,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2333, exec speed = 98274 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000018,time:0,execs:0,orig:id:000149,src:000001,time:163387,execs:2503,op:havoc,rep:2'...[0m
+[1;90m    len = 150589, map size = 2321, exec speed = 75879 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000019,time:0,execs:0,orig:id:000148,src:000001,time:162528,execs:2494,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2339, exec speed = 97036 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000020,time:0,execs:0,orig:id:000147,src:000001,time:161988,execs:2485,op:havoc,rep:2'...[0m
+[1;90m    len = 150607, map size = 2314, exec speed = 55188 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000021,time:0,execs:0,orig:id:000146,src:000001,time:161506,execs:2476,op:havoc,rep:16'...[0m
+[1;90m    len = 150637, map size = 2242, exec speed = 55335 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000022,time:0,execs:0,orig:id:000145,src:000001,time:160855,execs:2467,op:havoc,rep:8'...[0m
+[1;90m    len = 150599, map size = 2321, exec speed = 75898 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000023,time:0,execs:0,orig:id:000144,src:000001,time:160013,execs:2458,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97934 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000024,time:0,execs:0,orig:id:000143,src:000001,time:159139,execs:2449,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 97064 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000025,time:0,execs:0,orig:id:000142,src:000001,time:158279,execs:2440,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2369, exec speed = 98208 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000026,time:0,execs:0,orig:id:000141,src:000001,time:157750,execs:2431,op:havoc,rep:16'...[0m
+[1;90m    len = 150590, map size = 2314, exec speed = 56181 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000027,time:0,execs:0,orig:id:000140,src:000001,time:157100,execs:2422,op:havoc,rep:8'...[0m
+[1;90m    len = 150591, map size = 2324, exec speed = 75014 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000028,time:0,execs:0,orig:id:000139,src:000001,time:156597,execs:2413,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150678, map size = 2252, exec speed = 53967 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000029,time:0,execs:0,orig:id:000138,src:000001,time:156109,execs:2404,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150563, map size = 2261, exec speed = 54260 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000030,time:0,execs:0,orig:id:000137,src:000001,time:155285,execs:2395,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 96603 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000031,time:0,execs:0,orig:id:000136,src:000001,time:154596,execs:2386,op:havoc,rep:2'...[0m
+[1;90m    len = 150604, map size = 2321, exec speed = 74620 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000032,time:0,execs:0,orig:id:000135,src:000001,time:153913,execs:2377,op:havoc,rep:16'...[0m
+[1;90m    len = 150626, map size = 2323, exec speed = 76771 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000033,time:0,execs:0,orig:id:000134,src:000001,time:153445,execs:2368,op:havoc,rep:16'...[0m
+[1;90m    len = 150598, map size = 2271, exec speed = 50660 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000034,time:0,execs:0,orig:id:000133,src:000001,time:152800,execs:2359,op:havoc,rep:2'...[0m
+[1;90m    len = 150596, map size = 2324, exec speed = 76508 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000035,time:0,execs:0,orig:id:000132,src:000001,time:152369,execs:2350,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150576, map size = 2140, exec speed = 45811 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000036,time:0,execs:0,orig:id:000131,src:000001,time:151717,execs:2341,op:havoc,rep:4'...[0m
+[1;90m    len = 150621, map size = 2326, exec speed = 77042 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000037,time:0,execs:0,orig:id:000130,src:000001,time:150870,execs:2332,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2332, exec speed = 99753 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000038,time:0,execs:0,orig:id:000129,src:000001,time:150003,execs:2323,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 98287 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000039,time:0,execs:0,orig:id:000128,src:000001,time:149124,execs:2314,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98788 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000040,time:0,execs:0,orig:id:000127,src:000001,time:148263,execs:2305,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 98163 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000041,time:0,execs:0,orig:id:000126,src:000001,time:147399,execs:2296,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97500 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000042,time:0,execs:0,orig:id:000125,src:000001,time:146700,execs:2287,op:havoc,rep:4'...[0m
+[1;90m    len = 150644, map size = 2323, exec speed = 77114 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000043,time:0,execs:0,orig:id:000124,src:000001,time:146025,execs:2278,op:havoc,rep:2'...[0m
+[1;90m    len = 150631, map size = 2294, exec speed = 74924 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000044,time:0,execs:0,orig:id:000123,src:000001,time:145496,execs:2269,op:havoc,rep:16'...[0m
+[1;90m    len = 150612, map size = 2328, exec speed = 57350 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000045,time:0,execs:0,orig:id:000122,src:000001,time:144666,execs:2260,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 99226 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000046,time:0,execs:0,orig:id:000121,src:000001,time:143799,execs:2251,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 96954 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000047,time:0,execs:0,orig:id:000120,src:000001,time:143271,execs:2242,op:havoc,rep:4'...[0m
+[1;90m    len = 150649, map size = 2254, exec speed = 54975 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000048,time:0,execs:0,orig:id:000119,src:000001,time:142435,execs:2233,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97970 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000049,time:0,execs:0,orig:id:000118,src:000001,time:141554,execs:2224,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2340, exec speed = 97105 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000050,time:0,execs:0,orig:id:000117,src:000001,time:140855,execs:2215,op:havoc,rep:4'...[0m
+[1;90m    len = 150616, map size = 2313, exec speed = 75034 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000051,time:0,execs:0,orig:id:000116,src:000001,time:140002,execs:2206,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98035 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000052,time:0,execs:0,orig:id:000115,src:000001,time:139473,execs:2197,op:havoc,rep:8'...[0m
+[1;90m    len = 150632, map size = 2253, exec speed = 55932 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000053,time:0,execs:0,orig:id:000114,src:000001,time:138810,execs:2188,op:havoc,rep:8'...[0m
+[1;90m    len = 150610, map size = 2307, exec speed = 77890 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000054,time:0,execs:0,orig:id:000113,src:000001,time:138406,execs:2179,op:havoc,rep:8'...[0m
+[1;90m    len = 150612, map size = 1589, exec speed = 44397 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000055,time:0,execs:0,orig:id:000112,src:000001,time:137762,execs:2170,op:havoc,rep:8'...[0m
+[1;90m    len = 150612, map size = 2325, exec speed = 76974 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000056,time:0,execs:0,orig:id:000111,src:000001,time:137324,execs:2161,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150694, map size = 2134, exec speed = 45001 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000057,time:0,execs:0,orig:id:000110,src:000001,time:136670,execs:2152,op:havoc,rep:8'...[0m
+[1;90m    len = 150658, map size = 2320, exec speed = 78545 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000058,time:0,execs:0,orig:id:000109,src:000001,time:135988,execs:2143,op:havoc,rep:4'...[0m
+[1;90m    len = 150637, map size = 2317, exec speed = 77519 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000059,time:0,execs:0,orig:id:000108,src:000001,time:135127,execs:2134,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2340, exec speed = 98276 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000060,time:0,execs:0,orig:id:000107,src:000001,time:134267,execs:2125,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 97837 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000061,time:0,execs:0,orig:id:000106,src:000001,time:133571,execs:2116,op:havoc,rep:16'...[0m
+[1;90m    len = 150626, map size = 2324, exec speed = 76242 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000062,time:0,execs:0,orig:id:000105,src:000001,time:133095,execs:2107,op:havoc,rep:8'...[0m
+[1;90m    len = 150637, map size = 2307, exec speed = 51097 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000063,time:0,execs:0,orig:id:000104,src:000001,time:132272,execs:2098,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98059 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000064,time:0,execs:0,orig:id:000103,src:000001,time:131390,execs:2089,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98749 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000065,time:0,execs:0,orig:id:000102,src:000001,time:130679,execs:2080,op:havoc,rep:8'...[0m
+[1;90m    len = 150624, map size = 2313, exec speed = 77905 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000066,time:0,execs:0,orig:id:000101,src:000001,time:129992,execs:2071,op:havoc,rep:8'...[0m
+[1;90m    len = 150602, map size = 2313, exec speed = 77473 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000067,time:0,execs:0,orig:id:000100,src:000001,time:129473,execs:2062,op:havoc,rep:4'...[0m
+[1;90m    len = 150624, map size = 2323, exec speed = 57491 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000068,time:0,execs:0,orig:id:000099,src:000001,time:128636,execs:2053,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98078 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000069,time:0,execs:0,orig:id:000098,src:000001,time:128117,execs:2044,op:havoc,rep:2'...[0m
+[1;90m    len = 150632, map size = 2266, exec speed = 54513 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000070,time:0,execs:0,orig:id:000097,src:000001,time:127461,execs:2035,op:havoc,rep:8'...[0m
+[1;90m    len = 150610, map size = 2316, exec speed = 76893 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000071,time:0,execs:0,orig:id:000096,src:000001,time:126615,execs:2026,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97100 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000072,time:0,execs:0,orig:id:000095,src:000001,time:126092,execs:2017,op:havoc,rep:16'...[0m
+[1;90m    len = 150641, map size = 2224, exec speed = 53582 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000073,time:0,execs:0,orig:id:000094,src:000001,time:125268,execs:2008,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98536 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000074,time:0,execs:0,orig:id:000093,src:000001,time:124721,execs:1999,op:havoc,rep:16'...[0m
+[1;90m    len = 150568, map size = 2334, exec speed = 57834 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000075,time:0,execs:0,orig:id:000092,src:000001,time:123893,execs:1990,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 97572 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000076,time:0,execs:0,orig:id:000091,src:000001,time:123027,execs:1981,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97699 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000077,time:0,execs:0,orig:id:000090,src:000001,time:122155,execs:1972,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98000 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000078,time:0,execs:0,orig:id:000089,src:000001,time:121626,execs:1963,op:havoc,rep:16'...[0m
+[1;90m    len = 150598, map size = 2230, exec speed = 53732 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000079,time:0,execs:0,orig:id:000088,src:000001,time:121138,execs:1954,op:havoc,rep:16'...[0m
+[1;90m    len = 150643, map size = 2242, exec speed = 53622 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000080,time:0,execs:0,orig:id:000087,src:000001,time:120732,execs:1945,op:havoc,rep:16'...[0m
+[1;90m    len = 150558, map size = 2029, exec speed = 44410 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000081,time:0,execs:0,orig:id:000086,src:000001,time:119910,execs:1936,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 98445 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000082,time:0,execs:0,orig:id:000085,src:000001,time:119036,execs:1927,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98911 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000083,time:0,execs:0,orig:id:000084,src:000001,time:118165,execs:1918,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2371, exec speed = 98640 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000084,time:0,execs:0,orig:id:000083,src:000001,time:117297,execs:1909,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2370, exec speed = 97017 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000085,time:0,execs:0,orig:id:000082,src:000001,time:116808,execs:1900,op:havoc,rep:8'...[0m
+[1;90m    len = 150699, map size = 2267, exec speed = 49724 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000086,time:0,execs:0,orig:id:000081,src:000001,time:116159,execs:1891,op:havoc,rep:4'...[0m
+[1;90m    len = 150638, map size = 2323, exec speed = 76136 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000087,time:0,execs:0,orig:id:000080,src:000001,time:115307,execs:1882,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 98454 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000088,time:0,execs:0,orig:id:000079,src:000001,time:114602,execs:1873,op:havoc,rep:8'...[0m
+[1;90m    len = 150628, map size = 2309, exec speed = 76521 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000089,time:0,execs:0,orig:id:000078,src:000001,time:113913,execs:1864,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150605, map size = 2332, exec speed = 77235 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000090,time:0,execs:0,orig:id:000077,src:000001,time:113397,execs:1855,op:havoc,rep:2'...[0m
+[1;90m    len = 150648, map size = 2305, exec speed = 56244 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000091,time:0,execs:0,orig:id:000076,src:000001,time:112574,execs:1846,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2336, exec speed = 99372 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000092,time:0,execs:0,orig:id:000075,src:000001,time:111889,execs:1837,op:havoc,rep:8'...[0m
+[1;90m    len = 150636, map size = 2319, exec speed = 74922 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000093,time:0,execs:0,orig:id:000074,src:000001,time:111035,execs:1828,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 98272 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000094,time:0,execs:0,orig:id:000073,src:000001,time:110328,execs:1819,op:havoc,rep:8'...[0m
+[1;90m    len = 150643, map size = 2322, exec speed = 76145 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000095,time:0,execs:0,orig:id:000072,src:000001,time:109481,execs:1810,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2336, exec speed = 99714 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000096,time:0,execs:0,orig:id:000071,src:000001,time:108602,execs:1801,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2367, exec speed = 99091 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000097,time:0,execs:0,orig:id:000070,src:000001,time:107730,execs:1792,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2336, exec speed = 97711 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000098,time:0,execs:0,orig:id:000069,src:000001,time:106866,execs:1783,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 99106 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000099,time:0,execs:0,orig:id:000068,src:000001,time:106588,execs:1774,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150619, map size = 626, exec speed = 23006 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000100,time:0,execs:0,orig:id:000067,src:000001,time:105785,execs:1765,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2343, exec speed = 97324 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000101,time:0,execs:0,orig:id:000066,src:000001,time:105226,execs:1756,op:havoc,rep:16'...[0m
+[1;90m    len = 150659, map size = 2258, exec speed = 54757 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000102,time:0,execs:0,orig:id:000065,src:000001,time:104384,execs:1747,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2353, exec speed = 98573 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000103,time:0,execs:0,orig:id:000064,src:000001,time:103954,execs:1738,op:havoc,rep:16'...[0m
+[1;90m    len = 150603, map size = 1636, exec speed = 42342 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000104,time:0,execs:0,orig:id:000063,src:000001,time:103312,execs:1729,op:havoc,rep:8'...[0m
+[1;90m    len = 150592, map size = 2312, exec speed = 75417 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000105,time:0,execs:0,orig:id:000062,src:000001,time:102643,execs:1720,op:havoc,rep:8'...[0m
+[1;90m    len = 150642, map size = 2315, exec speed = 74525 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000106,time:0,execs:0,orig:id:000061,src:000001,time:101789,execs:1711,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150619, map size = 2336, exec speed = 104692 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000107,time:0,execs:0,orig:id:000060,src:000001,time:100926,execs:1702,op:havoc,rep:16'...[0m
+[1;90m    len = 150619, map size = 2358, exec speed = 100623 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000108,time:0,execs:0,orig:id:000059,src:000001,time:100225,execs:1693,op:havoc,rep:16'...[0m
+[1;90m    len = 150660, map size = 2318, exec speed = 78790 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000109,time:0,execs:0,orig:id:000058,src:000001,time:99818,execs:1684,op:havoc,rep:8'...[0m
+[1;90m    len = 150594, map size = 1591, exec speed = 42775 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000110,time:0,execs:0,orig:id:000057,src:000001,time:99344,execs:1675,op:havoc,rep:4'...[0m
+[1;90m    len = 150625, map size = 2277, exec speed = 59782 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000111,time:0,execs:0,orig:id:000056,src:000001,time:98522,execs:1666,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 98162 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000112,time:0,execs:0,orig:id:000055,src:000001,time:97981,execs:1657,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150640, map size = 2329, exec speed = 57752 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000113,time:0,execs:0,orig:id:000054,src:000001,time:97601,execs:1648,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150676, map size = 1603, exec speed = 41829 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000114,time:0,execs:0,orig:id:000053,src:000001,time:97125,execs:1639,op:havoc,rep:4'...[0m
+[1;90m    len = 150595, map size = 2265, exec speed = 55303 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000115,time:0,execs:0,orig:id:000052,src:000001,time:96640,execs:1630,op:havoc,rep:16'...[0m
+[1;90m    len = 150519, map size = 2312, exec speed = 54539 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000116,time:0,execs:0,orig:id:000051,src:000001,time:95973,execs:1621,op:havoc,rep:4'...[0m
+[1;90m    len = 150628, map size = 2310, exec speed = 78185 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000117,time:0,execs:0,orig:id:000050,src:000001,time:95311,execs:1612,op:havoc,rep:4'...[0m
+[1;90m    len = 150592, map size = 2288, exec speed = 74999 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000118,time:0,execs:0,orig:id:000049,src:000001,time:94906,execs:1603,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150581, map size = 1606, exec speed = 41563 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000119,time:0,execs:0,orig:id:000048,src:000001,time:94249,execs:1594,op:havoc,rep:16'...[0m
+[1;90m    len = 150637, map size = 2310, exec speed = 78278 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000120,time:0,execs:0,orig:id:000047,src:000001,time:93847,execs:1585,op:havoc,rep:16'...[0m
+[1;90m    len = 150625, map size = 1593, exec speed = 41856 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000121,time:0,execs:0,orig:id:000046,src:000001,time:93200,execs:1576,op:havoc,rep:8'...[0m
+[1;90m    len = 150596, map size = 2317, exec speed = 75960 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000122,time:0,execs:0,orig:id:000045,src:000001,time:92539,execs:1567,op:havoc,rep:4'...[0m
+[1;90m    len = 150593, map size = 2289, exec speed = 73618 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000123,time:0,execs:0,orig:id:000044,src:000001,time:91669,execs:1558,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 97843 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000124,time:0,execs:0,orig:id:000043,src:000001,time:90796,execs:1549,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 98031 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000125,time:0,execs:0,orig:id:000042,src:000001,time:89923,execs:1540,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 98892 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000126,time:0,execs:0,orig:id:000041,src:000001,time:89414,execs:1531,op:havoc,rep:16'...[0m
+[1;90m    len = 150631, map size = 2293, exec speed = 50021 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000127,time:0,execs:0,orig:id:000040,src:000001,time:88757,execs:1522,op:havoc,rep:2'...[0m
+[1;90m    len = 150595, map size = 2319, exec speed = 78046 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000128,time:0,execs:0,orig:id:000039,src:000001,time:87904,execs:1513,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 97111 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000129,time:0,execs:0,orig:id:000038,src:000001,time:87320,execs:1504,op:havoc,rep:16'...[0m
+[1;90m    len = 150610, map size = 2330, exec speed = 60279 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000130,time:0,execs:0,orig:id:000037,src:000001,time:86662,execs:1495,op:havoc,rep:16'...[0m
+[1;90m    len = 150605, map size = 2325, exec speed = 76071 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000131,time:0,execs:0,orig:id:000036,src:000001,time:85977,execs:1486,op:havoc,rep:8'...[0m
+[1;90m    len = 150585, map size = 2328, exec speed = 78197 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000132,time:0,execs:0,orig:id:000035,src:000001,time:85123,execs:1477,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 98574 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000133,time:0,execs:0,orig:id:000034,src:000001,time:84426,execs:1468,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150611, map size = 2315, exec speed = 75878 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000134,time:0,execs:0,orig:id:000033,src:000001,time:83759,execs:1459,op:havoc,rep:2'...[0m
+[1;90m    len = 150618, map size = 2327, exec speed = 75669 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000135,time:0,execs:0,orig:id:000032,src:000001,time:83064,execs:1450,op:havoc,rep:16'...[0m
+[1;90m    len = 150610, map size = 2313, exec speed = 78748 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000136,time:0,execs:0,orig:id:000031,src:000001,time:82375,execs:1441,op:havoc,rep:16'...[0m
+[1;90m    len = 150572, map size = 2318, exec speed = 77863 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000137,time:0,execs:0,orig:id:000030,src:000001,time:81522,execs:1432,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 98326 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000138,time:0,execs:0,orig:id:000029,src:000001,time:80979,execs:1423,op:havoc,rep:16'...[0m
+[1;90m    len = 150598, map size = 2281, exec speed = 55747 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000139,time:0,execs:0,orig:id:000028,src:000001,time:80133,execs:1414,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 109109 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000140,time:0,execs:0,orig:id:000027,src:000001,time:79427,execs:1405,op:havoc,rep:8'...[0m
+[1;90m    len = 150610, map size = 2310, exec speed = 126574 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000141,time:0,execs:0,orig:id:000026,src:000001,time:78572,execs:1396,op:havoc,rep:4'...[0m
+[1;90m    len = 150619, map size = 2337, exec speed = 111419 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000142,time:0,execs:0,orig:id:000025,src:000001,time:77861,execs:1387,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150604, map size = 2316, exec speed = 79537 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000143,time:0,execs:0,orig:id:000024,src:000001,time:77014,execs:1378,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 110173 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000144,time:0,execs:0,orig:id:000023,src:000001,time:76313,execs:1369,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150595, map size = 2321, exec speed = 81041 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000145,time:0,execs:0,orig:id:000022,src:000001,time:75472,execs:1360,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2334, exec speed = 110604 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000146,time:0,execs:0,orig:id:000021,src:000001,time:74915,execs:1351,op:havoc,rep:16'...[0m
+[1;90m    len = 150594, map size = 2322, exec speed = 63509 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000147,time:0,execs:0,orig:id:000020,src:000001,time:74428,execs:1342,op:havoc,rep:8'...[0m
+[1;90m    len = 150572, map size = 2281, exec speed = 56888 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000148,time:0,execs:0,orig:id:000019,src:000001,time:73771,execs:1333,op:havoc,rep:4'...[0m
+[1;90m    len = 150631, map size = 2311, exec speed = 78947 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000149,time:0,execs:0,orig:id:000018,src:000001,time:73091,execs:1324,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150627, map size = 2319, exec speed = 76344 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000150,time:0,execs:0,orig:id:000017,src:000001,time:72410,execs:1315,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150631, map size = 2307, exec speed = 77099 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000151,time:0,execs:0,orig:id:000016,src:000001,time:71558,execs:1306,op:havoc,rep:8'...[0m
+[1;90m    len = 150619, map size = 2338, exec speed = 99483 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000152,time:0,execs:0,orig:id:000015,src:000001,time:71034,execs:1297,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150621, map size = 2255, exec speed = 53301 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000153,time:0,execs:0,orig:id:000014,src:000001,time:70625,execs:1288,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150617, map size = 1944, exec speed = 42623 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000154,time:0,execs:0,orig:id:000013,src:000001,time:69981,execs:1279,op:havoc,rep:4'...[0m
+[1;90m    len = 150641, map size = 2317, exec speed = 77041 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000155,time:0,execs:0,orig:id:000012,src:000001,time:69479,execs:1270,op:havoc,rep:8'...[0m
+[1;90m    len = 150591, map size = 2283, exec speed = 55542 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000156,time:0,execs:0,orig:id:000011,src:000001,time:68979,execs:1261,op:havoc,rep:16,+cov'...[0m
+[1;90m    len = 150610, map size = 2341, exec speed = 58865 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000157,time:0,execs:0,orig:id:000010,src:000001,time:68326,execs:1252,op:havoc,rep:4,+cov'...[0m
+[1;90m    len = 150623, map size = 2322, exec speed = 105046 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000158,time:0,execs:0,orig:id:000009,src:000001,time:67814,execs:1243,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150607, map size = 2330, exec speed = 56250 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000159,time:0,execs:0,orig:id:000008,src:000001,time:67158,execs:1234,op:havoc,rep:2'...[0m
+[1;90m    len = 150626, map size = 2329, exec speed = 76399 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000160,time:0,execs:0,orig:id:000007,src:000001,time:66480,execs:1225,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150607, map size = 2333, exec speed = 79389 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000161,time:0,execs:0,orig:id:000006,src:000001,time:65972,execs:1216,op:havoc,rep:2,+cov'...[0m
+[1;90m    len = 150589, map size = 2298, exec speed = 58377 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000162,time:0,execs:0,orig:id:000005,src:000001,time:65142,execs:1207,op:havoc,rep:2'...[0m
+[1;90m    len = 150619, map size = 2333, exec speed = 98637 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000163,time:0,execs:0,orig:id:000004,src:000001,time:64440,execs:1198,op:havoc,rep:8,+cov'...[0m
+[1;90m    len = 150615, map size = 2335, exec speed = 77796 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000164,time:0,execs:0,orig:file3.jp2'...[0m
+[1;90m    len = 242213, map size = 2401, exec speed = 98497 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000165,time:0,execs:0,orig:file4.jp2'...[0m
+[1;90m    len = 220443, map size = 2105, exec speed = 85982 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000166,time:0,execs:0,orig:file8.jp2'...[0m
+[1;90m    len = 150619, map size = 2335, exec speed = 97842 us
+[0m[1;93m[!] [1;97mWARNING: [0mNo new instrumentation output, test case may be useless.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000167,time:0,execs:0,orig:file9.jp2'...[0m
+[1;90m    len = 300208, map size = 2146, exec speed = 101107 us
+[0m[1;92m[+] [0mAll test cases processed.[0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mThe target binary is pretty slow! See docs/perf_tips.md.[0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mSome test cases are huge (293 kB) - see docs/perf_tips.md![0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mSome test cases look useless. Consider using a smaller set.[0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mYou probably have far too many input files! Consider trimming down.[0m
+[1;92m[+] [0mHere are some useful stats:
+
+[1;90m    Test case count : [0m23 favored, 0 variable, 0 ignored, 168 total
+[1;90m       Bitmap range : [0m221 to 2401 bits (average: 2262.32 bits)
+[1;90m        Exec timing : [0m11.5k to 126k us (average: 78.9k us)
+[0m
+[1;94m[*] [0mNo -t option specified, so I'll use an exec timeout of 160 ms.[0m
+[1;92m[+] [0mAll set and ready to roll![0m
+[1;94m[*] [0mEntering queue cycle 1.[0m
+[1;94m[*] [0mFuzzing test case #8 (168 total, 0 crashes saved, perf_score=75, exec_us=11522, hits=0, map=221, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #118 (207 total, 0 crashes saved, perf_score=100, exec_us=41563, hits=0, map=1606, ascii=0)...[0m
+[?25h[1;91m
+
++++ Testing aborted by user +++
+[0m[1;94m[*] [0mStatistics: 469 new corpus items found, 16.65% coverage achieved, 0 crashes saved, 0 timeouts saved, total runtime 0 days, 0 hrs, 3 min, 13 sec[0m
+[1;92m[+] [0mWe're done here. Have a nice day!
+[0m

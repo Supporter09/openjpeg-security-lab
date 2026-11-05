@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.7"/>
+    <errors>
+        <error id="uselessAssignmentPtrArg" severity="warning" msg="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" verbose="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4399" column="7"/>
+        </error>
+        <error id="uselessAssignmentPtrArg" severity="warning" msg="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" verbose="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4440" column="7"/>
+        </error>
+        <error id="uselessAssignmentPtrArg" severity="warning" msg="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" verbose="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="5303" column="7"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;parameters-&gt;max_cs_size&gt;0&apos; is always true" verbose="Condition &apos;parameters-&gt;max_cs_size&gt;0&apos; is always true" cwe="571" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="7895" column="69" info="Condition &apos;parameters-&gt;max_cs_size&gt;0&apos; is always true"/>
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="7876" column="33" info="Assuming that condition &apos;parameters-&gt;max_cs_size&lt;=0&apos; is not redundant"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11436" column="9"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11447" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11448" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11449" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11451" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11455" column="17"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11455" column="17"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11460" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11461" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11581" column="17"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11581" column="17"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11644" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11644" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11645" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11645" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11647" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11652" column="13"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11676" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11676" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11677" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11678" column="5"/>
+        </error>
+        <error id="selfAssignment" severity="warning" msg="Redundant assignment of &apos;cp&apos; to itself." verbose="Redundant assignment of &apos;cp&apos; to itself." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="12615" column="26"/>
+            <symbol>cp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_temp&apos; can be reduced." verbose="The scope of the variable &apos;l_temp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1589" column="16"/>
+            <symbol>l_temp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_temp&apos; can be reduced." verbose="The scope of the variable &apos;l_temp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1606" column="16"/>
+            <symbol>l_temp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_temp&apos; can be reduced." verbose="The scope of the variable &apos;l_temp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1623" column="17"/>
+            <symbol>l_temp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_temp&apos; can be reduced." verbose="The scope of the variable &apos;l_temp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1640" column="17"/>
+            <symbol>l_temp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1753" column="15"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pino&apos; can be reduced." verbose="The scope of the variable &apos;pino&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1813" column="16"/>
+            <symbol>pino</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;tileno&apos; can be reduced." verbose="The scope of the variable &apos;tileno&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1813" column="22"/>
+            <symbol>tileno</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_coc_bytes&apos; can be reduced." verbose="The scope of the variable &apos;l_coc_bytes&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="3476" column="16"/>
+            <symbol>l_coc_bytes</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_qcc_bytes&apos; can be reduced." verbose="The scope of the variable &apos;l_qcc_bytes&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="3476" column="29"/>
+            <symbol>l_qcc_bytes</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_nb_bytes_by_comp&apos; can be reduced." verbose="The scope of the variable &apos;l_nb_bytes_by_comp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6125" column="16"/>
+            <symbol>l_nb_bytes_by_comp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_mct_size&apos; can be reduced." verbose="The scope of the variable &apos;l_mct_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6488" column="29"/>
+            <symbol>l_mct_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_offset_size&apos; can be reduced." verbose="The scope of the variable &apos;l_offset_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6488" column="41"/>
+            <symbol>l_offset_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_offset_data&apos; can be reduced." verbose="The scope of the variable &apos;l_current_offset_data&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6490" column="35"/>
+            <symbol>l_current_offset_data</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_tccp&apos; can be reduced." verbose="The scope of the variable &apos;l_tccp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6491" column="18"/>
+            <symbol>l_tccp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6891" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8589" column="16"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;j&apos; can be reduced." verbose="The scope of the variable &apos;j&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8589" column="19"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_mcc_records_size&apos; can be reduced." verbose="The scope of the variable &apos;l_mcc_records_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9204" column="16"/>
+            <symbol>l_mcc_records_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_mct_records_size&apos; can be reduced." verbose="The scope of the variable &apos;l_mct_records_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9204" column="36"/>
+            <symbol>l_mct_records_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_src_mct_rec&apos; can be reduced." verbose="The scope of the variable &apos;l_src_mct_rec&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9205" column="22"/>
+            <symbol>l_src_mct_rec</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_dest_mct_rec&apos; can be reduced." verbose="The scope of the variable &apos;l_dest_mct_rec&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9205" column="38"/>
+            <symbol>l_dest_mct_rec</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_src_mcc_rec&apos; can be reduced." verbose="The scope of the variable &apos;l_src_mcc_rec&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9206" column="43"/>
+            <symbol>l_src_mcc_rec</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_dest_mcc_rec&apos; can be reduced." verbose="The scope of the variable &apos;l_dest_mcc_rec&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9206" column="59"/>
+            <symbol>l_dest_mcc_rec</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_nb_tiles&apos; can be reduced." verbose="The scope of the variable &apos;l_nb_tiles&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9550" column="16"/>
+            <symbol>l_nb_tiles</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_tile&apos; can be reduced." verbose="The scope of the variable &apos;l_current_tile&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9551" column="17"/>
+            <symbol>l_current_tile</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_data&apos; can be reduced." verbose="The scope of the variable &apos;l_data&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="10119" column="14"/>
+            <symbol>l_data</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_comp_x1&apos; can be reduced." verbose="The scope of the variable &apos;l_comp_x1&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="10432" column="15"/>
+            <symbol>l_comp_x1</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_comp_y1&apos; can be reduced." verbose="The scope of the variable &apos;l_comp_y1&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="10432" column="26"/>
+            <symbol>l_comp_y1</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="10869" column="16"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_mant&apos; can be reduced." verbose="The scope of the variable &apos;l_mant&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11205" column="24"/>
+            <symbol>l_mant</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11504" column="20"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;it_tile&apos; can be reduced." verbose="The scope of the variable &apos;it_tile&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11535" column="27"/>
+            <symbol>it_tile</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;it_tile_part&apos; can be reduced." verbose="The scope of the variable &apos;it_tile_part&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11535" column="36"/>
+            <symbol>it_tile_part</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;bandno&apos; can be reduced." verbose="The scope of the variable &apos;bandno&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="11725" column="19"/>
+            <symbol>bandno</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;it_comp&apos; can be reduced." verbose="The scope of the variable &apos;it_comp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="12552" column="16"/>
+            <symbol>it_comp</symbol>
+        </error>
+        <error id="unsignedLessThanZero" severity="style" msg="Checking if unsigned expression &apos;l_current_poc_nb&apos; is less than zero." verbose="The unsigned expression &apos;l_current_poc_nb&apos; will never be negative so it is either pointless or an error to check if it is." cwe="570" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="3557" column="27" info="Unsigned less than zero"/>
+            <symbol>l_current_poc_nb</symbol>
+        </error>
+        <error id="unsignedLessThanZero" severity="style" msg="Checking if unsigned expression &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&apos; is less than zero." verbose="The unsigned expression &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&apos; will never be negative so it is either pointless or an error to check if it is." cwe="570" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8833" column="50" info="Unsigned less than zero"/>
+            <symbol>p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="7662" column="13" info="Shadow variable"/>
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="7242" column="16" info="Shadowed declaration"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="shiftTooManyBitsSigned" severity="portability" msg="Shifting signed 32-bit value by 31 bits is implementation-defined behaviour. See condition at line 8834." verbose="Shifting signed 32-bit value by 31 bits is implementation-defined behaviour. See condition at line 8834." cwe="758" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8840" column="44" info="Shift"/>
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8834" column="54" info="Assuming that condition &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&gt;32&apos; is not redundant"/>
+        </error>
+        <error id="integerOverflowCond" severity="warning" msg="Either the condition &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&gt;32&apos; is redundant or there is signed integer overflow for expression &apos;1&lt;&lt;(p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions-1U)&apos;." verbose="Either the condition &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&gt;32&apos; is redundant or there is signed integer overflow for expression &apos;1&lt;&lt;(p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions-1U)&apos;." cwe="190" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8840" column="44" info="Integer overflow"/>
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8834" column="54" info="Assuming that condition &apos;p_j2k-&gt;m_cp.tcps-&gt;tccps-&gt;numresolutions&gt;32&apos; is not redundant"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_data&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4343" column="5"/>
+            <symbol>l_current_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4399" column="5"/>
+            <symbol>p_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_header_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_header_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4440" column="5"/>
+            <symbol>p_header_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_data&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="5183" column="5"/>
+            <symbol>l_current_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_header_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_header_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="5303" column="5"/>
+            <symbol>p_header_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_rates&apos; is assigned a value that is never used." verbose="Variable &apos;l_rates&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="5331" column="27"/>
+            <symbol>l_rates</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_data&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="6101" column="20"/>
+            <symbol>l_current_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_marker_handler&apos; is assigned a value that is never used." verbose="Variable &apos;l_marker_handler&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8978" column="62"/>
+            <symbol>l_marker_handler</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_tccp&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_tccp&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9200" column="32"/>
+            <symbol>l_current_tccp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_tile&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_tile&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="9551" column="32"/>
+            <symbol>l_current_tile</symbol>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1728" column="21"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1728" column="21"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="1728" column="21"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4467" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 2) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4467" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 3) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4467" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="4467" column="5"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" file0="target/openjpeg/src/lib/openjp2/j2k.c">
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="8080" column="19" info="Shadow variable"/>
+            <location file="target/openjpeg/src/lib/openjp2/j2k.c" line="7684" column="16" info="Shadowed declaration"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="uselessAssignmentPtrArg" severity="warning" msg="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" verbose="Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?" cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="626" column="8"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;cn&apos; can be reduced." verbose="The scope of the variable &apos;cn&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="1333" column="22"/>
+            <symbol>cn</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;asoc&apos; can be reduced." verbose="The scope of the variable &apos;asoc&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="1333" column="26"/>
+            <symbol>asoc</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_handler&apos; can be reduced." verbose="The scope of the variable &apos;l_current_handler&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="2269" column="38"/>
+            <symbol>l_current_handler</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_data_size&apos; can be reduced." verbose="The scope of the variable &apos;l_current_data_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="2272" column="16"/>
+            <symbol>l_current_data_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_data_size&apos; can be reduced." verbose="The scope of the variable &apos;l_current_data_size&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="2697" column="32"/>
+            <symbol>l_current_data_size</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;l_current_handler&apos; can be reduced." verbose="The scope of the variable &apos;l_current_handler&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="2699" column="38"/>
+            <symbol>l_current_handler</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_image_header_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_image_header_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="626" column="5"/>
+            <symbol>p_image_header_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_ihdr_ptr&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_ihdr_ptr&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="681" column="5"/>
+            <symbol>l_current_ihdr_ptr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_colr_header_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_colr_header_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="1488" column="28"/>
+            <symbol>p_colr_header_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;p_colr_header_data&apos; is assigned a value that is never used." verbose="Variable &apos;p_colr_header_data&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="1548" column="36"/>
+            <symbol>p_colr_header_data</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;l_current_data_size&apos; is assigned a value that is never used." verbose="Variable &apos;l_current_data_size&apos; is assigned a value that is never used." cwe="563" file0="target/openjpeg/src/lib/openjp2/jp2.c">
+            <location file="target/openjpeg/src/lib/openjp2/jp2.c" line="2697" column="52"/>
+            <symbol>l_current_data_size</symbol>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 configurations. Use --force to check all configurations. For more details, use --enable=information." verbose="The checking of the file will be interrupted because there are too many #ifdef configurations. Checking of all #ifdef configurations can be forced by --force command line option or from GUI preferences. However that may increase the checking time. For more details, use --enable=information." cwe="398"/>
+    </errors>
+</results>

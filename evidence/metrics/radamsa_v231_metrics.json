@@ -1,0 +1,9 @@
+{
+  "target": "openjpeg-v2.3.1",
+  "tool": "radamsa",
+  "iterations": 50,
+  "elapsed_seconds": 24,
+  "clean_rejections": 45,
+  "clean_decodes": 5,
+  "asan_violations": 0
+}

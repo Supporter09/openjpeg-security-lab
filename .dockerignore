@@ -1,0 +1,8 @@
+.git
+target
+corpus
+evidence
+report
+*.pdf
+*.docx
+.DS_Store

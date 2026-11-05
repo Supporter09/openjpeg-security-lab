@@ -1,0 +1,8 @@
+{
+  "tool": "radamsa",
+  "iterations": 200,
+  "elapsed_seconds": 92,
+  "clean_rejections": 184,
+  "clean_decodes": 16,
+  "asan_violations": 0
+}

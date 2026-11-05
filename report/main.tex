@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[progress]{tidal-report}
+\usepackage{tidal-code}
+\usepackage{xurl}
+\usetikzlibrary{shapes.geometric,calc}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\ReportPath}[1]{\nolinkurl{#1}}
+\hypersetup{pdftitle={OpenJPEG Security Analysis: Initial Results}}
+
+\begin{document}
+\ReportTitle{OpenJPEG Security Analysis: Initial Results}
+{Threat model, sanitizer baseline and three-tool evaluation}
+{Hanoi University of Science and Technology / SoICT\\
+IT4508E -- Software Security / Project Group / November 2026}
+
+\begin{abstract}
+We evaluate \textbf{OpenJPEG v2.5.4} using static analysis, mutation fuzzing and coverage-guided fuzzing. An Ubuntu 22.04 x86\_64 container provides the test environment. A valid JP2 image decoded successfully, and a malformed input was rejected; neither test produced a reported AddressSanitizer error. Radamsa generated 200 test inputs in 92 seconds with no reported sanitizer violation. AFL++ recorded 10,353 executions in 369 seconds, 469 new queue inputs and no saved crashes or hangs. These results establish an initial testing baseline. Unequal run budgets and seed configurations prevent a direct effectiveness ranking, and the absence of observed crashes does not establish decoder safety.
+\end{abstract}
+
+\section{Target and Threat Model}
+\ReportLink{https://github.com/uclouvain/openjpeg}{\textbf{OpenJPEG}} parses JP2 containers and JPEG 2000 codestreams. We test release \textbf{v2.5.4} through \texttt{opj\_decompress}. The attacker controls the input file; the compiler settings and execution environment are outside the attacker's control. The assets are \textbf{memory confidentiality}, \textbf{process integrity} and \textbf{availability}.
+
+The attack surface spans container box lengths and types, codestream markers, and tile reconstruction (Figure~\ref{fig:arch}). STRIDE guides the analysis of tampering, information disclosure, denial of service and potential privilege escalation. These are \textbf{threat hypotheses}, not confirmed vulnerabilities.
+
+\begin{figure*}[htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+    box/.style={rectangle, draw=TidalBlue, fill=TidalPale, rounded corners, minimum height=1cm, minimum width=2.4cm, align=center, font=\small},
+    parser/.style={rectangle, draw=TidalBlue, fill=TidalHeader, rounded corners, minimum height=1cm, minimum width=2.8cm, align=center, font=\small},
+    tool/.style={rectangle, draw=TidalBlue, fill=TidalPale, rounded corners, minimum height=1cm, minimum width=2.5cm, align=center, font=\small},
+    arrow/.style={-{Latex[length=2.5mm]}, thick, color=TidalBlue}
+]
+    % Attack surface
+    \node[box, fill=TidalHeader, draw=TidalBlue] (input) at (0, 0) {\textbf{Untrusted File Input}\\ \ReportPath{arbitrary .jp2 / .j2k}};
+    \node[box] (cli) at (3.5, 0) {\textbf{CLI Entry Point}\\ \texttt{opj\_decompress.c}};
+    \node[parser] (jp2) at (7.5, 1.2) {\textbf{JP2 Container Parser}\\ \texttt{jp2.c} (Box length, type)};
+    \node[parser] (j2k) at (7.5, -1.2) {\textbf{J2K Codestream Decoder}\\ \texttt{j2k.c} (SIZ, COD, QCD, SOT)};
+    \node[parser, fill=TidalHeader, draw=TidalBlue] (tile) at (12, 0) {\textbf{Wavelet \& Tier-1/2 Reconstruct}\\ \texttt{tcd.c, t1.c, dwt.c}};
+
+    % Tools
+    \node[tool] (cppcheck) at (3.5, 3.2) {\textbf{Tool 1: Cppcheck}\\ Static AST Dataflow};
+    \node[tool] (radamsa) at (0, -3.2) {\textbf{Tool 2: Radamsa}\\ Black-box Mutation};
+    \node[tool] (afl) at (3.5, -3.2) {\textbf{Tool 3: AFL++}\\ Coverage Guided};
+    \node[box, fill=TidalPale, draw=TidalBlue] (asan) at (8, -3.2) {\textbf{Common Instrument}\\ AddressSanitizer (ASan)};
+
+    % Arrows
+    \draw[arrow] (input) -- (cli);
+    \draw[arrow] (cli) |- (jp2);
+    \draw[arrow] (cli) |- (j2k);
+    \draw[arrow] (jp2) -| (tile);
+    \draw[arrow] (j2k) -| (tile);
+
+    \draw[arrow, dashed] (cppcheck) -- (cli);
+    \draw[arrow, dashed] (cppcheck) -| (jp2);
+    \draw[arrow] (radamsa) -- (input);
+    \draw[arrow] (afl) -- (cli);
+    \draw[arrow] (asan) -- (afl);
+\end{tikzpicture}}
+\caption{OpenJPEG input path and analysis tools. Dashed arrows indicate source inspection.}
+\label{fig:arch}
+\end{figure*}
+
+\section{Evaluation Setup}
+All target builds and test campaigns run inside an \textbf{Ubuntu 22.04 x86\_64} Docker environment. The analysis tools serve complementary roles:
+\begin{itemize}
+\item \textbf{Cppcheck 2.7}: inspects C sources in \ReportPath{src/lib/openjp2/} and \ReportPath{src/bin/jp2/}; diagnostics require manual validation.
+\item \textbf{Radamsa 0.8a}: mutates valid seeds and executes an AddressSanitizer/UndefinedBehaviorSanitizer build with \ReportPath{-fsanitize=address,undefined -g -O1}.
+\item \textbf{AFL++ 4.00c}: uses coverage feedback, compact seeds in \ReportPath{corpus/afl_seeds} and a JPEG 2000 dictionary in \ReportPath{corpus/jp2.dict}. AddressSanitizer is enabled in its build.
+\end{itemize}
+AddressSanitizer detects memory errors during execution~\cite{asan}; AFL++ uses feedback to retain inputs that exercise new paths~\cite{aflpp}. Different budgets and seeds make these campaigns descriptive baselines.
+
+\section{Results}
+\subsection{Decoder Baseline}
+The verification script \ReportPath{scripts/03_verify_milestone1.sh} checks one valid and one malformed input with leak detection enabled.
+
+\textbf{Valid input.} The 300,208-byte \texttt{file9.jp2} decoded with \textbf{exit code 0} in \textbf{272 ms}. Its saved log contains no reported sanitizer error.
+\begin{ReportCommand}{Valid-input invocation (from the project root)}
+target/build-asan/bin/opj_decompress \
+  -i corpus/seeds/file9.jp2 -o /tmp/test_valid_output.pgm
+\end{ReportCommand}
+
+\textbf{Malformed input.} A 24-byte truncated file with a four-byte overwrite of \texttt{0x7F000000} at offset 16 returned \textbf{exit code 1}, without a reported sanitizer error. The output shows rejection of the second-box type; it does not demonstrate traversal of the oversized-length handling path.
+\begin{ReportOutput}{Malformed-input rejection (saved output)}
+ERROR -> opj_decompress: failed to read the header
+[ERROR] Malformed JP2 file format: second box must be file type box
+\end{ReportOutput}
+Input SHA-256 values and exit codes remain in \ReportPath{evidence/metrics/milestone1_summary.json}; raw outputs are in \ReportPath{evidence/asan/}. These observations apply to the two tested files only.
+
+\subsection{Initial Tool Campaigns}
+Table~\ref{tab:results} summarizes the recorded dynamic campaigns. Radamsa produced \textbf{184 clean rejections} and \textbf{16 successful decodes}. AFL++ recorded \textbf{2,744 edges}, \textbf{16.65\% bitmap coverage} and \textbf{100\% stability}. Bitmap coverage is an instrumentation-specific metric, not the percentage of all source code tested.
+
+\clearpage
+\begin{table}[htbp]
+\centering
+\caption{Recorded fuzzing campaigns; budgets and seeds are not matched.}
+\label{tab:results}
+\small
+\begin{tabularx}{\linewidth}{|Y|Y|Y|}
+\hline\TableHead
+\textbf{Metric} & \textbf{Radamsa 0.8a} & \textbf{AFL++ 4.00c} \\
+\hline
+Elapsed time & 92 s & 369 s \\
+\hline
+Test count & 200 inputs & 10,353 executions \\
+\hline
+Throughput & 2.17 inputs/s* & 28.01 executions/s \\
+\hline
+Reported failures & 0 sanitizer violations & 0 saved crashes; 0 saved hangs \\
+\hline
+Feedback growth & Not recorded & 469 new queue inputs \\
+\hline
+\end{tabularx}
+\TableNote{*Derived as 200/92. These rates do not establish relative tool performance. Sources: \ReportPath{evidence/metrics/radamsa_metrics.json} and \ReportPath{evidence/metrics/afl_metrics.json}.}
+\end{table}
+
+\textbf{Static analysis identifies review candidates, not confirmed defects.} The full Cppcheck artifact contains 103 warning-level and three error-level entries. Selected candidates concern orientation indexing in \texttt{dwt.c}, aligned allocation in \texttt{opj\_malloc.c}, and a signed shift in \texttt{j2k.c}. Attacker reachability and the allocation warning's validity require further checking; no exploitability claim follows from these diagnostics. The raw artifact is retained in \ReportPath{evidence/static_analysis/}.
+
+\section{Limitations and Next Steps}
+The current evidence covers \textbf{two baseline inputs and short, unequal fuzzing campaigns}. It does not show that OpenJPEG is free of vulnerabilities or that one tool detects more bugs. The dictionary's effect is also unmeasured without a matched run that disables it. Static diagnostic totals need reconciliation before reporting a complete severity breakdown.
+
+The next evaluation should use \textbf{matched seeds, time budgets and resource limits}, repeat each campaign, and compare coverage with common instrumentation. Static candidates need source-level reachability checks and reproducing inputs. Any crash should be deduplicated and replayed under sanitizers before classification.
+
+\section{Conclusion}
+The container harness supports valid decoding, malformed-input rejection and initial static/dynamic analysis of OpenJPEG v2.5.4. No sanitizer violation was reported in the Radamsa campaign, and AFL++ saved no crashes or hangs. The next priority is a controlled comparison and validation of static candidates.
+
+\begin{thebibliography}{9}
+\bibitem{asan}
+K. Serebryany, D. Bruening, A. Potapenko, and D. Vyukov,
+``AddressSanitizer: A fast address sanity checker,''
+in \textit{USENIX Annual Technical Conference}, 2012, pp. 309--318.
+\bibitem{aflpp}
+A. Fioraldi, D. Maier, H. Eissfeldt, and M. Heuse,
+``AFL++: Combining Incremental Steps of Fuzzing Research,''
+in \textit{USENIX Workshop on Offensive Technologies}, 2020.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,223 @@
+scan-build: Using '/usr/lib/llvm-14/bin/clang' for static analysis
+scan-build: Emitting reports for this run to '/workspace/evidence/static_analysis/scanbuild_v231/2026-11-05-142129-357-1'.
+[  2%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/thread.c.o
+[  2%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/dwt.c.o
+[  4%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/cio.c.o
+[  8%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/invert.c.o
+[  8%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/bio.c.o
+[  8%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/cio.c.o
+[  9%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/bio.c.o
+[ 11%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/image.c.o
+[ 14%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/thread.c.o
+[ 14%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/event.c.o
+[ 15%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/j2k.c.o
+[ 16%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/dwt.c.o
+[ 18%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/event.c.o
+[ 22%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/jp2.c.o
+[ 22%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/mct.c.o
+[ 22%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/mqc.c.o
+[ 23%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/openjpeg.c.o
+[ 25%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/opj_clock.c.o
+[ 26%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/image.c.o
+[ 28%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/pi.c.o
+[ 29%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/invert.c.o
+[ 30%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/t1.c.o
+[ 32%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/t2.c.o
+[ 35%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/j2k.c.o
+[ 35%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/tcd.c.o
+[ 36%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/tgt.c.o
+[ 38%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/function_list.c.o
+[ 40%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/opj_malloc.c.o
+[ 40%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/jp2.c.o
+[ 42%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/sparse_array.c.o
+[ 43%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/mct.c.o
+[ 45%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/mqc.c.o
+[ 46%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/openjpeg.c.o
+[ 47%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/opj_clock.c.o
+[ 49%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/pi.c.o
+[ 50%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/t1.c.o
+[ 52%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/t2.c.o
+[ 53%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/tcd.c.o
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c: In function 'opj_stream_create_file_stream':
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:1041:30: warning: cast between incompatible function types from 'int (*)(FILE *)' to 'void (*)(void *)' [-Wcast-function-type]
+ 1041 |                              (opj_stream_free_user_data_fn) fclose);
+      |                              ^
+[ 54%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/tgt.c.o
+[ 56%] Linking C static library ../../../bin/libopenjp2.a
+[ 57%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/function_list.c.o
+[ 59%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/opj_malloc.c.o
+[ 60%] Building C object src/lib/openjp2/CMakeFiles/openjp2.dir/sparse_array.c.o
+[ 61%] Linking C shared library ../../../bin/libopenjp2.so
+[ 61%] Built target openjp2_static
+[ 61%] Built target openjp2
+[ 67%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/opj_decompress.c.o
+[ 66%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/index.c.o
+[ 66%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/convert.c.o
+[ 67%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/__/common/opj_getopt.c.o
+[ 71%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/converttif.c.o
+[ 71%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/convertpng.c.o
+[ 71%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/opj_dump.c.o
+[ 73%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/__/common/color.c.o
+[ 76%] Building C object src/bin/jp2/CMakeFiles/opj_decompress.dir/convertbmp.c.o
+[ 76%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/opj_compress.c.o
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'imagetotif':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  571 |     uint32 width, height;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  572 |     uint16 bps, tiPhoto;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:581:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  581 |     bps = (uint16)image->comps[0].prec;
+      |     ^~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:691:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  691 |     width   = (uint32)image->comps[0].w;
+      |     ^~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:692:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  692 |     height  = (uint32)image->comps[0].h;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:696:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  696 |     TIFFSetField(tif, TIFFTAG_SAMPLESPERPIXEL, (uint16)numcomps);
+      |     ^~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'tiftoimage':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+ 1256 |     uint16 tiBps, tiPhoto, tiSf, tiSpp, tiPC;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+ 1257 |     uint32 tiWidth, tiHeight;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c: In function 'get_next_file':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:214:31: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+  214 |     sprintf(infilename, "%s/%s", img_fol->imgdirpath, image_filename);
+      |                               ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:214:5: note: 'sprintf' output 2 or more bytes (assuming 4097) into a destination of size 4096
+  214 |     sprintf(infilename, "%s/%s", img_fol->imgdirpath, image_filename);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:227:36: warning: '.' directive writing 1 byte into a region of size between 0 and 4095 [-Wformat-overflow=]
+  227 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |                                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:227:9: note: 'sprintf' output 3 or more bytes (assuming 4098) into a destination of size 4096
+  227 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  228 |                 img_fol->out_format);
+      |                 ~~~~~~~~~~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c: In function 'get_next_file':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:543:31: warning: 'sprintf' may write a terminating nul past the end of the destination [-Wformat-overflow=]
+  543 |     sprintf(infilename, "%s/%s", img_fol->imgdirpath, image_filename);
+      |                               ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:543:5: note: 'sprintf' output 2 or more bytes (assuming 4097) into a destination of size 4096
+  543 |     sprintf(infilename, "%s/%s", img_fol->imgdirpath, image_filename);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:556:36: warning: '.' directive writing 1 byte into a region of size between 0 and 4095 [-Wformat-overflow=]
+  556 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |                                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:556:9: note: 'sprintf' output 3 or more bytes (assuming 4098) into a destination of size 4096
+  556 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  557 |                 img_fol->out_format);
+      |                 ~~~~~~~~~~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c: In function 'get_next_file':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:482:36: warning: '.' directive writing 1 byte into a region of size between 0 and 4095 [-Wformat-overflow=]
+  482 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |                                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:482:9: note: 'sprintf' output 3 or more bytes (assuming 4098) into a destination of size 4096
+  482 |         sprintf(outfilename, "%s/%s.%s", img_fol->imgdirpath, temp_ofname,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  483 |                 img_fol->out_format);
+      |                 ~~~~~~~~~~~~~~~~~~~~
+[ 77%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/convert.c.o
+[ 78%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/convertbmp.c.o
+[ 80%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/index.c.o
+[ 83%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/convertbmp.c.o
+[ 83%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/convert.c.o
+[ 84%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/index.c.o
+[ 87%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/__/common/color.c.o
+[ 87%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/__/common/opj_getopt.c.o
+[ 88%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/converttif.c.o
+[ 90%] Linking C executable ../../../bin/opj_decompress
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'imagetotif':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  571 |     uint32 width, height;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  572 |     uint16 bps, tiPhoto;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:581:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  581 |     bps = (uint16)image->comps[0].prec;
+      |     ^~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:691:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  691 |     width   = (uint32)image->comps[0].w;
+      |     ^~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:692:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  692 |     height  = (uint32)image->comps[0].h;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:696:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  696 |     TIFFSetField(tif, TIFFTAG_SAMPLESPERPIXEL, (uint16)numcomps);
+      |     ^~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'tiftoimage':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+ 1256 |     uint16 tiBps, tiPhoto, tiSf, tiSpp, tiPC;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+ 1257 |     uint32 tiWidth, tiHeight;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+[ 91%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/__/common/color.c.o
+[ 94%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/__/common/opj_getopt.c.o
+[ 94%] Building C object src/bin/jp2/CMakeFiles/opj_compress.dir/convertpng.c.o
+[ 94%] Built target opj_decompress
+[ 95%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/convertpng.c.o
+[ 97%] Building C object src/bin/jp2/CMakeFiles/opj_dump.dir/converttif.c.o
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'imagetotif':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  571 |     uint32 width, height;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:571:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  572 |     uint16 bps, tiPhoto;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:572:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:581:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  581 |     bps = (uint16)image->comps[0].prec;
+      |     ^~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:691:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  691 |     width   = (uint32)image->comps[0].w;
+      |     ^~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:692:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+  692 |     height  = (uint32)image->comps[0].h;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:696:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+  696 |     TIFFSetField(tif, TIFFTAG_SAMPLESPERPIXEL, (uint16)numcomps);
+      |     ^~~~~~~~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c: In function 'tiftoimage':
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+ 1256 |     uint16 tiBps, tiPhoto, tiSf, tiSpp, tiPC;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1256:5: warning: 'uint16' is deprecated [-Wdeprecated-declarations]
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+ 1257 |     uint32 tiWidth, tiHeight;
+      |     ^~~~~~
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c:1257:5: warning: 'uint32' is deprecated [-Wdeprecated-declarations]
+[ 98%] Linking C executable ../../../bin/opj_compress
+[100%] Linking C executable ../../../bin/opj_dump
+[100%] Built target opj_compress
+[100%] Built target opj_dump
+scan-build: Analysis run complete.
+scan-build: Removing directory '/workspace/evidence/static_analysis/scanbuild_v231/2026-11-05-142129-357-1' because it contains no reports.
+scan-build: No bugs found.

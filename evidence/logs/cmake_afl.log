@@ -1,0 +1,7 @@
+-- Your system seems to have a Z lib available, we will use it to generate PNG lib
+-- Your system seems to have a PNG lib available, we will use it
+-- Your system seems to have a TIFF lib available, we will use it
+-- Your system seems to have a LCMS2 lib available, we will use it
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workspace/target/build-afl

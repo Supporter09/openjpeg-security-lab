@@ -1,0 +1,10 @@
+
+WARNING -> [PGM file] Only the first component
+           is written to the file
+[INFO] Start to read j2k main header (891).
+[INFO] Main header has been correctly decoded.
+[INFO] No decoded area parameters, set the decoded area to the whole image
+[INFO] Header of tile 1 / 1 has been read.
+[INFO] Stream reached its end !
+[INFO] Generated Outfile /tmp/test_valid_output.pgm
+decode time: 178 ms

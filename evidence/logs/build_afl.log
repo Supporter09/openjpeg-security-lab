@@ -1,0 +1,10 @@
+Consolidate compiler generated dependencies of target openjp2
+Consolidate compiler generated dependencies of target openjp2_static
+[ 60%] Built target openjp2_static
+[ 63%] Built target openjp2
+Consolidate compiler generated dependencies of target opj_dump
+Consolidate compiler generated dependencies of target opj_decompress
+Consolidate compiler generated dependencies of target opj_compress
+[100%] Built target opj_dump
+[100%] Built target opj_decompress
+[100%] Built target opj_compress

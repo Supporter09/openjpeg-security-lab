@@ -1,0 +1,29 @@
+# Local OS/editor files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Downloaded upstream sources and binaries
+/target/
+# Course source material: reference-only, not project deliverables
+/*.pdf
+/schedule.docx
+# Regenerated corpora and outputs
+/corpus/*
+!/corpus/jp2.dict
+!/corpus/README.md
+# LaTeX/Typst build intermediates
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.toc
+/report/*.listing
+/report/*.xdv
+/report/*.fls
+/report/*.fdb_latexmk
+/report/*.synctex.gz
+/report/legacy-typst.pdf

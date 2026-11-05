@@ -1,0 +1,1505 @@
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/converttif.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/index.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c: OPJ_HAVE_STDINT_H...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bench_dwt.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bio.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c: OPJ_HAVE_STDINT_H...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c: OPJ_HAVE_STDINT_H...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/index.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+1/37 files checked 3% done
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c:68:37: style: inconclusive: Function 'pngtoimage' argument 1 names different: declaration 'filename' definition 'read_idf'. [funcArgNamesDifferent]
+opj_image_t *pngtoimage(const char *read_idf, opj_cparameters_t * params)
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.h:122:44: note: Function 'pngtoimage' argument 1 names different: declaration 'filename' definition 'read_idf'.
+extern opj_image_t* pngtoimage(const char *filename,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c:68:37: note: Function 'pngtoimage' argument 1 names different: declaration 'filename' definition 'read_idf'.
+opj_image_t *pngtoimage(const char *read_idf, opj_cparameters_t * params)
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c:68:67: style: inconclusive: Function 'pngtoimage' argument 2 names different: declaration 'parameters' definition 'params'. [funcArgNamesDifferent]
+opj_image_t *pngtoimage(const char *read_idf, opj_cparameters_t * params)
+                                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.h:123:51: note: Function 'pngtoimage' argument 2 names different: declaration 'parameters' definition 'params'.
+                               opj_cparameters_t *parameters);
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c:68:67: note: Function 'pngtoimage' argument 2 names different: declaration 'parameters' definition 'params'.
+opj_image_t *pngtoimage(const char *read_idf, opj_cparameters_t * params)
+                                                                  ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bio.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bench_dwt.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c: OPJ_HAVE_STDINT_H...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertpng.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c: OPJ_HAVE_STDINT_H...
+2/37 files checked 4% done
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c: OPJ_HAVE_STDINT_H...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c ...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:181:18: style: The scope of the variable 'i' can be reduced. [variableScope]
+    unsigned int i;
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:182:24: style: The scope of the variable 'extension' can be reduced. [variableScope]
+    static const char *extension[] = {"pgx", "pnm", "pgm", "ppm", "bmp", "tif", "raw", "tga", "png", "j2k", "jp2", "jpt", "j2c", "jpc"  };
+                       ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_dump.c:205:10: style: The scope of the variable 'outfilename' can be reduced. [variableScope]
+         outfilename[OPJ_PATH_LEN], temp_ofname[OPJ_PATH_LEN];
+         ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bio.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c:59:15: style: The scope of the variable 'EPHused' can be reduced. [variableScope]
+    OPJ_BOOL  EPHused;
+              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c:164:9: style: The scope of the variable 'i' can be reduced. [variableScope]
+    int i;
+        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+3/37 files checked 5% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bio.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:943:13: warning: inconclusive: The buffer 'progression' may not be null-terminated after the call to strncpy(). [terminateStrncpy]
+            strncpy(progression, opj_optarg, 4);
+            ^
+4/37 files checked 5% done
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:2026:13: style: The if condition is the same as the previous if condition [duplicateCondition]
+        if (!bSuccess)  {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:2022:13: note: First condition
+        if (!bSuccess)  {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:2026:13: note: Second condition
+        if (!bSuccess)  {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:1644:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr,
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:2005:21: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+                    fprintf(stderr, "ERROR -> test_tile_encoder: failed to write the tile %d!\n",
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:764:33: warning: sscanf() without field width limits can crash with huge input data. [invalidscanf]
+                            if (sscanf(substr2, "%dx%d:%s", &dx, &dy, substr2) == 3) {
+                                ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c ...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:1208:25: portability: Casting from float * to signed int * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+            l_int_ptr = (int*) lCurrentDoublePtr;
+                        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:1216:45: portability: Casting from float * to signed int * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+            opj_set_MCT(parameters, lSpace, (int *)(lSpace + lMctComp),
+                                            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:534:10: style: The scope of the variable 'outfilename' can be reduced. [variableScope]
+         outfilename[OPJ_PATH_LEN], temp_ofname[OPJ_PATH_LEN];
+         ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:701:19: style: The scope of the variable 'sep' can be reduced. [variableScope]
+            char *sep;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_compress.c:887:17: style: The scope of the variable 'ret' can be reduced. [variableScope]
+            int ret;
+                ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bench_dwt.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:98:36: portability: inconclusive: Casting from double * to const unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    const OPJ_BYTE * l_data_ptr = ((const OPJ_BYTE *) &p_value);
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:104:36: portability: inconclusive: Casting from double * to const unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    const OPJ_BYTE * l_data_ptr = ((const OPJ_BYTE *) &p_value) + sizeof(
+                                   ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:114:30: portability: inconclusive: Casting from double * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    OPJ_BYTE * l_data_ptr = ((OPJ_BYTE *) p_value);
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:120:30: portability: inconclusive: Casting from double * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    OPJ_BYTE * l_data_ptr = ((OPJ_BYTE *) p_value) + sizeof(OPJ_FLOAT64) - 1;
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:129:36: portability: inconclusive: Casting from float * to const unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    const OPJ_BYTE * l_data_ptr = ((const OPJ_BYTE *) &p_value);
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:135:36: portability: inconclusive: Casting from float * to const unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    const OPJ_BYTE * l_data_ptr = ((const OPJ_BYTE *) &p_value) + sizeof(
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:145:30: portability: inconclusive: Casting from float * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    OPJ_BYTE * l_data_ptr = ((OPJ_BYTE *) p_value);
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:151:30: portability: inconclusive: Casting from float * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+    OPJ_BYTE * l_data_ptr = ((OPJ_BYTE *) p_value) + sizeof(OPJ_FLOAT32) - 1;
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:390:16: style: The scope of the variable 'l_remaining_bytes' can be reduced. [variableScope]
+    OPJ_SIZE_T l_remaining_bytes = 0;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:437:16: style: The scope of the variable 'l_current_write_nb_bytes' can be reduced. [variableScope]
+    OPJ_SIZE_T l_current_write_nb_bytes = 0;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:159:18: style: inconclusive: Function 'opj_stream_create' argument 2 names different: declaration 'p_is_input' definition 'l_is_input'. [funcArgNamesDifferent]
+        OPJ_BOOL l_is_input)
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1146:18: note: Function 'opj_stream_create' argument 2 names different: declaration 'p_is_input' definition 'l_is_input'.
+        OPJ_BOOL p_is_input);
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:159:18: note: Function 'opj_stream_create' argument 2 names different: declaration 'p_is_input' definition 'l_is_input'.
+        OPJ_BOOL l_is_input)
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:194:63: style: inconclusive: Function 'opj_stream_default_create' argument 1 names different: declaration 'p_is_input' definition 'l_is_input'. [funcArgNamesDifferent]
+opj_stream_t* OPJ_CALLCONV opj_stream_default_create(OPJ_BOOL l_is_input)
+                                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1135:14: note: Function 'opj_stream_default_create' argument 1 names different: declaration 'p_is_input' definition 'l_is_input'.
+    OPJ_BOOL p_is_input);
+             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:194:63: note: Function 'opj_stream_default_create' argument 1 names different: declaration 'p_is_input' definition 'l_is_input'.
+opj_stream_t* OPJ_CALLCONV opj_stream_default_create(OPJ_BOOL l_is_input)
+                                                              ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cidx_manager.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:390:34: style: Variable 'l_remaining_bytes' is assigned a value that is never used. [unreadVariable]
+    OPJ_SIZE_T l_remaining_bytes = 0;
+                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c:437:41: style: Variable 'l_current_write_nb_bytes' is assigned a value that is never used. [unreadVariable]
+    OPJ_SIZE_T l_current_write_nb_bytes = 0;
+                                        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:327:32: style: Condition 'l_new_size==0U' is always false [knownConditionTrueFalse]
+                if (l_new_size == 0U) {
+                               ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:324:66: note: Assignment 'l_new_size=parameters->nb_precision+1U', assigned value is greater than 0
+                OPJ_UINT32 l_new_size = parameters->nb_precision + 1U;
+                                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:327:32: note: Condition 'l_new_size==0U' is always false
+                if (l_new_size == 0U) {
+                               ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:1570:17: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+                fprintf(stdout, "tile %d is decoded!\n\n", parameters.tile_index);
+                ^
+5/37 files checked 10% done
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:429:18: style: The scope of the variable 'i' can be reduced. [variableScope]
+    unsigned int i;
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:430:24: style: The scope of the variable 'extension' can be reduced. [variableScope]
+    static const char *extension[] = {"pgx", "pnm", "pgm", "ppm", "bmp", "tif", "raw", "rawl", "tga", "png", "j2k", "jp2", "jpt", "j2c", "jpc" };
+                       ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/opj_decompress.c:459:10: style: The scope of the variable 'outfilename' can be reduced. [variableScope]
+         outfilename[OPJ_PATH_LEN], temp_ofname[OPJ_PATH_LEN];
+         ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+6/37 files checked 11% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/function_list.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/cio.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c ...
+7/37 files checked 15% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c:122:37: style: Condition 'p_event_mgr!=00' is always true [knownConditionTrueFalse]
+    if ((fmt != 00) && (p_event_mgr != 00)) {
+                                    ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c:91:41: style: inconclusive: Function 'opj_event_msg' argument 1 names different: declaration 'event_mgr' definition 'p_event_mgr'. [funcArgNamesDifferent]
+OPJ_BOOL opj_event_msg(opj_event_mgr_t* p_event_mgr, OPJ_INT32 event_type,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.h:89:41: note: Function 'opj_event_msg' argument 1 names different: declaration 'event_mgr' definition 'p_event_mgr'.
+OPJ_BOOL opj_event_msg(opj_event_mgr_t* event_mgr, OPJ_INT32 event_type,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c:91:41: note: Function 'opj_event_msg' argument 1 names different: declaration 'event_mgr' definition 'p_event_mgr'.
+OPJ_BOOL opj_event_msg(opj_event_mgr_t* p_event_mgr, OPJ_INT32 event_type,
+                                        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/function_list.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c: OPJ_STATIC;_WIN32...
+8/37 files checked 16% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/function_list.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/bench_dwt.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/event.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c:122:49: style: inconclusive: Function 'opj_image_comp_header_update' argument 1 names different: declaration 'p_image' definition 'p_image_header'. [funcArgNamesDifferent]
+void opj_image_comp_header_update(opj_image_t * p_image_header,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.h:61:49: note: Function 'opj_image_comp_header_update' argument 1 names different: declaration 'p_image' definition 'p_image_header'.
+void opj_image_comp_header_update(opj_image_t * p_image,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c:122:49: note: Function 'opj_image_comp_header_update' argument 1 names different: declaration 'p_image' definition 'p_image_header'.
+void opj_image_comp_header_update(opj_image_t * p_image_header,
+                                                ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/function_list.c: _WIN32...
+9/37 files checked 16% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c:117:17: style: The scope of the variable 'p' can be reduced. [variableScope]
+    OPJ_FLOAT32 p;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c:121:19: style: The scope of the variable 'lColumnMatrix' can be reduced. [variableScope]
+    OPJ_FLOAT32 * lColumnMatrix, * lDestMatrix;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c:217:17: style: The scope of the variable 'u' can be reduced. [variableScope]
+    OPJ_FLOAT32 u;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c:278:19: style: The scope of the variable 'lCurrentPtr' can be reduced. [variableScope]
+    OPJ_FLOAT32 * lCurrentPtr;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c:210:40: style: Parameter 'pVector' can be declared with const [constParameter]
+                         OPJ_FLOAT32 * pVector,
+                                       ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1382:75: style: inconclusive: Function 'opj_dwt_decode_tile' argument 3 names different: declaration 'i' definition 'numres'. [funcArgNamesDifferent]
+                                    opj_tcd_tilecomp_t* tilec, OPJ_UINT32 numres)
+                                                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:152:75: note: Function 'opj_dwt_decode_tile' argument 3 names different: declaration 'i' definition 'numres'.
+                                    opj_tcd_tilecomp_t* tilec, OPJ_UINT32 i);
+                                                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1382:75: note: Function 'opj_dwt_decode_tile' argument 3 names different: declaration 'i' definition 'numres'.
+                                    opj_tcd_tilecomp_t* tilec, OPJ_UINT32 numres)
+                                                                          ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+10/37 files checked 17% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/image.c: _WIN32...
+11/37 files checked 17% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/invert.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mqc.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+12/37 files checked 18% done
+13/37 files checked 19% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mqc.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_clock.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:459:26: portability: Casting between unsigned char * and float * which have an incompatible binary data representation. [invalidPointerCast]
+    OPJ_FLOAT32 * lMct = (OPJ_FLOAT32 *) pCodingdata;
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:531:16: portability: Casting between unsigned char * and float * which have an incompatible binary data representation. [invalidPointerCast]
+        lMct = (OPJ_FLOAT32 *) pDecodingData;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:513:19: style: The scope of the variable 'lMct' can be reduced. [variableScope]
+    OPJ_FLOAT32 * lMct;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:453:16: style: inconclusive: Function 'opj_mct_encode_custom' argument 1 names different: declaration 'p_coding_data' definition 'pCodingdata'. [funcArgNamesDifferent]
+    OPJ_BYTE * pCodingdata,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.h:116:16: note: Function 'opj_mct_encode_custom' argument 1 names different: declaration 'p_coding_data' definition 'pCodingdata'.
+    OPJ_BYTE * p_coding_data,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:453:16: note: Function 'opj_mct_encode_custom' argument 1 names different: declaration 'p_coding_data' definition 'pCodingdata'.
+    OPJ_BYTE * pCodingdata,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:455:17: style: inconclusive: Function 'opj_mct_encode_custom' argument 3 names different: declaration 'p_data' definition 'pData'. [funcArgNamesDifferent]
+    OPJ_BYTE ** pData,
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.h:118:17: note: Function 'opj_mct_encode_custom' argument 3 names different: declaration 'p_data' definition 'pData'.
+    OPJ_BYTE ** p_data,
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:455:17: note: Function 'opj_mct_encode_custom' argument 3 names different: declaration 'p_data' definition 'pData'.
+    OPJ_BYTE ** pData,
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:456:16: style: inconclusive: Function 'opj_mct_encode_custom' argument 4 names different: declaration 'p_nb_comp' definition 'pNbComp'. [funcArgNamesDifferent]
+    OPJ_UINT32 pNbComp,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.h:119:16: note: Function 'opj_mct_encode_custom' argument 4 names different: declaration 'p_nb_comp' definition 'pNbComp'.
+    OPJ_UINT32 p_nb_comp,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:456:16: note: Function 'opj_mct_encode_custom' argument 4 names different: declaration 'p_nb_comp' definition 'pNbComp'.
+    OPJ_UINT32 pNbComp,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:457:16: style: inconclusive: Function 'opj_mct_encode_custom' argument 5 names different: declaration 'is_signed' definition 'isSigned'. [funcArgNamesDifferent]
+    OPJ_UINT32 isSigned)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.h:120:16: note: Function 'opj_mct_encode_custom' argument 5 names different: declaration 'is_signed' definition 'isSigned'.
+    OPJ_UINT32 is_signed);
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:457:16: note: Function 'opj_mct_encode_custom' argument 5 names different: declaration 'is_signed' definition 'isSigned'.
+    OPJ_UINT32 isSigned)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:548:37: style: inconclusive: Function 'opj_calculate_norms' argument 2 names different: declaration 'p_nb_comps' definition 'pNbComps'. [funcArgNamesDifferent]
+                         OPJ_UINT32 pNbComps,
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.h:144:37: note: Function 'opj_calculate_norms' argument 2 names different: declaration 'p_nb_comps' definition 'pNbComps'.
+                         OPJ_UINT32 p_nb_comps,
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c:548:37: note: Function 'opj_calculate_norms' argument 2 names different: declaration 'p_nb_comps' definition 'pNbComps'.
+                         OPJ_UINT32 pNbComps,
+                                    ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_clock.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mqc.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mct.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:620:8: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    ++ p_image_header_data;
+       ^
+14/37 files checked 20% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_clock.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:2264:38: style: The scope of the variable 'l_current_handler' can be reduced. [variableScope]
+    const opj_jp2_header_handler_t * l_current_handler;
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:2694:38: style: The scope of the variable 'l_current_handler' can be reduced. [variableScope]
+    const opj_jp2_header_handler_t * l_current_handler;
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:3076:52: style: inconclusive: Function 'opj_jp2_set_decoded_components' argument 1 names different: declaration 'jp2' definition 'p_jp2'. [funcArgNamesDifferent]
+OPJ_BOOL opj_jp2_set_decoded_components(opj_jp2_t *p_jp2,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.h:346:52: note: Function 'opj_jp2_set_decoded_components' argument 1 names different: declaration 'jp2' definition 'p_jp2'.
+OPJ_BOOL opj_jp2_set_decoded_components(opj_jp2_t *jp2,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:3076:52: note: Function 'opj_jp2_set_decoded_components' argument 1 names different: declaration 'jp2' definition 'p_jp2'.
+OPJ_BOOL opj_jp2_set_decoded_components(opj_jp2_t *p_jp2,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:168:66: style: inconclusive: Function 'opj_create_decompress' argument 1 names different: declaration 'format' definition 'p_format'. [funcArgNamesDifferent]
+opj_codec_t* OPJ_CALLCONV opj_create_decompress(OPJ_CODEC_FORMAT p_format)
+                                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1271:22: note: Function 'opj_create_decompress' argument 1 names different: declaration 'format' definition 'p_format'.
+    OPJ_CODEC_FORMAT format);
+                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:168:66: note: Function 'opj_create_decompress' argument 1 names different: declaration 'format' definition 'p_format'.
+opj_codec_t* OPJ_CALLCONV opj_create_decompress(OPJ_CODEC_FORMAT p_format)
+                                                                 ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/mqc.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:471:47: style: inconclusive: Function 'opj_decode' argument 1 names different: declaration 'p_decompressor' definition 'p_codec'. [funcArgNamesDifferent]
+OPJ_BOOL OPJ_CALLCONV opj_decode(opj_codec_t *p_codec,
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1409:55: note: Function 'opj_decode' argument 1 names different: declaration 'p_decompressor' definition 'p_codec'.
+OPJ_API OPJ_BOOL OPJ_CALLCONV opj_decode(opj_codec_t *p_decompressor,
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:471:47: note: Function 'opj_decode' argument 1 names different: declaration 'p_decompressor' definition 'p_codec'.
+OPJ_BOOL OPJ_CALLCONV opj_decode(opj_codec_t *p_codec,
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:620:5: style: Variable 'p_image_header_data' is assigned a value that is never used. [unreadVariable]
+    ++ p_image_header_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:614:64: style: inconclusive: Function 'opj_create_compress' argument 1 names different: declaration 'format' definition 'p_format'. [funcArgNamesDifferent]
+opj_codec_t* OPJ_CALLCONV opj_create_compress(OPJ_CODEC_FORMAT p_format)
+                                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1513:72: note: Function 'opj_create_compress' argument 1 names different: declaration 'format' definition 'p_format'.
+OPJ_API opj_codec_t* OPJ_CALLCONV opj_create_compress(OPJ_CODEC_FORMAT format);
+                                                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:614:64: note: Function 'opj_create_compress' argument 1 names different: declaration 'format' definition 'p_format'.
+opj_codec_t* OPJ_CALLCONV opj_create_compress(OPJ_CODEC_FORMAT p_format)
+                                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:675:5: style: Variable 'l_current_ihdr_ptr' is assigned a value that is never used. [unreadVariable]
+    ++l_current_ihdr_ptr;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:775:54: style: inconclusive: Function 'opj_setup_encoder' argument 3 names different: declaration 'image' definition 'p_image'. [funcArgNamesDifferent]
+                                        opj_image_t *p_image)
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1547:22: note: Function 'opj_setup_encoder' argument 3 names different: declaration 'image' definition 'p_image'.
+        opj_image_t *image);
+                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:775:54: note: Function 'opj_setup_encoder' argument 3 names different: declaration 'image' definition 'p_image'.
+                                        opj_image_t *p_image)
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1482:28: style: Variable 'p_colr_header_data' is assigned a value that is never used. [unreadVariable]
+        p_colr_header_data += p_colr_header_size;
+                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:810:47: style: inconclusive: Function 'opj_encode' argument 1 names different: declaration 'p_codec' definition 'p_info'. [funcArgNamesDifferent]
+OPJ_BOOL OPJ_CALLCONV opj_encode(opj_codec_t *p_info, opj_stream_t *p_stream)
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1574:55: note: Function 'opj_encode' argument 1 names different: declaration 'p_codec' definition 'p_info'.
+OPJ_API OPJ_BOOL OPJ_CALLCONV opj_encode(opj_codec_t *p_codec,
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:810:47: note: Function 'opj_encode' argument 1 names different: declaration 'p_codec' definition 'p_info'.
+OPJ_BOOL OPJ_CALLCONV opj_encode(opj_codec_t *p_info, opj_stream_t *p_stream)
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1542:36: style: Variable 'p_colr_header_data' is assigned a value that is never used. [unreadVariable]
+                p_colr_header_data += 4;
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:1011:16: style: inconclusive: Function 'opj_stream_create_file_stream' argument 2 names different: declaration 'p_buffer_size' definition 'p_size'. [funcArgNamesDifferent]
+    OPJ_SIZE_T p_size,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.h:1222:16: note: Function 'opj_stream_create_file_stream' argument 2 names different: declaration 'p_buffer_size' definition 'p_size'.
+    OPJ_SIZE_T p_buffer_size,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c:1011:16: note: Function 'opj_stream_create_file_stream' argument 2 names different: declaration 'p_buffer_size' definition 'p_size'.
+    OPJ_SIZE_T p_size,
+               ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c: _WIN32...
+15/37 files checked 21% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/phix_manager.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_clock.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/openjpeg.c: _WIN32...
+16/37 files checked 21% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/phix_manager.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c ...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1823:28: style: Condition 'header_info.height!=0' is always true [knownConditionTrueFalse]
+    if (header_info.height != 0 &&
+                           ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1404:9: warning: %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(fdest, "PG ML %c %d %d %d\n", comp->sgnd ? '-' : '+', comp->prec,
+        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2497:5: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+    fprintf(stdout, "Raw image characteristics: %d components\n", image->numcomps);
+    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2500:9: warning: %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(stdout, "Component %u characteristics: %dx%dx%d %s\n", compno,
+        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2500:9: warning: %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(stdout, "Component %u characteristics: %dx%dx%d %s\n", compno,
+        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2500:9: warning: %d in format string (no. 4) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(stdout, "Component %u characteristics: %dx%dx%d %s\n", compno,
+        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2604:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr, "Error: invalid precision: %d\n", image->comps[compno].prec);
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2048:11: style: Variable 'ncomp' is reassigned a value before the old one has been used. [redundantAssignment]
+    ncomp = image->numcomps;
+          ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2041:11: note: ncomp is assigned
+    ncomp = image->numcomps;
+          ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2048:11: note: ncomp is overwritten
+    ncomp = image->numcomps;
+          ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1318:13: style: inconclusive: Found duplicate branches for 'if' and 'else'. [duplicateBranch]
+            if (!comp->sgnd) {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1320:15: note: Found duplicate branches for 'if' and 'else'.
+            } else {
+              ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1318:13: note: Found duplicate branches for 'if' and 'else'.
+            if (!comp->sgnd) {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1961:19: style: The scope of the variable 'bit' can be reduced. [variableScope]
+        int x, y, bit;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:1962:13: style: The scope of the variable 'uc' can be reduced. [variableScope]
+        int uc;
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2021:16: style: The scope of the variable 'green' can be reduced. [variableScope]
+    int *red, *green, *blue, *alpha;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2025:18: style: The scope of the variable 'adjustG' can be reduced. [variableScope]
+    int adjustR, adjustG, adjustB, adjustA;
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2025:27: style: The scope of the variable 'adjustB' can be reduced. [variableScope]
+    int adjustR, adjustG, adjustB, adjustA;
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2025:36: style: The scope of the variable 'adjustA' can be reduced. [variableScope]
+    int adjustR, adjustG, adjustB, adjustA;
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:198:26: style: inconclusive: Function 'opj_calloc' argument 1 names different: declaration 'numOfElements' definition 'num'. [funcArgNamesDifferent]
+void * opj_calloc(size_t num, size_t size)
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.h:63:26: note: Function 'opj_calloc' argument 1 names different: declaration 'numOfElements' definition 'num'.
+void * opj_calloc(size_t numOfElements, size_t sizeOfElements);
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:198:26: note: Function 'opj_calloc' argument 1 names different: declaration 'numOfElements' definition 'num'.
+void * opj_calloc(size_t num, size_t size)
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c:2026:43: style: The scope of the variable 'triple' can be reduced. [variableScope]
+    int fails, two, want_gray, has_alpha, triple;
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:198:38: style: inconclusive: Function 'opj_calloc' argument 2 names different: declaration 'sizeOfElements' definition 'size'. [funcArgNamesDifferent]
+void * opj_calloc(size_t num, size_t size)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.h:63:48: note: Function 'opj_calloc' argument 2 names different: declaration 'sizeOfElements' definition 'size'.
+void * opj_calloc(size_t numOfElements, size_t sizeOfElements);
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:198:38: note: Function 'opj_calloc' argument 2 names different: declaration 'sizeOfElements' definition 'size'.
+void * opj_calloc(size_t num, size_t size)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:724:55: style: Condition 'Info_h.biBitCount<=8U' is always true [knownConditionTrueFalse]
+        if ((palette_len == 0U) && (Info_h.biBitCount <= 8U)) {
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:718:27: note: Assuming that condition 'Info_h.biBitCount<=8U' is not redundant
+    if (Info_h.biBitCount <= 8U) {
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:724:55: note: Condition 'Info_h.biBitCount<=8U' is always true
+        if ((palette_len == 0U) && (Info_h.biBitCount <= 8U)) {
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:239:26: style: inconclusive: Function 'opj_realloc' argument 1 names different: declaration 'm' definition 'ptr'. [funcArgNamesDifferent]
+void * opj_realloc(void *ptr, size_t new_size)
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.h:88:27: note: Function 'opj_realloc' argument 1 names different: declaration 'm' definition 'ptr'.
+void * opj_realloc(void * m, size_t s);
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:239:26: note: Function 'opj_realloc' argument 1 names different: declaration 'm' definition 'ptr'.
+void * opj_realloc(void *ptr, size_t new_size)
+                         ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:376:9: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(stderr, "Error, unknown BMP header size %d\n", header->biSize);
+        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:239:38: style: inconclusive: Function 'opj_realloc' argument 2 names different: declaration 's' definition 'new_size'. [funcArgNamesDifferent]
+void * opj_realloc(void *ptr, size_t new_size)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.h:88:37: note: Function 'opj_realloc' argument 2 names different: declaration 's' definition 'new_size'.
+void * opj_realloc(void * m, size_t s);
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:239:38: note: Function 'opj_realloc' argument 2 names different: declaration 's' definition 'new_size'.
+void * opj_realloc(void *ptr, size_t new_size)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:439:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr, "Error, invalid red mask value %d\n", header->biRedMask);
+            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:246:21: style: inconclusive: Function 'opj_free' argument 1 names different: declaration 'm' definition 'ptr'. [funcArgNamesDifferent]
+void opj_free(void *ptr)
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.h:94:22: note: Function 'opj_free' argument 1 names different: declaration 'm' definition 'ptr'.
+void opj_free(void * m);
+                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c:246:21: note: Function 'opj_free' argument 1 names different: declaration 'm' definition 'ptr'.
+void opj_free(void *ptr)
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:449:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr, "Error, invalid green mask value %d\n", header->biGreenMask);
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:459:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr, "Error, invalid blue mask value %d\n", header->biBlueMask);
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:896:9: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+        fprintf(stderr, "imagetobmp: Unsupported precision: %d\n",
+        ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:967:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            printf("BMP CONVERSION: Truncating component 0 from %d bits to 8 bits\n",
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:974:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            printf("BMP CONVERSION: Truncating component 1 from %d bits to 8 bits\n",
+            ^
+17/37 files checked 23% done
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:981:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            printf("BMP CONVERSION: Truncating component 2 from %d bits to 8 bits\n",
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:1048:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            fprintf(stderr, "imagetobmp: only first component of %d is used.\n",
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:1099:13: warning: %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. [invalidPrintfArgType_sint]
+            printf("BMP CONVERSION: Truncating component 0 from %d bits to 8 bits\n",
+            ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:693:19: style: The scope of the variable 'palette_len' can be reduced. [variableScope]
+    OPJ_UINT32 i, palette_len, numcmpts = 1U;
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:893:18: style: The scope of the variable 'adjustG' can be reduced. [variableScope]
+    int adjustR, adjustG, adjustB;
+                 ^
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c:893:27: style: The scope of the variable 'adjustB' can be reduced. [variableScope]
+    int adjustR, adjustG, adjustB;
+                          ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/ppix_manager.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/phix_manager.c:105:9: style: The scope of the variable 'numOfres' can be reduced. [variableScope]
+    int numOfres, numOfprec, numOflayers;
+        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/phix_manager.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/ppix_manager.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/opj_malloc.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/phix_manager.c: _WIN32...
+18/37 files checked 24% done
+19/37 files checked 24% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/ppix_manager.c:116:9: style: The scope of the variable 'numOfres' can be reduced. [variableScope]
+    int numOfres, numOfprec, numOflayers;
+        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/sparse_array.c ...
+20/37 files checked 30% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/ppix_manager.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/sparse_array.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/ppix_manager.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+21/37 files checked 31% done
+22/37 files checked 38% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c:208:12: style: The scope of the variable 'u' can be reduced. [variableScope]
+    double u, v, t;
+           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c:208:15: style: The scope of the variable 'v' can be reduced. [variableScope]
+    double u, v, t;
+              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c:208:18: style: The scope of the variable 't' can be reduced. [variableScope]
+    double u, v, t;
+                 ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/sparse_array.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1_generate_luts.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/sparse_array.c: _WIN32...
+23/37 files checked 39% done
+24/37 files checked 40% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/test_sparse_array.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c ...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/test_sparse_array.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:982:5: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    p_src += l_nb_bytes_read;
+    ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/test_sparse_array.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:219:42: style: inconclusive: Function 'opj_t2_encode_packets' argument 1 names different: declaration 't2' definition 'p_t2'. [funcArgNamesDifferent]
+OPJ_BOOL opj_t2_encode_packets(opj_t2_t* p_t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:82:42: note: Function 'opj_t2_encode_packets' argument 1 names different: declaration 't2' definition 'p_t2'.
+OPJ_BOOL opj_t2_encode_packets(opj_t2_t* t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:219:42: note: Function 'opj_t2_encode_packets' argument 1 names different: declaration 't2' definition 'p_t2'.
+OPJ_BOOL opj_t2_encode_packets(opj_t2_t* p_t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:220:43: style: inconclusive: Function 'opj_t2_encode_packets' argument 2 names different: declaration 'tileno' definition 'p_tile_no'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_tile_no,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:83:43: note: Function 'opj_t2_encode_packets' argument 2 names different: declaration 'tileno' definition 'p_tile_no'.
+                               OPJ_UINT32 tileno,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:220:43: note: Function 'opj_t2_encode_packets' argument 2 names different: declaration 'tileno' definition 'p_tile_no'.
+                               OPJ_UINT32 p_tile_no,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:141:21: style: The scope of the variable 'l_node' can be reduced. [variableScope]
+    opj_tgt_node_t *l_node = 00;
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:221:48: style: inconclusive: Function 'opj_t2_encode_packets' argument 3 names different: declaration 'tile' definition 'p_tile'. [funcArgNamesDifferent]
+                               opj_tcd_tile_t *p_tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:84:48: note: Function 'opj_t2_encode_packets' argument 3 names different: declaration 'tile' definition 'p_tile'.
+                               opj_tcd_tile_t *tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:221:48: note: Function 'opj_t2_encode_packets' argument 3 names different: declaration 'tile' definition 'p_tile'.
+                               opj_tcd_tile_t *p_tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:222:43: style: inconclusive: Function 'opj_t2_encode_packets' argument 4 names different: declaration 'maxlayers' definition 'p_maxlayers'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_maxlayers,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:85:43: note: Function 'opj_t2_encode_packets' argument 4 names different: declaration 'maxlayers' definition 'p_maxlayers'.
+                               OPJ_UINT32 maxlayers,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:222:43: note: Function 'opj_t2_encode_packets' argument 4 names different: declaration 'maxlayers' definition 'p_maxlayers'.
+                               OPJ_UINT32 p_maxlayers,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:223:42: style: inconclusive: Function 'opj_t2_encode_packets' argument 5 names different: declaration 'dest' definition 'p_dest'. [funcArgNamesDifferent]
+                               OPJ_BYTE *p_dest,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:86:42: note: Function 'opj_t2_encode_packets' argument 5 names different: declaration 'dest' definition 'p_dest'.
+                               OPJ_BYTE *dest,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:223:42: note: Function 'opj_t2_encode_packets' argument 5 names different: declaration 'dest' definition 'p_dest'.
+                               OPJ_BYTE *p_dest,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:225:43: style: inconclusive: Function 'opj_t2_encode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_max_len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:88:43: note: Function 'opj_t2_encode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'.
+                               OPJ_UINT32 len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:225:43: note: Function 'opj_t2_encode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'.
+                               OPJ_UINT32 p_max_len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:227:43: style: inconclusive: Function 'opj_t2_encode_packets' argument 9 names different: declaration 'tpnum' definition 'p_tp_num'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_tp_num,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:90:43: note: Function 'opj_t2_encode_packets' argument 9 names different: declaration 'tpnum' definition 'p_tp_num'.
+                               OPJ_UINT32 tpnum,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:227:43: note: Function 'opj_t2_encode_packets' argument 9 names different: declaration 'tpnum' definition 'p_tp_num'.
+                               OPJ_UINT32 p_tp_num,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:223:38: style: inconclusive: Function 'opj_tgt_destroy' argument 1 names different: declaration 'tree' definition 'p_tree'. [funcArgNamesDifferent]
+void opj_tgt_destroy(opj_tgt_tree_t *p_tree)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.h:105:38: note: Function 'opj_tgt_destroy' argument 1 names different: declaration 'tree' definition 'p_tree'.
+void opj_tgt_destroy(opj_tgt_tree_t *tree);
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:223:38: note: Function 'opj_tgt_destroy' argument 1 names different: declaration 'tree' definition 'p_tree'.
+void opj_tgt_destroy(opj_tgt_tree_t *p_tree)
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:228:42: style: inconclusive: Function 'opj_t2_encode_packets' argument 10 names different: declaration 'tppos' definition 'p_tp_pos'. [funcArgNamesDifferent]
+                               OPJ_INT32 p_tp_pos,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:91:42: note: Function 'opj_t2_encode_packets' argument 10 names different: declaration 'tppos' definition 'p_tp_pos'.
+                               OPJ_INT32 tppos,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:228:42: note: Function 'opj_t2_encode_packets' argument 10 names different: declaration 'tppos' definition 'p_tp_pos'.
+                               OPJ_INT32 p_tp_pos,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:236:36: style: inconclusive: Function 'opj_tgt_reset' argument 1 names different: declaration 'tree' definition 'p_tree'. [funcArgNamesDifferent]
+void opj_tgt_reset(opj_tgt_tree_t *p_tree)
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.h:110:36: note: Function 'opj_tgt_reset' argument 1 names different: declaration 'tree' definition 'p_tree'.
+void opj_tgt_reset(opj_tgt_tree_t *tree);
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:236:36: note: Function 'opj_tgt_reset' argument 1 names different: declaration 'tree' definition 'p_tree'.
+void opj_tgt_reset(opj_tgt_tree_t *p_tree)
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:229:43: style: inconclusive: Function 'opj_t2_encode_packets' argument 11 names different: declaration 'pino' definition 'p_pino'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_pino,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:92:43: note: Function 'opj_t2_encode_packets' argument 11 names different: declaration 'pino' definition 'p_pino'.
+                               OPJ_UINT32 pino,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:229:43: note: Function 'opj_t2_encode_packets' argument 11 names different: declaration 'pino' definition 'p_pino'.
+                               OPJ_UINT32 p_pino,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:230:44: style: inconclusive: Function 'opj_t2_encode_packets' argument 12 names different: declaration 't2_mode' definition 'p_t2_mode'. [funcArgNamesDifferent]
+                               J2K_T2_MODE p_t2_mode,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:93:44: note: Function 'opj_t2_encode_packets' argument 12 names different: declaration 't2_mode' definition 'p_t2_mode'.
+                               J2K_T2_MODE t2_mode,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:230:44: note: Function 'opj_t2_encode_packets' argument 12 names different: declaration 't2_mode' definition 'p_t2_mode'.
+                               J2K_T2_MODE p_t2_mode,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:374:42: style: inconclusive: Function 'opj_t2_decode_packets' argument 2 names different: declaration 't2' definition 'p_t2'. [funcArgNamesDifferent]
+                               opj_t2_t *p_t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:111:42: note: Function 'opj_t2_decode_packets' argument 2 names different: declaration 't2' definition 'p_t2'.
+                               opj_t2_t *t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:374:42: note: Function 'opj_t2_decode_packets' argument 2 names different: declaration 't2' definition 'p_t2'.
+                               opj_t2_t *p_t2,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:375:43: style: inconclusive: Function 'opj_t2_decode_packets' argument 3 names different: declaration 'tileno' definition 'p_tile_no'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_tile_no,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:112:43: note: Function 'opj_t2_decode_packets' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+                               OPJ_UINT32 tileno,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:375:43: note: Function 'opj_t2_decode_packets' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+                               OPJ_UINT32 p_tile_no,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:376:48: style: inconclusive: Function 'opj_t2_decode_packets' argument 4 names different: declaration 'tile' definition 'p_tile'. [funcArgNamesDifferent]
+                               opj_tcd_tile_t *p_tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:113:48: note: Function 'opj_t2_decode_packets' argument 4 names different: declaration 'tile' definition 'p_tile'.
+                               opj_tcd_tile_t *tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:376:48: note: Function 'opj_t2_decode_packets' argument 4 names different: declaration 'tile' definition 'p_tile'.
+                               opj_tcd_tile_t *p_tile,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:377:42: style: inconclusive: Function 'opj_t2_decode_packets' argument 5 names different: declaration 'src' definition 'p_src'. [funcArgNamesDifferent]
+                               OPJ_BYTE *p_src,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:114:42: note: Function 'opj_t2_decode_packets' argument 5 names different: declaration 'src' definition 'p_src'.
+                               OPJ_BYTE *src,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:377:42: note: Function 'opj_t2_decode_packets' argument 5 names different: declaration 'src' definition 'p_src'.
+                               OPJ_BYTE *p_src,
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:379:43: style: inconclusive: Function 'opj_t2_decode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'. [funcArgNamesDifferent]
+                               OPJ_UINT32 p_max_len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:116:43: note: Function 'opj_t2_decode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'.
+                               OPJ_UINT32 len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:379:43: note: Function 'opj_t2_decode_packets' argument 7 names different: declaration 'len' definition 'p_max_len'.
+                               OPJ_UINT32 p_max_len,
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:380:56: style: inconclusive: Function 'opj_t2_decode_packets' argument 8 names different: declaration 'cstr_info' definition 'p_cstr_index'. [funcArgNamesDifferent]
+                               opj_codestream_index_t *p_cstr_index,
+                                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.h:117:56: note: Function 'opj_t2_decode_packets' argument 8 names different: declaration 'cstr_info' definition 'p_cstr_index'.
+                               opj_codestream_index_t *cstr_info,
+                                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:380:56: note: Function 'opj_t2_decode_packets' argument 8 names different: declaration 'cstr_info' definition 'p_cstr_index'.
+                               opj_codestream_index_t *p_cstr_index,
+                                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:601:48: style: inconclusive: Function 'opj_t2_decode_packet' argument 1 names different: declaration 't2' definition 'p_t2'. [funcArgNamesDifferent]
+static OPJ_BOOL opj_t2_decode_packet(opj_t2_t* p_t2,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:101:48: note: Function 'opj_t2_decode_packet' argument 1 names different: declaration 't2' definition 'p_t2'.
+static OPJ_BOOL opj_t2_decode_packet(opj_t2_t* t2,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:601:48: note: Function 'opj_t2_decode_packet' argument 1 names different: declaration 't2' definition 'p_t2'.
+static OPJ_BOOL opj_t2_decode_packet(opj_t2_t* p_t2,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:602:54: style: inconclusive: Function 'opj_t2_decode_packet' argument 2 names different: declaration 'tile' definition 'p_tile'. [funcArgNamesDifferent]
+                                     opj_tcd_tile_t *p_tile,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:102:54: note: Function 'opj_t2_decode_packet' argument 2 names different: declaration 'tile' definition 'p_tile'.
+                                     opj_tcd_tile_t *tile,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:602:54: note: Function 'opj_t2_decode_packet' argument 2 names different: declaration 'tile' definition 'p_tile'.
+                                     opj_tcd_tile_t *p_tile,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:603:49: style: inconclusive: Function 'opj_t2_decode_packet' argument 3 names different: declaration 'tcp' definition 'p_tcp'. [funcArgNamesDifferent]
+                                     opj_tcp_t *p_tcp,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:103:49: note: Function 'opj_t2_decode_packet' argument 3 names different: declaration 'tcp' definition 'p_tcp'.
+                                     opj_tcp_t *tcp,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:603:49: note: Function 'opj_t2_decode_packet' argument 3 names different: declaration 'tcp' definition 'p_tcp'.
+                                     opj_tcp_t *p_tcp,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:604:57: style: inconclusive: Function 'opj_t2_decode_packet' argument 4 names different: declaration 'pi' definition 'p_pi'. [funcArgNamesDifferent]
+                                     opj_pi_iterator_t *p_pi,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:104:57: note: Function 'opj_t2_decode_packet' argument 4 names different: declaration 'pi' definition 'p_pi'.
+                                     opj_pi_iterator_t *pi,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:604:57: note: Function 'opj_t2_decode_packet' argument 4 names different: declaration 'pi' definition 'p_pi'.
+                                     opj_pi_iterator_t *p_pi,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:605:48: style: inconclusive: Function 'opj_t2_decode_packet' argument 5 names different: declaration 'src' definition 'p_src'. [funcArgNamesDifferent]
+                                     OPJ_BYTE *p_src,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:105:48: note: Function 'opj_t2_decode_packet' argument 5 names different: declaration 'src' definition 'p_src'.
+                                     OPJ_BYTE *src,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:605:48: note: Function 'opj_t2_decode_packet' argument 5 names different: declaration 'src' definition 'p_src'.
+                                     OPJ_BYTE *p_src,
+                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:606:51: style: inconclusive: Function 'opj_t2_decode_packet' argument 6 names different: declaration 'data_read' definition 'p_data_read'. [funcArgNamesDifferent]
+                                     OPJ_UINT32 * p_data_read,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:106:51: note: Function 'opj_t2_decode_packet' argument 6 names different: declaration 'data_read' definition 'p_data_read'.
+                                     OPJ_UINT32 * data_read,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:606:51: note: Function 'opj_t2_decode_packet' argument 6 names different: declaration 'data_read' definition 'p_data_read'.
+                                     OPJ_UINT32 * p_data_read,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:607:49: style: inconclusive: Function 'opj_t2_decode_packet' argument 7 names different: declaration 'max_length' definition 'p_max_length'. [funcArgNamesDifferent]
+                                     OPJ_UINT32 p_max_length,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:107:49: note: Function 'opj_t2_decode_packet' argument 7 names different: declaration 'max_length' definition 'p_max_length'.
+                                     OPJ_UINT32 max_length,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:607:49: note: Function 'opj_t2_decode_packet' argument 7 names different: declaration 'max_length' definition 'p_max_length'.
+                                     OPJ_UINT32 p_max_length,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:608:57: style: inconclusive: Function 'opj_t2_decode_packet' argument 8 names different: declaration 'pack_info' definition 'p_pack_info'. [funcArgNamesDifferent]
+                                     opj_packet_info_t *p_pack_info,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:108:57: note: Function 'opj_t2_decode_packet' argument 8 names different: declaration 'pack_info' definition 'p_pack_info'.
+                                     opj_packet_info_t *pack_info,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:608:57: note: Function 'opj_t2_decode_packet' argument 8 names different: declaration 'pack_info' definition 'p_pack_info'.
+                                     opj_packet_info_t *p_pack_info,
+                                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:649:49: style: inconclusive: Function 'opj_t2_encode_packet' argument 7 names different: declaration 'len' definition 'length'. [funcArgNamesDifferent]
+                                     OPJ_UINT32 length,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:82:49: note: Function 'opj_t2_encode_packet' argument 7 names different: declaration 'len' definition 'length'.
+                                     OPJ_UINT32 len,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:649:49: note: Function 'opj_t2_encode_packet' argument 7 names different: declaration 'len' definition 'length'.
+                                     OPJ_UINT32 length,
+                                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:255:22: style: Variable 'l_current_pi' is assigned a value that is never used. [unreadVariable]
+        l_current_pi = l_pi;
+                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:397:34: style: Variable 'l_img_comp' is assigned a value that is never used. [unreadVariable]
+    opj_image_comp_t* l_img_comp = 00;
+                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c:982:11: style: Variable 'p_src' is assigned a value that is never used. [unreadVariable]
+    p_src += l_nb_bytes_read;
+          ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:141:28: style: Variable 'l_node' is assigned a value that is never used. [unreadVariable]
+    opj_tgt_node_t *l_node = 00;
+                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:142:35: style: Variable 'l_parent_node' is assigned a value that is never used. [unreadVariable]
+    opj_tgt_node_t *l_parent_node = 00;
+                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c:143:36: style: Variable 'l_parent_node0' is assigned a value that is never used. [unreadVariable]
+    opj_tgt_node_t *l_parent_node0 = 00;
+                                   ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:3627:7: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    ++p_header_data;
+      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4250:7: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    ++p_data;
+      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4291:7: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    ++p_header_data;
+      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:5018:7: warning: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it? [uselessAssignmentPtrArg]
+    ++p_header_data;
+      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:5811:50: style: inconclusive: Boolean expression '!p_mcc_record->m_is_irreversible' is used in bitwise operation. Did you mean '&&'? [bitwiseOnBoolean]
+    l_tmcc = ((!p_mcc_record->m_is_irreversible) & 1U) << 16;
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:6711:41: style: inconclusive: Boolean expression 'image->comps[i].bpp!=12' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+        if ((image->comps[i].bpp != 12) | (image->comps[i].sgnd)) {
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:6728:41: style: inconclusive: Boolean expression 'image->comps[0].w>2048' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+        if (((image->comps[0].w > 2048) | (image->comps[0].h > 1080))) {
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:6739:41: style: inconclusive: Boolean expression 'image->comps[0].w>4096' is used in bitwise operation. Did you mean '||'? [bitwiseOnBoolean]
+        if (((image->comps[0].w > 4096) | (image->comps[0].h > 2160))) {
+                                        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/test_sparse_array.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1578:17: style: The scope of the variable 'l_temp' can be reduced. [variableScope]
+    OPJ_FLOAT32 l_temp;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1595:17: style: The scope of the variable 'l_temp' can be reduced. [variableScope]
+    OPJ_FLOAT64 l_temp;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:6213:18: style: The scope of the variable 'l_tccp' can be reduced. [variableScope]
+    opj_tccp_t * l_tccp;
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:6549:9: style: The scope of the variable 'i' can be reduced. [variableScope]
+    int i;
+        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8129:22: style: The scope of the variable 'l_src_mct_rec' can be reduced. [variableScope]
+    opj_mct_data_t * l_src_mct_rec, *l_dest_mct_rec;
+                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8129:38: style: The scope of the variable 'l_dest_mct_rec' can be reduced. [variableScope]
+    opj_mct_data_t * l_src_mct_rec, *l_dest_mct_rec;
+                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8130:43: style: The scope of the variable 'l_src_mcc_rec' can be reduced. [variableScope]
+    opj_simple_mcc_decorrelation_data_t * l_src_mcc_rec, *l_dest_mcc_rec;
+                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8130:59: style: The scope of the variable 'l_dest_mcc_rec' can be reduced. [variableScope]
+    opj_simple_mcc_decorrelation_data_t * l_src_mcc_rec, *l_dest_mcc_rec;
+                                                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8469:17: style: The scope of the variable 'l_current_tile' can be reduced. [variableScope]
+    opj_tcp_t * l_current_tile = 00;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8920:14: style: The scope of the variable 'l_data' can be reduced. [variableScope]
+    OPJ_BYTE l_data [2];
+             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1620:50: style: inconclusive: Function 'opj_j2k_check_poc_val' argument 4 names different: declaration 'numcomps' definition 'p_num_comps'. [funcArgNamesDifferent]
+                                      OPJ_UINT32 p_num_comps,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1233:50: note: Function 'opj_j2k_check_poc_val' argument 4 names different: declaration 'numcomps' definition 'p_num_comps'.
+                                      OPJ_UINT32 numcomps,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1620:50: note: Function 'opj_j2k_check_poc_val' argument 4 names different: declaration 'numcomps' definition 'p_num_comps'.
+                                      OPJ_UINT32 p_num_comps,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1621:50: style: inconclusive: Function 'opj_j2k_check_poc_val' argument 5 names different: declaration 'numlayers' definition 'p_num_layers'. [funcArgNamesDifferent]
+                                      OPJ_UINT32 p_num_layers,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1234:50: note: Function 'opj_j2k_check_poc_val' argument 5 names different: declaration 'numlayers' definition 'p_num_layers'.
+                                      OPJ_UINT32 numlayers,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:1621:50: note: Function 'opj_j2k_check_poc_val' argument 5 names different: declaration 'numlayers' definition 'p_num_layers'.
+                                      OPJ_UINT32 p_num_layers,
+                                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7480:44: style: inconclusive: Function 'opj_j2k_end_decompress' argument 1 names different: declaration 'j2k' definition 'p_j2k'. [funcArgNamesDifferent]
+OPJ_BOOL opj_j2k_end_decompress(opj_j2k_t *p_j2k,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:637:44: note: Function 'opj_j2k_end_decompress' argument 1 names different: declaration 'j2k' definition 'p_j2k'.
+OPJ_BOOL opj_j2k_end_decompress(opj_j2k_t *j2k,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7480:44: note: Function 'opj_j2k_end_decompress' argument 1 names different: declaration 'j2k' definition 'p_j2k'.
+OPJ_BOOL opj_j2k_end_decompress(opj_j2k_t *p_j2k,
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10053:51: style: inconclusive: Function 'opj_j2k_read_SQcd_SQcc' argument 2 names different: declaration 'compno' definition 'p_comp_no'. [funcArgNamesDifferent]
+                                       OPJ_UINT32 p_comp_no,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:341:51: note: Function 'opj_j2k_read_SQcd_SQcc' argument 2 names different: declaration 'compno' definition 'p_comp_no'.
+                                       OPJ_UINT32 compno,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10053:51: note: Function 'opj_j2k_read_SQcd_SQcc' argument 2 names different: declaration 'compno' definition 'p_comp_no'.
+                                       OPJ_UINT32 p_comp_no,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10389:41: style: inconclusive: Function 'j2k_dump_image_header' argument 1 names different: declaration 'image' definition 'img_header'. [funcArgNamesDifferent]
+void j2k_dump_image_header(opj_image_t* img_header, OPJ_BOOL dev_dump_flag,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:775:41: note: Function 'j2k_dump_image_header' argument 1 names different: declaration 'image' definition 'img_header'.
+void j2k_dump_image_header(opj_image_t* image, OPJ_BOOL dev_dump_flag,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10389:41: note: Function 'j2k_dump_image_header' argument 1 names different: declaration 'image' definition 'img_header'.
+void j2k_dump_image_header(opj_image_t* img_header, OPJ_BOOL dev_dump_flag,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10421:51: style: inconclusive: Function 'j2k_dump_image_comp_header' argument 1 names different: declaration 'comp' definition 'comp_header'. [funcArgNamesDifferent]
+void j2k_dump_image_comp_header(opj_image_comp_t* comp_header,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:785:51: note: Function 'j2k_dump_image_comp_header' argument 1 names different: declaration 'comp' definition 'comp_header'.
+void j2k_dump_image_comp_header(opj_image_comp_t* comp, OPJ_BOOL dev_dump_flag,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10421:51: note: Function 'j2k_dump_image_comp_header' argument 1 names different: declaration 'comp' definition 'comp_header'.
+void j2k_dump_image_comp_header(opj_image_comp_t* comp_header,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10981:37: style: inconclusive: Function 'opj_j2k_decode' argument 1 names different: declaration 'j2k' definition 'p_j2k'. [funcArgNamesDifferent]
+OPJ_BOOL opj_j2k_decode(opj_j2k_t * p_j2k,
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:814:36: note: Function 'opj_j2k_decode' argument 1 names different: declaration 'j2k' definition 'p_j2k'.
+OPJ_BOOL opj_j2k_decode(opj_j2k_t *j2k,
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10981:37: note: Function 'opj_j2k_decode' argument 1 names different: declaration 'j2k' definition 'p_j2k'.
+OPJ_BOOL opj_j2k_decode(opj_j2k_t * p_j2k,
+                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11186:47: style: inconclusive: Function 'opj_j2k_encode' argument 2 names different: declaration 'cio' definition 'p_stream'. [funcArgNamesDifferent]
+                        opj_stream_private_t *p_stream,
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:851:47: note: Function 'opj_j2k_encode' argument 2 names different: declaration 'cio' definition 'p_stream'.
+                        opj_stream_private_t *cio,
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11186:47: note: Function 'opj_j2k_encode' argument 2 names different: declaration 'cio' definition 'p_stream'.
+                        opj_stream_private_t *p_stream,
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11294:53: style: inconclusive: Function 'opj_j2k_end_compress' argument 2 names different: declaration 'cio' definition 'p_stream'. [funcArgNamesDifferent]
+                              opj_stream_private_t *p_stream,
+                                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.h:874:53: note: Function 'opj_j2k_end_compress' argument 2 names different: declaration 'cio' definition 'p_stream'.
+                              opj_stream_private_t *cio,
+                                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11294:53: note: Function 'opj_j2k_end_compress' argument 2 names different: declaration 'cio' definition 'p_stream'.
+                              opj_stream_private_t *p_stream,
+                                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7848:44: portability: Shifting signed 32-bit value by 31 bits is implementation-defined behaviour. See condition at line 7842. [shiftTooManyBitsSigned]
+    if ((p_j2k->m_cp.tdx) < (OPJ_UINT32)(1 <<
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7842:54: note: Assuming that condition 'p_j2k->m_cp.tcps->tccps->numresolutions>32' is not redundant
+            (p_j2k->m_cp.tcps->tccps->numresolutions > 32)) {
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7848:44: note: Shift
+    if ((p_j2k->m_cp.tdx) < (OPJ_UINT32)(1 <<
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7848:44: warning: Either the condition 'p_j2k->m_cp.tcps->tccps->numresolutions>32' is redundant or there is signed integer overflow for expression '1<<(p_j2k->m_cp.tcps->tccps->numresolutions-1U)'. [integerOverflowCond]
+    if ((p_j2k->m_cp.tdx) < (OPJ_UINT32)(1 <<
+                                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7842:54: note: Assuming that condition 'p_j2k->m_cp.tcps->tccps->numresolutions>32' is not redundant
+            (p_j2k->m_cp.tcps->tccps->numresolutions > 32)) {
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7848:44: note: Integer overflow
+    if ((p_j2k->m_cp.tdx) < (OPJ_UINT32)(1 <<
+                                           ^
+25/37 files checked 40% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:3627:5: style: Variable 'p_header_data' is assigned a value that is never used. [unreadVariable]
+    ++p_header_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4194:5: style: Variable 'l_current_data' is assigned a value that is never used. [unreadVariable]
+    ++l_current_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4250:5: style: Variable 'p_data' is assigned a value that is never used. [unreadVariable]
+    ++p_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4291:5: style: Variable 'p_header_data' is assigned a value that is never used. [unreadVariable]
+    ++p_header_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:4898:5: style: Variable 'l_current_data' is assigned a value that is never used. [unreadVariable]
+    ++l_current_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:5018:5: style: Variable 'p_header_data' is assigned a value that is never used. [unreadVariable]
+    ++p_header_data;
+    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:5046:27: style: Variable 'l_rates' is assigned a value that is never used. [unreadVariable]
+    OPJ_FLOAT32 * l_rates = 0;
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:5823:20: style: Variable 'l_current_data' is assigned a value that is never used. [unreadVariable]
+    l_current_data += 3;
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:7905:62: style: Variable 'l_marker_handler' is assigned a value that is never used. [unreadVariable]
+    const opj_dec_memory_marker_handler_t * l_marker_handler = 00;
+                                                             ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thix_manager.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8124:32: style: Variable 'l_current_tccp' is assigned a value that is never used. [unreadVariable]
+    opj_tccp_t *l_current_tccp = 00;
+                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8469:32: style: Variable 'l_current_tile' is assigned a value that is never used. [unreadVariable]
+    opj_tcp_t * l_current_tile = 00;
+                               ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tgt.c: _WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8629:62: style: Variable 'l_marker_handler' is assigned a value that is never used. [unreadVariable]
+    const opj_dec_memory_marker_handler_t * l_marker_handler = 00;
+                                                             ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thix_manager.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+26/37 files checked 41% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1275:27: style: Condition 'pos>=0' is always true [knownConditionTrueFalse]
+        for (i = pos; pos >= 0; i--) {
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1274:13: note: Assuming that condition 'pos>=0' is not redundant
+    if (pos >= 0) {
+            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1275:27: note: Condition 'pos>=0' is always true
+        for (i = pos; pos >= 0; i--) {
+                          ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:731:52: style: inconclusive: Function 'opj_get_encoding_parameters' argument 3 names different: declaration 'tileno' definition 'p_tileno'. [funcArgNamesDifferent]
+                                        OPJ_UINT32 p_tileno,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:146:53: note: Function 'opj_get_encoding_parameters' argument 3 names different: declaration 'tileno' definition 'p_tileno'.
+                                        OPJ_UINT32  tileno,
+                                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:731:52: note: Function 'opj_get_encoding_parameters' argument 3 names different: declaration 'tileno' definition 'p_tileno'.
+                                        OPJ_UINT32 p_tileno,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:982:61: style: inconclusive: Function 'opj_pi_create' argument 1 names different: declaration 'p_image' definition 'image'. [funcArgNamesDifferent]
+static opj_pi_iterator_t * opj_pi_create(const opj_image_t *image,
+                                                            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:196:61: note: Function 'opj_pi_create' argument 1 names different: declaration 'p_image' definition 'image'.
+static opj_pi_iterator_t * opj_pi_create(const opj_image_t *p_image,
+                                                            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:982:61: note: Function 'opj_pi_create' argument 1 names different: declaration 'p_image' definition 'image'.
+static opj_pi_iterator_t * opj_pi_create(const opj_image_t *image,
+                                                            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:983:25: style: inconclusive: Function 'opj_pi_create' argument 2 names different: declaration 'p_cp' definition 'cp'. [funcArgNamesDifferent]
+        const opj_cp_t *cp,
+                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:197:25: note: Function 'opj_pi_create' argument 2 names different: declaration 'p_cp' definition 'cp'.
+        const opj_cp_t *p_cp,
+                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:983:25: note: Function 'opj_pi_create' argument 2 names different: declaration 'p_cp' definition 'cp'.
+        const opj_cp_t *cp,
+                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1353:54: style: inconclusive: Function 'opj_pi_create_decode' argument 1 names different: declaration 'image' definition 'p_image'. [funcArgNamesDifferent]
+opj_pi_iterator_t *opj_pi_create_decode(opj_image_t *p_image,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:167:55: note: Function 'opj_pi_create_decode' argument 1 names different: declaration 'image' definition 'p_image'.
+opj_pi_iterator_t *opj_pi_create_decode(opj_image_t * image,
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1353:54: note: Function 'opj_pi_create_decode' argument 1 names different: declaration 'image' definition 'p_image'.
+opj_pi_iterator_t *opj_pi_create_decode(opj_image_t *p_image,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1354:51: style: inconclusive: Function 'opj_pi_create_decode' argument 2 names different: declaration 'cp' definition 'p_cp'. [funcArgNamesDifferent]
+                                        opj_cp_t *p_cp,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:168:52: note: Function 'opj_pi_create_decode' argument 2 names different: declaration 'cp' definition 'p_cp'.
+                                        opj_cp_t * cp,
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1354:51: note: Function 'opj_pi_create_decode' argument 2 names different: declaration 'cp' definition 'p_cp'.
+                                        opj_cp_t *p_cp,
+                                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1355:52: style: inconclusive: Function 'opj_pi_create_decode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'. [funcArgNamesDifferent]
+                                        OPJ_UINT32 p_tile_no)
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:169:52: note: Function 'opj_pi_create_decode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+                                        OPJ_UINT32 tileno);
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1355:52: note: Function 'opj_pi_create_decode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+                                        OPJ_UINT32 p_tile_no)
+                                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1552:64: style: inconclusive: Function 'opj_pi_initialise_encode' argument 1 names different: declaration 'image' definition 'p_image'. [funcArgNamesDifferent]
+opj_pi_iterator_t *opj_pi_initialise_encode(const opj_image_t *p_image,
+                                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:125:64: note: Function 'opj_pi_initialise_encode' argument 1 names different: declaration 'image' definition 'p_image'.
+opj_pi_iterator_t *opj_pi_initialise_encode(const opj_image_t *image,
+                                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1552:64: note: Function 'opj_pi_initialise_encode' argument 1 names different: declaration 'image' definition 'p_image'.
+opj_pi_iterator_t *opj_pi_initialise_encode(const opj_image_t *p_image,
+                                                               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1553:19: style: inconclusive: Function 'opj_pi_initialise_encode' argument 2 names different: declaration 'cp' definition 'p_cp'. [funcArgNamesDifferent]
+        opj_cp_t *p_cp,
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:126:19: note: Function 'opj_pi_initialise_encode' argument 2 names different: declaration 'cp' definition 'p_cp'.
+        opj_cp_t *cp,
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1553:19: note: Function 'opj_pi_initialise_encode' argument 2 names different: declaration 'cp' definition 'p_cp'.
+        opj_cp_t *p_cp,
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1554:20: style: inconclusive: Function 'opj_pi_initialise_encode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'. [funcArgNamesDifferent]
+        OPJ_UINT32 p_tile_no,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:127:20: note: Function 'opj_pi_initialise_encode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+        OPJ_UINT32 tileno,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1554:20: note: Function 'opj_pi_initialise_encode' argument 3 names different: declaration 'tileno' definition 'p_tile_no'.
+        OPJ_UINT32 p_tile_no,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1555:21: style: inconclusive: Function 'opj_pi_initialise_encode' argument 4 names different: declaration 't2_mode' definition 'p_t2_mode'. [funcArgNamesDifferent]
+        J2K_T2_MODE p_t2_mode)
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.h:128:21: note: Function 'opj_pi_initialise_encode' argument 4 names different: declaration 't2_mode' definition 'p_t2_mode'.
+        J2K_T2_MODE t2_mode);
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:1555:21: note: Function 'opj_pi_initialise_encode' argument 4 names different: declaration 't2_mode' definition 'p_t2_mode'.
+        J2K_T2_MODE p_t2_mode)
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c:994:28: style: Variable 'tccp' is assigned a value that is never used. [unreadVariable]
+    const opj_tccp_t *tccp = 00;
+                           ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thix_manager.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t2.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thix_manager.c: _WIN32...
+27/37 files checked 41% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:645:9: style: Condition '!tp->mutex' is always true [knownConditionTrueFalse]
+    if (!tp->mutex) {
+        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:644:33: note: Assignment 'tp->mutex=opj_mutex_create()', assigned value is 0
+    tp->mutex = opj_mutex_create();
+                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:645:9: note: Condition '!tp->mutex' is always true
+    if (!tp->mutex) {
+        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:692:18: style: Condition 'tp->cond==NULL' is always true [knownConditionTrueFalse]
+    if (tp->cond == NULL) {
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:691:31: note: Assignment 'tp->cond=opj_cond_create()', assigned value is 0
+    tp->cond = opj_cond_create();
+                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:692:18: note: Condition 'tp->cond==NULL' is always true
+    if (tp->cond == NULL) {
+                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:707:41: style: Condition 'tp->worker_threads[i].mutex==NULL' is always true [knownConditionTrueFalse]
+        if (tp->worker_threads[i].mutex == NULL) {
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:706:55: note: Assignment 'tp->worker_threads[i].mutex=opj_mutex_create()', assigned value is 0
+        tp->worker_threads[i].mutex = opj_mutex_create();
+                                                      ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:707:41: note: Condition 'tp->worker_threads[i].mutex==NULL' is always true
+        if (tp->worker_threads[i].mutex == NULL) {
+                                        ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tpix_manager.c ...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:714:40: style: Condition 'tp->worker_threads[i].cond==NULL' is always true [knownConditionTrueFalse]
+        if (tp->worker_threads[i].cond == NULL) {
+                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:713:53: note: Assignment 'tp->worker_threads[i].cond=opj_cond_create()', assigned value is 0
+        tp->worker_threads[i].cond = opj_cond_create();
+                                                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c:714:40: note: Condition 'tp->worker_threads[i].cond==NULL' is always true
+        if (tp->worker_threads[i].cond == NULL) {
+                                       ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tpix_manager.c: OPJ_STATIC;OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/thread.c: _WIN32...
+28/37 files checked 42% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tpix_manager.c: OPJ_STATIC;_WIN32...
+29/37 files checked 46% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tpix_manager.c: _WIN32...
+30/37 files checked 46% done
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/index.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c: OPJ_STATIC;_WIN32...
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2045:30: style: The if condition is the same as the previous if condition [duplicateCondition]
+        if (l_tile->numcomps >= 3) {
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2035:30: note: First condition
+        if (l_tile->numcomps >= 3) {
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2045:30: note: Second condition
+        if (l_tile->numcomps >= 3) {
+                             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2114:25: portability: inconclusive: Casting from float * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+                        (OPJ_BYTE*) l_tcp->m_mct_decoding_matrix,
+                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2436:21: portability: inconclusive: Casting from float * to unsigned char * is not portable due to different binary data representations on different platforms. [invalidPointerCast]
+                    (OPJ_BYTE*) p_tcd->tcp->m_mct_coding_matrix,
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:409:35: style: Variable 'n' is reassigned a value before the old one has been used. [redundantAssignment]
+                                n = 3 * (OPJ_UINT32)value - 2 + cblk->numpassesinlayers;
+                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:406:27: note: n is assigned
+                        n = cblk->numpassesinlayers;
+                          ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:409:35: note: n is overwritten
+                                n = 3 * (OPJ_UINT32)value - 2 + cblk->numpassesinlayers;
+                                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:545:21: style: The scope of the variable 'stable_thresh' can be reduced. [variableScope]
+        OPJ_FLOAT64 stable_thresh = 0;
+                    ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:569:29: style: The scope of the variable 'distoachieved' can be reduced. [variableScope]
+                OPJ_FLOAT64 distoachieved = 0;  /* fixed_quality */
+                            ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1638:24: style: The scope of the variable 'l_data_size' can be reduced. [variableScope]
+            OPJ_SIZE_T l_data_size;
+                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2373:16: style: The scope of the variable 'l_nb_elem' can be reduced. [variableScope]
+    OPJ_SIZE_T l_nb_elem, i;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2413:17: style: The scope of the variable 'l_data' can be reduced. [variableScope]
+    OPJ_BYTE ** l_data = 00;
+                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2601:16: style: The scope of the variable 'l_nb_elem' can be reduced. [variableScope]
+    OPJ_SIZE_T l_nb_elem;
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1355:41: style: inconclusive: Function 'opj_tcd_encode_tile' argument 5 names different: declaration 'p_len' definition 'p_max_length'. [funcArgNamesDifferent]
+                             OPJ_UINT32 p_max_length,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:374:41: note: Function 'opj_tcd_encode_tile' argument 5 names different: declaration 'p_len' definition 'p_max_length'.
+                             OPJ_UINT32 p_len,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1355:41: note: Function 'opj_tcd_encode_tile' argument 5 names different: declaration 'p_len' definition 'p_max_length'.
+                             OPJ_UINT32 p_max_length,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1446:41: style: inconclusive: Function 'opj_tcd_decode_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'. [funcArgNamesDifferent]
+OPJ_BOOL opj_tcd_decode_tile(opj_tcd_t *p_tcd,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:396:41: note: Function 'opj_tcd_decode_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+OPJ_BOOL opj_tcd_decode_tile(opj_tcd_t *tcd,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1446:41: note: Function 'opj_tcd_decode_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+OPJ_BOOL opj_tcd_decode_tile(opj_tcd_t *p_tcd,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1453:40: style: inconclusive: Function 'opj_tcd_decode_tile' argument 8 names different: declaration 'src' definition 'p_src'. [funcArgNamesDifferent]
+                             OPJ_BYTE *p_src,
+                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:403:40: note: Function 'opj_tcd_decode_tile' argument 8 names different: declaration 'src' definition 'p_src'.
+                             OPJ_BYTE *src,
+                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1453:40: note: Function 'opj_tcd_decode_tile' argument 8 names different: declaration 'src' definition 'p_src'.
+                             OPJ_BYTE *p_src,
+                                       ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1454:41: style: inconclusive: Function 'opj_tcd_decode_tile' argument 9 names different: declaration 'len' definition 'p_max_length'. [funcArgNamesDifferent]
+                             OPJ_UINT32 p_max_length,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:404:41: note: Function 'opj_tcd_decode_tile' argument 9 names different: declaration 'len' definition 'p_max_length'.
+                             OPJ_UINT32 len,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1454:41: note: Function 'opj_tcd_decode_tile' argument 9 names different: declaration 'len' definition 'p_max_length'.
+                             OPJ_UINT32 p_max_length,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1455:41: style: inconclusive: Function 'opj_tcd_decode_tile' argument 10 names different: declaration 'tileno' definition 'p_tile_no'. [funcArgNamesDifferent]
+                             OPJ_UINT32 p_tile_no,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:405:41: note: Function 'opj_tcd_decode_tile' argument 10 names different: declaration 'tileno' definition 'p_tile_no'.
+                             OPJ_UINT32 tileno,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1455:41: note: Function 'opj_tcd_decode_tile' argument 10 names different: declaration 'tileno' definition 'p_tile_no'.
+                             OPJ_UINT32 p_tile_no,
+                                        ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1456:54: style: inconclusive: Function 'opj_tcd_decode_tile' argument 11 names different: declaration 'cstr_info' definition 'p_cstr_index'. [funcArgNamesDifferent]
+                             opj_codestream_index_t *p_cstr_index,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:406:54: note: Function 'opj_tcd_decode_tile' argument 11 names different: declaration 'cstr_info' definition 'p_cstr_index'.
+                             opj_codestream_index_t *cstr_info,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1456:54: note: Function 'opj_tcd_decode_tile' argument 11 names different: declaration 'cstr_info' definition 'p_cstr_index'.
+                             opj_codestream_index_t *p_cstr_index,
+                                                     ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1457:47: style: inconclusive: Function 'opj_tcd_decode_tile' argument 12 names different: declaration 'manager' definition 'p_manager'. [funcArgNamesDifferent]
+                             opj_event_mgr_t *p_manager
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:407:47: note: Function 'opj_tcd_decode_tile' argument 12 names different: declaration 'manager' definition 'p_manager'.
+                             opj_event_mgr_t *manager);
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1457:47: note: Function 'opj_tcd_decode_tile' argument 12 names different: declaration 'manager' definition 'p_manager'.
+                             opj_event_mgr_t *p_manager
+                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1823:42: style: inconclusive: Function 'opj_tcd_free_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'. [funcArgNamesDifferent]
+static void opj_tcd_free_tile(opj_tcd_t *p_tcd)
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:151:42: note: Function 'opj_tcd_free_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+static void opj_tcd_free_tile(opj_tcd_t *tcd);
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1823:42: note: Function 'opj_tcd_free_tile' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+static void opj_tcd_free_tile(opj_tcd_t *p_tcd)
+                                         ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2688:20: style: inconclusive: Function 'opj_tcd_is_subband_area_of_interest' argument 5 names different: declaration 'x0' definition 'band_x0'. [funcArgNamesDifferent]
+        OPJ_UINT32 band_x0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:476:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 5 names different: declaration 'x0' definition 'band_x0'.
+        OPJ_UINT32 x0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2688:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 5 names different: declaration 'x0' definition 'band_x0'.
+        OPJ_UINT32 band_x0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2689:20: style: inconclusive: Function 'opj_tcd_is_subband_area_of_interest' argument 6 names different: declaration 'y0' definition 'band_y0'. [funcArgNamesDifferent]
+        OPJ_UINT32 band_y0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:477:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 6 names different: declaration 'y0' definition 'band_y0'.
+        OPJ_UINT32 y0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2689:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 6 names different: declaration 'y0' definition 'band_y0'.
+        OPJ_UINT32 band_y0,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2690:20: style: inconclusive: Function 'opj_tcd_is_subband_area_of_interest' argument 7 names different: declaration 'x1' definition 'band_x1'. [funcArgNamesDifferent]
+        OPJ_UINT32 band_x1,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:478:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 7 names different: declaration 'x1' definition 'band_x1'.
+        OPJ_UINT32 x1,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2690:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 7 names different: declaration 'x1' definition 'band_x1'.
+        OPJ_UINT32 band_x1,
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2691:20: style: inconclusive: Function 'opj_tcd_is_subband_area_of_interest' argument 8 names different: declaration 'y1' definition 'band_y1'. [funcArgNamesDifferent]
+        OPJ_UINT32 band_y1)
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.h:479:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 8 names different: declaration 'y1' definition 'band_y1'.
+        OPJ_UINT32 y1);
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2691:20: note: Function 'opj_tcd_is_subband_area_of_interest' argument 8 names different: declaration 'y1' definition 'band_y1'.
+        OPJ_UINT32 band_y1)
+                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2772:63: style: inconclusive: Function 'opj_tcd_is_whole_tilecomp_decoding' argument 1 names different: declaration 'tcd' definition 'p_tcd'. [funcArgNamesDifferent]
+static OPJ_BOOL opj_tcd_is_whole_tilecomp_decoding(opj_tcd_t *p_tcd,
+                                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:194:63: note: Function 'opj_tcd_is_whole_tilecomp_decoding' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+static OPJ_BOOL opj_tcd_is_whole_tilecomp_decoding(opj_tcd_t *tcd,
+                                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2772:63: note: Function 'opj_tcd_is_whole_tilecomp_decoding' argument 1 names different: declaration 'tcd' definition 'p_tcd'.
+static OPJ_BOOL opj_tcd_is_whole_tilecomp_decoding(opj_tcd_t *p_tcd,
+                                                              ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:732:33: style: Variable 'l_res' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_resolution_t *l_res = 00;
+                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:733:28: style: Variable 'l_band' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_band_t *l_band = 00;
+                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:734:34: style: Variable 'l_step_size' is assigned a value that is never used. [unreadVariable]
+    opj_stepsize_t * l_step_size = 00;
+                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1303:34: style: Variable 'l_res' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_resolution_t * l_res = 00;
+                                 ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1828:33: style: Variable 'l_res' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_resolution_t *l_res = 00;
+                                ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1829:28: style: Variable 'l_band' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_band_t *l_band = 00;
+                           ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1830:36: style: Variable 'l_precinct' is assigned a value that is never used. [unreadVariable]
+    opj_tcd_precinct_t *l_precinct = 00;
+                                   ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2413:24: style: Variable 'l_data' is assigned a value that is never used. [unreadVariable]
+    OPJ_BYTE ** l_data = 00;
+                       ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/pi.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convert.c: _WIN32...
+31/37 files checked 51% done
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c: _WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/convertbmp.c: _WIN32...
+32/37 files checked 79% done
+33/37 files checked 84% done
+34/37 files checked 91% done
+Checking /workspace/target/openjpeg-v2.3.1/src/bin/jp2/index.c: _WIN32...
+35/37 files checked 93% done
+36/37 files checked 95% done
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:1936:14: style: The scope of the variable 'type' can be reduced. [variableScope]
+    OPJ_BYTE type = T1_TYPE_MQ; /* BYPASS mode */
+             ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:395:16: style: inconclusive: Function 'opj_t1_dec_sigpass_step_raw' argument 6 names different: declaration 'row' definition 'ci'. [funcArgNamesDifferent]
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:86:16: note: Function 'opj_t1_dec_sigpass_step_raw' argument 6 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 row);
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:395:16: note: Function 'opj_t1_dec_sigpass_step_raw' argument 6 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:444:16: style: inconclusive: Function 'opj_t1_dec_sigpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'. [funcArgNamesDifferent]
+    OPJ_UINT32 ci,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:92:16: note: Function 'opj_t1_dec_sigpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 row,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:444:16: note: Function 'opj_t1_dec_sigpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 ci,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:758:16: style: inconclusive: Function 'opj_t1_dec_refpass_step_raw' argument 5 names different: declaration 'row' definition 'ci'. [funcArgNamesDifferent]
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:138:16: note: Function 'opj_t1_dec_refpass_step_raw' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 row);
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:758:16: note: Function 'opj_t1_dec_refpass_step_raw' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:790:16: style: inconclusive: Function 'opj_t1_dec_refpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'. [funcArgNamesDifferent]
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:144:16: note: Function 'opj_t1_dec_refpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 row);
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:790:16: note: Function 'opj_t1_dec_refpass_step_mqc' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 ci)
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:1148:16: style: inconclusive: Function 'opj_t1_dec_clnpass_step' argument 5 names different: declaration 'row' definition 'ci'. [funcArgNamesDifferent]
+    OPJ_UINT32 ci,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:156:16: note: Function 'opj_t1_dec_clnpass_step' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 row,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:1148:16: note: Function 'opj_t1_dec_clnpass_step' argument 5 names different: declaration 'row' definition 'ci'.
+    OPJ_UINT32 ci,
+               ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:1936:19: style: Variable 'type' is assigned a value that is never used. [unreadVariable]
+    OPJ_BYTE type = T1_TYPE_MQ; /* BYPASS mode */
+                  ^
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c:2278:19: style: Variable 'type' is assigned a value that is never used. [unreadVariable]
+    OPJ_BYTE type = T1_TYPE_MQ;
+                  ^
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c: OPJ_STATIC;_WIN32...
+Checking /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/t1.c: _WIN32...
+37/37 files checked 100% done

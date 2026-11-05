@@ -1,0 +1,24 @@
+==1== Memcheck, a memory error detector
+==1== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==1== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
+==1== Command: /workspace/target/build-v231-scanbuild/bin/opj_decompress -i /workspace/corpus/seeds/file9.jp2 -o /tmp/valgrind_out.pgm
+==1== 
+
+WARNING -> [PGM file] Only the first component
+           is written to the file
+[INFO] Start to read j2k main header (891).
+[INFO] Main header has been correctly decoded.
+[INFO] No decoded area parameters, set the decoded area to the whole image
+[INFO] Header of tile 1 / 1 has been read.
+[INFO] Stream reached its end !
+[INFO] Generated Outfile /tmp/valgrind_out.pgm
+decode time: 2263 ms
+==1== 
+==1== HEAP SUMMARY:
+==1==     in use at exit: 0 bytes in 0 blocks
+==1==   total heap usage: 496 allocs, 496 frees, 7,809,642 bytes allocated
+==1== 
+==1== All heap blocks were freed -- no leaks are possible
+==1== 
+==1== For lists of detected and suppressed errors, rerun with: -s
+==1== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

@@ -1,0 +1,13 @@
+Folder opened successfully
+
+File Number 0 "01_valid.jp2"
+
+File Number 1 "02_bad.jp2"
+ERROR -> opj_decompress: failed to read the header
+[INFO] Start to read j2k main header (891).
+[INFO] Main header has been correctly decoded.
+[INFO] No decoded area parameters, set the decoded area to the whole image
+[INFO] Header of tile 1 / 1 has been read.
+[INFO] Stream reached its end !
+[INFO] Generated Outfile /workspace/corpus/cve_test_dir/01_valid.ppm
+[ERROR] Malformed JP2 file format: second box must be file type box

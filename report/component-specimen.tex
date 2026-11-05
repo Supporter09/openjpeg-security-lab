@@ -1,0 +1,20 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tidal-code}
+\begin{document}
+\ReportTitle{Tidal code components}{Component validation specimen}{SoftSec / 5 November 2026}
+\begin{ReportCommand}{Command: multiline and long path}
+opj_decompress \
+  -i corpus/seeds/file9.jp2 \
+  -o /tmp/softsec/decompression/output_with_a_deliberately_long_name_to_check_wrapping.pgm
+\end{ReportCommand}
+\begin{ReportOutput}{Output: selectable text}
+[ERROR] Malformed JP2 file format: second box must be file type box
+Exit code: 1
+\end{ReportOutput}
+\begin{ReportCode}[language=C,numbers=left]{Code: bounds check (illustrative)}
+int valid_index(unsigned index, unsigned count) {
+    // Structural example, not an OpenJPEG patch.
+    return index < count;
+}
+\end{ReportCode}
+\end{document}

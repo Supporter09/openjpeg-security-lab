@@ -1,0 +1,36 @@
+========================================================================
+SoftSec IT4508E - Milestone 1 Verification Run
+Timestamp: 2026-11-05T10:47:51Z
+Host Platform: Linux x86_64
+Target Binary: /workspace/target/build-asan/bin/opj_decompress
+========================================================================
+
+------------------------------------------------------------------------
+Test 1: Verification of Valid JP2 Decompression under ASan
+------------------------------------------------------------------------
+File Name:   file9.jp2
+File Size:   300208 bytes
+SHA-256:     6dfea011b013b62353fedcce9520e7c061dbbe8bf0c06d9edad4ac8889274b91
+Command:     /workspace/target/build-asan/bin/opj_decompress -i /workspace/corpus/seeds/file9.jp2 -o /tmp/test_valid_output.pgm
+Exit Code:   0
+Duration:    272 ms
+Log:         /workspace/evidence/asan/milestone1_valid_asan.log
+[+] SUCCESS: Valid JP2 image decoded cleanly with Exit Code 0 and ZERO ASan errors.
+
+------------------------------------------------------------------------
+Test 2: Verification of Damaged JP2 Clean Rejection under ASan
+------------------------------------------------------------------------
+File Name:   corrupted_truncated_box.jp2
+File Size:   24 bytes
+SHA-256:     411a44fb09046734e8820fdb0734c284eed86927f5593d9c35f9a3ec58f10823
+Corruption:  Truncated container with crafted 0x7F000000 box length field
+Command:     /workspace/target/build-asan/bin/opj_decompress -i /workspace/corpus/corrupted/corrupted_truncated_box.jp2 -o /tmp/test_corrupted_output.pgm
+Exit Code:   1
+Log:         /workspace/evidence/asan/milestone1_corrupted_asan.log
+[+] SUCCESS: Decoder cleanly and gracefully rejected corrupted input with non-zero exit code (1).
+[+] AddressSanitizer confirmed: NO heap-buffer-overflow, NO use-after-free, NO memory leaks.
+
+========================================================================
+[+] Milestone 1 Practical Verification COMPLETE.
+    Summary saved to: /workspace/evidence/metrics/milestone1_summary.json
+========================================================================
