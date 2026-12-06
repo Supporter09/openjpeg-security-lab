@@ -13,7 +13,7 @@ mkdir -p "${CRASHES_DIR}" "${LOG_DIR}" "${METRICS_DIR}"
 NUM_ITERATIONS="${1:-100}"
 echo "[*] Starting Radamsa black-box mutation baseline (${NUM_ITERATIONS} iterations)..."
 
-SEEDS=(${SEEDS_DIR}/*.jp2)
+SEEDS=("${SEEDS_DIR}"/*.jp2)
 if [ ${#SEEDS[@]} -eq 0 ]; then
     echo "[!] No seeds found in ${SEEDS_DIR}" >&2
     exit 1

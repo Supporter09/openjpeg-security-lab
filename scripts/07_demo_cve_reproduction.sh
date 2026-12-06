@@ -44,7 +44,7 @@ if [ ! -x "${BIN_V231}" ]; then
     echo -e "${RED}[!] OpenJPEG v2.3.1 binary not found at ${BIN_V231}.${RESET}" >&2
     echo -e "${YELLOW}[*] Building OpenJPEG v2.3.1 with AddressSanitizer...${RESET}"
     mkdir -p "${WORKSPACE_ROOT}/target/build-v231-asan"
-    cd "${WORKSPACE_ROOT}/target/build-v231-asan"
+    cd "${WORKSPACE_ROOT}/target/build-v231-asan" || exit 1
     cmake "${WORKSPACE_ROOT}/target/openjpeg-v2.3.1" \
         -DCMAKE_C_COMPILER=clang \
         -DCMAKE_BUILD_TYPE=Debug \
@@ -102,8 +102,7 @@ echo -e "${BOLD}${CYAN}---------------------------------------------------------
 echo -e "${YELLOW}[*] Command: ${BIN_V254} -ImgDir ${TEST_DIR} -OutFor pgm${RESET}"
 
 V254_LOG="${LOG_DIR}/cve_2020_15389_v254_patched.log"
-EXIT_V254=0
-"${BIN_V254}" -ImgDir "${TEST_DIR}" -OutFor pgm > "${V254_LOG}" 2>&1 || EXIT_V254=$?
+"${BIN_V254}" -ImgDir "${TEST_DIR}" -OutFor pgm > "${V254_LOG}" 2>&1 || true
 
 if ! grep -q "AddressSanitizer" "${V254_LOG}"; then
     echo -e "\n${BOLD}${GREEN}[+] SUCCESS: Zero AddressSanitizer errors detected on v2.5.4!${RESET}"
