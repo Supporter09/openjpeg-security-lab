@@ -1,5 +1,7 @@
 # OpenJPEG Security Lab
 
+[![DevSecOps CI](https://github.com/Supporter09/openjpeg-security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Supporter09/openjpeg-security-lab/actions/workflows/ci.yml)
+
 ![OpenJPEG Security Lab workflow](docs/assets/security-lab.svg)
 
 **Static analysis, fuzzing and sanitizer-based validation for [OpenJPEG](https://github.com/uclouvain/openjpeg).**

@@ -1,0 +1,15 @@
+title = "Gitleaks Security Repo Baseline"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore benign test fixtures, defanged IOCs, and sample hashes"
+paths = [
+  '''tests/fixtures/.*''',
+  '''docs/.*\.drawio$''',
+]
+regexes = [
+  '''hxxps?://''',
+  '''EXAMPLE_[A-Z0-9_]+_TOKEN''',
+]

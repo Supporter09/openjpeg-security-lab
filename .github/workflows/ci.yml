@@ -1,0 +1,29 @@
+name: DevSecOps CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    uses: Supporter09/devsecops-templates/.github/workflows/reusable-core.yml@v1
+    permissions:
+      contents: read
+      security-events: write
+
+  netsec:
+    uses: Supporter09/devsecops-templates/.github/workflows/reusable-netsec.yml@v1
+    permissions:
+      contents: read
+      security-events: write
