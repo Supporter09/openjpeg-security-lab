@@ -1,128 +1,159 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[progress]{tidal-report}
 \usepackage{tidal-code}
+\usepackage{graphicx}
 \usepackage{xurl}
-\usetikzlibrary{shapes.geometric,calc}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcommand{\ReportPath}[1]{\nolinkurl{#1}}
-\hypersetup{pdftitle={OpenJPEG Security Analysis: Initial Results}}
+\hypersetup{pdftitle={OpenJPEG Security Analysis: Baseline, CVE Regression and Overnight Directed Fuzzing}}
 
 \begin{document}
-\ReportTitle{OpenJPEG Security Analysis: Initial Results}
-{Threat model, sanitizer baseline and three-tool evaluation}
+\ReportTitle{OpenJPEG Security Analysis}
+{Threat model, sanitizer baseline, CVE-2020-15389 regression and 8-hour 4-core directed fuzzing}
 {Hanoi University of Science and Technology / SoICT\\
-IT4508E -- Software Security / Project Group / November 2026}
+IT4508E -- Software Security / Project Group / December 2026}
 
 \begin{abstract}
-We evaluate \textbf{OpenJPEG v2.5.4} using static analysis, mutation fuzzing and coverage-guided fuzzing. An Ubuntu 22.04 x86\_64 container provides the test environment. A valid JP2 image decoded successfully, and a malformed input was rejected; neither test produced a reported AddressSanitizer error. Radamsa generated 200 test inputs in 92 seconds with no reported sanitizer violation. AFL++ recorded 10,353 executions in 369 seconds, 469 new queue inputs and no saved crashes or hangs. These results establish an initial testing baseline. Unequal run budgets and seed configurations prevent a direct effectiveness ranking, and the absence of observed crashes does not establish decoder safety.
+We evaluate \textbf{OpenJPEG} (\textbf{v2.5.4} baseline and \textbf{v2.3.1} historical target) inside a reproducible Ubuntu 22.04 \texttt{x86\_64} container using static analysis (Cppcheck 2.7), mutation testing (Radamsa 0.8a), coverage-guided fuzzing (AFL++ 4.00c), and runtime sanitizers (ASan/UBSan). On v2.5.4, baseline verification confirmed clean valid decoding, malformed-input rejection, and zero sanitizer violations across Radamsa (200 inputs) and CLI AFL++ (10,353 executions). On v2.3.1, we reproduced historical \textbf{CVE-2020-15389} (Heap-Use-After-Free in \texttt{opj\_image\_destroy}, fixed in v2.5.4) and executed an \textbf{8-hour 4-core directed fuzzing campaign} (\texttt{main}, \texttt{cmplog}, \texttt{mopt}, \texttt{ubsan}) targeting eight core codec modules. The campaign achieved \textbf{236.69 million executions} (\textbf{8,218.9 exec/s}), raised directed edge coverage to \textbf{60.03\%} (5,518 / 9,192 edges), and recorded \textbf{488 raw crashes} and \textbf{125 hangs}. Replaying all 488 crashes against a standalone ASan+UBSan binary confirmed \textbf{0 memory-corruption errors} and \textbf{14 unique Undefined Behavior locations}: 7 signed integer overflows in \texttt{dwt.c} and 7 null-pointer zero-offset operations in \texttt{tcd.c}/\texttt{dwt.c}.
 \end{abstract}
 
 \section{Target and Threat Model}
-\ReportLink{https://github.com/uclouvain/openjpeg}{\textbf{OpenJPEG}} parses JP2 containers and JPEG 2000 codestreams. We test release \textbf{v2.5.4} through \texttt{opj\_decompress}. The attacker controls the input file; the compiler settings and execution environment are outside the attacker's control. The assets are \textbf{memory confidentiality}, \textbf{process integrity} and \textbf{availability}.
+\ReportLink{https://github.com/uclouvain/openjpeg}{\textbf{OpenJPEG}} is an open-source C codec for JP2 containers and JPEG 2000 codestreams. We evaluate current release \textbf{v2.5.4} through \texttt{opj\_decompress} and historical release \textbf{v2.3.1} through both \texttt{opj\_decompress} and a persistent-mode harness (\ReportPath{fuzz/directed_harness.c}). The attacker controls the input file; compiler flags and the execution environment remain outside attacker control. Primary security assets are \textbf{memory confidentiality}, \textbf{process integrity}, and \textbf{availability}.
 
-The attack surface spans container box lengths and types, codestream markers, and tile reconstruction (Figure~\ref{fig:arch}). STRIDE guides the analysis of tampering, information disclosure, denial of service and potential privilege escalation. These are \textbf{threat hypotheses}, not confirmed vulnerabilities.
+The attack surface spans container box parsing (\texttt{jp2.c}), codestream headers and packet iteration (\texttt{j2k.c}, \texttt{pi.c}), and Tier-1/Tier-2/Wavelet tile reconstruction (\texttt{t1.c}, \texttt{t2.c}, \texttt{tcd.c}, \texttt{mct.c}, \texttt{dwt.c}). Figure~\ref{fig:arch} illustrates the containerized evaluation architecture and tool pipeline.
 
 \begin{figure*}[htbp]
 \centering
-\resizebox{\linewidth}{!}{%
-\begin{tikzpicture}[
-    box/.style={rectangle, draw=TidalBlue, fill=TidalPale, rounded corners, minimum height=1cm, minimum width=2.4cm, align=center, font=\small},
-    parser/.style={rectangle, draw=TidalBlue, fill=TidalHeader, rounded corners, minimum height=1cm, minimum width=2.8cm, align=center, font=\small},
-    tool/.style={rectangle, draw=TidalBlue, fill=TidalPale, rounded corners, minimum height=1cm, minimum width=2.5cm, align=center, font=\small},
-    arrow/.style={-{Latex[length=2.5mm]}, thick, color=TidalBlue}
-]
-    % Attack surface
-    \node[box, fill=TidalHeader, draw=TidalBlue] (input) at (0, 0) {\textbf{Untrusted File Input}\\ \ReportPath{arbitrary .jp2 / .j2k}};
-    \node[box] (cli) at (3.5, 0) {\textbf{CLI Entry Point}\\ \texttt{opj\_decompress.c}};
-    \node[parser] (jp2) at (7.5, 1.2) {\textbf{JP2 Container Parser}\\ \texttt{jp2.c} (Box length, type)};
-    \node[parser] (j2k) at (7.5, -1.2) {\textbf{J2K Codestream Decoder}\\ \texttt{j2k.c} (SIZ, COD, QCD, SOT)};
-    \node[parser, fill=TidalHeader, draw=TidalBlue] (tile) at (12, 0) {\textbf{Wavelet \& Tier-1/2 Reconstruct}\\ \texttt{tcd.c, t1.c, dwt.c}};
-
-    % Tools
-    \node[tool] (cppcheck) at (3.5, 3.2) {\textbf{Tool 1: Cppcheck}\\ Static AST Dataflow};
-    \node[tool] (radamsa) at (0, -3.2) {\textbf{Tool 2: Radamsa}\\ Black-box Mutation};
-    \node[tool] (afl) at (3.5, -3.2) {\textbf{Tool 3: AFL++}\\ Coverage Guided};
-    \node[box, fill=TidalPale, draw=TidalBlue] (asan) at (8, -3.2) {\textbf{Common Instrument}\\ AddressSanitizer (ASan)};
-
-    % Arrows
-    \draw[arrow] (input) -- (cli);
-    \draw[arrow] (cli) |- (jp2);
-    \draw[arrow] (cli) |- (j2k);
-    \draw[arrow] (jp2) -| (tile);
-    \draw[arrow] (j2k) -| (tile);
-
-    \draw[arrow, dashed] (cppcheck) -- (cli);
-    \draw[arrow, dashed] (cppcheck) -| (jp2);
-    \draw[arrow] (radamsa) -- (input);
-    \draw[arrow] (afl) -- (cli);
-    \draw[arrow] (asan) -- (afl);
-\end{tikzpicture}}
-\caption{OpenJPEG input path and analysis tools. Dashed arrows indicate source inspection.}
+\includegraphics[width=\linewidth]{../docs/assets/lab-architecture.png}
+\caption{OpenJPEG security lab architecture inside the Ubuntu 22.04 Docker environment. Dashed arrows denote static inspection, configuration inputs, and coverage feedback.}
 \label{fig:arch}
 \end{figure*}
 
 \section{Evaluation Setup}
-All target builds and test campaigns run inside an \textbf{Ubuntu 22.04 x86\_64} Docker environment. The analysis tools serve complementary roles:
+All builds and campaigns run inside an \textbf{Ubuntu 22.04 \texttt{linux/amd64}} Docker container (\ReportPath{docker/Dockerfile}). Four complementary techniques are combined:
 \begin{itemize}
-\item \textbf{Cppcheck 2.7}: inspects C sources in \ReportPath{src/lib/openjp2/} and \ReportPath{src/bin/jp2/}; diagnostics require manual validation.
-\item \textbf{Radamsa 0.8a}: mutates valid seeds and executes an AddressSanitizer/UndefinedBehaviorSanitizer build with \ReportPath{-fsanitize=address,undefined -g -O1}.
-\item \textbf{AFL++ 4.00c}: uses coverage feedback, compact seeds in \ReportPath{corpus/afl_seeds} and a JPEG 2000 dictionary in \ReportPath{corpus/jp2.dict}. AddressSanitizer is enabled in its build.
+\item \textbf{Cppcheck 2.7}: inspects C sources in \ReportPath{src/lib/openjp2/} and \ReportPath{src/bin/jp2/} to identify static review candidates.
+\item \textbf{Radamsa 0.8a}: mutates valid JP2 seeds and executes an ASan+UBSan build (\ReportPath{-fsanitize=address,undefined -g -O1}).
+\item \textbf{AFL++ 4.00c (CLI Baseline)}: runs \texttt{opj\_decompress} on v2.5.4 with compact seeds and \ReportPath{corpus/jp2.dict}.
+\item \textbf{AFL++ 4.00c (4-Core Directed Fuzzing)}: targets v2.3.1 via a persistent shared-memory harness (\ReportPath{fuzz/directed_harness.c}) with LLVM allowlist instrumentation (\ReportPath{fuzz/afl_allowlist.txt}) focused on 8 core modules (\texttt{t1.c}, \texttt{t2.c}, \texttt{pi.c}, \texttt{j2k.c}, \texttt{jp2.c}, \texttt{tcd.c}, \texttt{mct.c}, \texttt{dwt.c}). Four synchronized workers run in parallel for 8 hours (28,800\,s): \texttt{main} (ASan, \texttt{-p fast}), \texttt{cmplog} (ASan + CmpLog, \texttt{-p explore}), \texttt{mopt} (ASan + MOpt, \texttt{-L 0 -p rare}), and \texttt{ubsan} (UBSan, \texttt{-p coe}).
 \end{itemize}
-AddressSanitizer detects memory errors during execution~\cite{asan}; AFL++ uses feedback to retain inputs that exercise new paths~\cite{aflpp}. Different budgets and seeds make these campaigns descriptive baselines.
+AddressSanitizer detects heap/stack memory errors during execution~\cite{asan}; AFL++ retains inputs exercising new control-flow edges~\cite{aflpp}. Every saved crash is replayed offline against a standalone ASan+UBSan triage binary (\ReportPath{scripts/09_overnight_multicore_dgf.sh}).
 
 \section{Results}
-\subsection{Decoder Baseline}
-The verification script \ReportPath{scripts/03_verify_milestone1.sh} checks one valid and one malformed input with leak detection enabled.
+\subsection{Decoder Baseline and Historical CVE-2020-15389 Regression}
+\textbf{Valid and malformed inputs (v2.5.4).} The verification script \ReportPath{scripts/03_verify_milestone1.sh} decoded the 300,208-byte \texttt{file9.jp2} with \textbf{exit code 0} in \textbf{272\,ms} and no sanitizer error. A 24-byte truncated input with \texttt{0x7F000000} at offset 16 returned \textbf{exit code 1} with a clean box-type rejection and no sanitizer error (\ReportPath{evidence/metrics/milestone1_summary.json}).
 
-\textbf{Valid input.} The 300,208-byte \texttt{file9.jp2} decoded with \textbf{exit code 0} in \textbf{272 ms}. Its saved log contains no reported sanitizer error.
-\begin{ReportCommand}{Valid-input invocation (from the project root)}
-target/build-asan/bin/opj_decompress \
-  -i corpus/seeds/file9.jp2 -o /tmp/test_valid_output.pgm
-\end{ReportCommand}
-
-\textbf{Malformed input.} A 24-byte truncated file with a four-byte overwrite of \texttt{0x7F000000} at offset 16 returned \textbf{exit code 1}, without a reported sanitizer error. The output shows rejection of the second-box type; it does not demonstrate traversal of the oversized-length handling path.
-\begin{ReportOutput}{Malformed-input rejection (saved output)}
+\begin{ReportOutput}{Malformed-input rejection on v2.5.4 (saved output)}
 ERROR -> opj_decompress: failed to read the header
 [ERROR] Malformed JP2 file format: second box must be file type box
 \end{ReportOutput}
-Input SHA-256 values and exit codes remain in \ReportPath{evidence/metrics/milestone1_summary.json}; raw outputs are in \ReportPath{evidence/asan/}. These observations apply to the two tested files only.
 
-\subsection{Initial Tool Campaigns}
-Table~\ref{tab:results} summarizes the recorded dynamic campaigns. Radamsa produced \textbf{184 clean rejections} and \textbf{16 successful decodes}. AFL++ recorded \textbf{2,744 edges}, \textbf{16.65\% bitmap coverage} and \textbf{100\% stability}. Bitmap coverage is an instrumentation-specific metric, not the percentage of all source code tested.
+\textbf{CVE-2020-15389 reproduction (v2.3.1 vs.\ v2.5.4).} Using \ReportPath{scripts/07_demo_cve_reproduction.sh}, passing a directory containing a valid JP2 followed by a malformed JP2 to \texttt{opj\_decompress} on \textbf{v2.3.1} triggered a confirmed \textbf{Heap-Use-After-Free} (8-byte read) in \texttt{opj\_image\_destroy} at \texttt{image.c:95} (\ReportPath{evidence/asan/cve_2020_15389_reproduction.log}). Replaying the identical input directory against \textbf{v2.5.4} produced a clean error exit with zero ASan findings (\ReportPath{evidence/asan/cve_2020_15389_v254_patched.log}).
 
-\clearpage
+\subsection{Static Analysis and Initial Dynamic Baselines}
+\textbf{Cppcheck 2.7.} The v2.5.4 scan recorded 103 warning-level and 3 error-level diagnostics (\ReportPath{evidence/static_analysis/}), flagging review candidates in \texttt{dwt.c} (orientation indexing), \texttt{opj\_malloc.c} (aligned allocation), and \texttt{j2k.c} (signed shift). Static warnings represent candidates requiring manual reachability validation, not confirmed defects.
+
+\textbf{Short dynamic baselines.} On v2.5.4, Radamsa executed 200 mutated inputs in 92\,s (184 clean rejections, 16 decodes, 0 sanitizer violations), and CLI AFL++ completed 10,353 executions in 369\,s (28.0\,exec/s, 2,744 edges / 16.65\% coverage, 0 crashes). Short single-core directed runs on v2.3.1 raised throughput to 3,563\,exec/s and edge coverage to 50.91\% (4,668 edges) in 29 minutes (Table~\ref{tab:campaigns}).
+
 \begin{table}[htbp]
 \centering
-\caption{Recorded fuzzing campaigns; budgets and seeds are not matched.}
-\label{tab:results}
-\small
-\begin{tabularx}{\linewidth}{|Y|Y|Y|}
+\caption{Progression across dynamic testing campaigns (v2.5.4 baseline to v2.3.1 overnight 4-core DGF).}
+\label{tab:campaigns}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{|Y|l|r|r|r|r|r|}
 \hline\TableHead
-\textbf{Metric} & \textbf{Radamsa 0.8a} & \textbf{AFL++ 4.00c} \\
+\textbf{Campaign} & \textbf{Target} & \textbf{Time} & \textbf{Execs} & \textbf{Speed} & \textbf{Peak Cov.} & \textbf{Crashes / Hangs} \\
 \hline
-Elapsed time & 92 s & 369 s \\
+Radamsa baseline & v2.5.4 CLI & 92\,s & 200 & 2.2/s & --- & 0 / 0 \\
 \hline
-Test count & 200 inputs & 10,353 executions \\
+AFL++ CLI baseline & v2.5.4 CLI & 369\,s & 10,353 & 28.0/s & 16.65\% & 0 / 0 \\
 \hline
-Throughput & 2.17 inputs/s* & 28.01 executions/s \\
+Directed DGF (short) & v2.3.1 harness & 299\,s & 257,514 & 860.5/s & 41.52\% & 0 / 0 \\
 \hline
-Reported failures & 0 sanitizer violations & 0 saved crashes; 0 saved hangs \\
+Directed DGF (mode 1) & v2.3.1 harness & 1,746\,s & 6.22\,M & 3,563.0/s & 50.91\% & 0 / 8 \\
 \hline
-Feedback growth & Not recorded & 469 new queue inputs \\
+\textbf{Overnight 4-Core DGF} & \textbf{v2.3.1 harness} & \textbf{28,800\,s} & \textbf{236.69\,M} & \textbf{8,218.9/s} & \textbf{60.03\%} & \textbf{488 / 125} \\
 \hline
 \end{tabularx}
-\TableNote{*Derived as 200/92. These rates do not establish relative tool performance. Sources: \ReportPath{evidence/metrics/radamsa_metrics.json} and \ReportPath{evidence/metrics/afl_metrics.json}.}
+\TableNote{Sources: \ReportPath{evidence/metrics/radamsa_metrics.json}, \ReportPath{afl_metrics.json}, \ReportPath{afl_directed_v2.3.1_mode_1_metrics.json}, and \ReportPath{overnight_v2.3.1_summary.json}.}
 \end{table}
 
-\textbf{Static analysis identifies review candidates, not confirmed defects.} The full Cppcheck artifact contains 103 warning-level and three error-level entries. Selected candidates concern orientation indexing in \texttt{dwt.c}, aligned allocation in \texttt{opj\_malloc.c}, and a signed shift in \texttt{j2k.c}. Attacker reachability and the allocation warning's validity require further checking; no exploitability claim follows from these diagnostics. The raw artifact is retained in \ReportPath{evidence/static_analysis/}.
+\subsection{Overnight 4-Core Directed Fuzzing (OpenJPEG v2.3.1)}
+To evaluate sustained greybox exploration, we ran a 4-worker synchronized AFL++ campaign for 8 hours (Figure~\ref{fig:overnight}). Persistent shared-memory execution and LLVM allowlist instrumentation increased combined throughput by \textbf{293$\times$} over the CLI baseline (28.0 to 8,218.9\,exec/s) and expanded directed edge coverage from \textbf{41.52\% to 60.03\%} (5,518 / 9,192 edges on \texttt{cmplog}, Figure~\ref{fig:progression}).
 
-\section{Limitations and Next Steps}
-The current evidence covers \textbf{two baseline inputs and short, unequal fuzzing campaigns}. It does not show that OpenJPEG is free of vulnerabilities or that one tool detects more bugs. The dictionary's effect is also unmeasured without a matched run that disables it. Static diagnostic totals need reconciliation before reporting a complete severity breakdown.
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../docs/assets/overnight-fuzzing-architecture.png}
+\caption{8-hour 4-core directed fuzzing topology and offline ASan+UBSan crash triage pipeline for OpenJPEG v2.3.1.}
+\label{fig:overnight}
+\end{figure*}
 
-The next evaluation should use \textbf{matched seeds, time budgets and resource limits}, repeat each campaign, and compare coverage with common instrumentation. Static candidates need source-level reachability checks and reproducing inputs. Any crash should be deduplicated and replayed under sanitizers before classification.
+\begin{figure*}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../docs/assets/fuzzing-progression.png}
+\caption{Quantitative fuzzing progression: (a) peak edge coverage and throughput across campaigns; (b) per-worker execution volume and findings during the 8-hour overnight run.}
+\label{fig:progression}
+\end{figure*}
+
+Table~\ref{tab:workers} details each worker's contribution. The \texttt{cmplog} worker executed the highest volume (84.42\,M) and reached peak coverage (60.03\%, 7,515 corpus seeds), while \texttt{main} completed 53 full queue cycles at 99.98\% stability. All three ASan workers (161.38\,M combined executions) recorded \textbf{0 crashes}, whereas the \texttt{ubsan} worker saved \textbf{488 raw crashes} (all \texttt{sig:04} traps) and all workers collectively saved \textbf{125 hangs} ($>$1,000\,ms).
+
+\begin{table}[htbp]
+\centering
+\caption{Per-worker breakdown for the 8-hour (28,800\,s) OpenJPEG v2.3.1 directed campaign.}
+\label{tab:workers}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{|l|Y|r|r|r|r|r|r|}
+\hline\TableHead
+\textbf{Worker} & \textbf{Configuration} & \textbf{Execs} & \textbf{Execs/s} & \textbf{Corpus} & \textbf{Coverage} & \textbf{Cycles} & \textbf{Crashes / Hangs} \\
+\hline
+\texttt{main} & ASan, \texttt{-p fast} & 36.31\,M & 1,260.8 & 7,282 & 59.48\% & 53 & 0 / 36 \\
+\hline
+\texttt{cmplog} & ASan + CmpLog, \texttt{-p explore} & 84.42\,M & 2,931.4 & 7,515 & 60.03\% & 6 & 0 / 29 \\
+\hline
+\texttt{mopt} & ASan + MOpt, \texttt{-L 0 -p rare} & 40.65\,M & 1,411.6 & 7,250 & 59.45\% & 0 & 0 / 29 \\
+\hline
+\texttt{ubsan} & UBSan, \texttt{-p coe} & 75.31\,M & 2,615.0 & 6,793 & 24.58\%* & 7 & 488 / 31 \\
+\hline
+\textbf{Total / Peak} & \textbf{4 synchronized cores} & \textbf{236.69\,M} & \textbf{8,218.9} & \textbf{7,515} & \textbf{60.03\%} & \textbf{53} & \textbf{488 / 125} \\
+\hline
+\end{tabularx}
+\TableNote{*The \texttt{ubsan} binary instruments sanitizer check branches (20,453 total edges vs.\ 9,192 on ASan binaries). Source: \ReportPath{evidence/metrics/overnight_v2.3.1_summary.json}.}
+\end{table}
+
+\textbf{Full crash triage (488 / 488 replayed).} Replaying all 488 crash files under both \texttt{FUZZ\_MODE=1} and \texttt{FUZZ\_MODE=auto} (\ReportPath{evidence/asan/overnight_v2.3.1_triage_full.log}) confirmed \textbf{0 ASan memory-corruption errors} and deduplicated all crashes into \textbf{14 unique UBSan locations} across two defect classes (Table~\ref{tab:triage}):
+\begin{itemize}
+\item \textbf{Signed integer overflow in inverse DWT (\texttt{dwt.c}, 7 sites, 237 hits):} Real arithmetic undefined behavior during integer wavelet lifting steps (e.g., \texttt{opj\_dwt\_decode\_partial\_1\_parallel} at \texttt{dwt.c:1713}) when decoding extreme wavelet coefficients from mutated codestreams.
+\item \textbf{Null-pointer zero-offset arithmetic (\texttt{tcd.c} and \texttt{dwt.c}, 7 sites, 712 hits):} Non-exploitable C undefined behavior adding offset \texttt{0} to a \texttt{NULL} buffer pointer during empty or partial tile decoding (e.g., \texttt{opj\_tcd\_dc\_level\_shift\_decode} at \texttt{tcd.c:2227} and \texttt{tcd.c:2245}).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Deduplicated crash triage across all 488 saved crash inputs from the overnight v2.3.1 campaign.}
+\label{tab:triage}
+\small
+\begin{tabularx}{\linewidth}{|l|c|c|Y|}
+\hline\TableHead
+\textbf{Defect Class} & \textbf{Unique Sites} & \textbf{Replay Hits} & \textbf{Confirmed Source Locations} \\
+\hline
+ASan Memory Corruption & 0 & 0 & None observed (Heap/Stack OOB, UAF, SEGV = 0) \\
+\hline
+UBSan Signed Integer Overflow & 7 & 237 & \texttt{dwt.c}: \texttt{:1713} (199), \texttt{:1804} (28), \texttt{:1746} (4), \texttt{:1791} (2), \texttt{:1752} (2), \texttt{:468} (1), \texttt{:1650} (1) \\
+\hline
+UBSan Null-Pointer Zero-Offset & 7 & 712 & \texttt{tcd.c}: \texttt{:2227} (403), \texttt{:2245} (258); \texttt{dwt.c}: \texttt{:2219} (23), \texttt{:1493} (13), \texttt{:2264} (8), \texttt{:1438} (6), \texttt{:1490} (1) \\
+\hline
+Timeouts / Hangs ($>$1,000\,ms) & --- & 125 & Saved across all 4 workers (DoS / algorithmic complexity candidates) \\
+\hline
+\end{tabularx}
+\TableNote{Full replay log: \ReportPath{evidence/asan/overnight_v2.3.1_triage_full.log} and \ReportPath{evidence/metrics/overnight_v2.3.1_report.md}.}
+\end{table}
+
+\section{Limitations and Discussion}
+Despite 236.69\,M executions and 60.03\% directed edge coverage, the 8-hour greybox campaign triggered \textbf{0 ASan memory-corruption errors} on OpenJPEG v2.3.1, even though historical heap-overflow CVEs (such as CVE-2020-6851, CVE-2020-8112, and CVE-2020-27814) exist in that release. This reflects a well-known limitation of mutation-based greybox fuzzing: reaching multi-constraint heap-overflow preconditions (e.g., extreme \texttt{SIZ} image coordinates near \texttt{INT\_MAX} paired with specific subsampling/tiling geometry or custom \texttt{opj\_set\_decode\_area()} crop boxes) is difficult without structure-aware mutators or targeted seed templates. Conversely, greybox fuzzing excelled at deep codec exploration, automatically surfacing 14 real Undefined Behavior sites in \texttt{dwt.c}/\texttt{tcd.c} and 125 slow-decode hangs. Combining directed fuzzing with manual CVE regression and static analysis therefore provides stronger assurance than any single technique alone.
 
 \section{Conclusion}
-The container harness supports valid decoding, malformed-input rejection and initial static/dynamic analysis of OpenJPEG v2.5.4. No sanitizer violation was reported in the Radamsa campaign, and AFL++ saved no crashes or hangs. The next priority is a controlled comparison and validation of static candidates.
+The containerized security lab establishes an end-to-end validation pipeline for OpenJPEG. Baseline verification confirmed clean behavior on v2.5.4, historical regression reproduced CVE-2020-15389 on v2.3.1 and verified its fix in v2.5.4, and an 8-hour 4-core directed AFL++ campaign executed 236.69\,M inputs at 8,218.9\,exec/s (60.03\% directed edge coverage), uncovering 14 deduplicated UBSan defect locations and 125 hangs. Future work should introduce grammar-aware JPEG 2000 mutators and decode-area parameter fuzzing to reach multi-constraint heap-corruption paths.
 
 \begin{thebibliography}{9}
 \bibitem{asan}

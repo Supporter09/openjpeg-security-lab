@@ -27,3 +27,5 @@
 /report/*.fdb_latexmk
 /report/*.synctex.gz
 /report/legacy-typst.pdf
+# Large raw multi-hour AFL++ worker stdout logs
+/evidence/logs/overnight_*/worker_*.log

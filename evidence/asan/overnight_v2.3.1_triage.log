@@ -1,0 +1,1425 @@
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000000,sig:04,src:000003,time:1810,execs:1584,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55e9b02c833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55e9b02c833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55e9b02c2a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55e9b02b129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55e9b02b129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55e9b024aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55e9b026c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55e9b0245266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55e9b0252cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55e9b022ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55e9b022ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7efddd94fd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7efddd94fe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55e9b0170454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x56114e2fc33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x56114e2fc33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x56114e2f6a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x56114e2e529a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x56114e2e529a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x56114e27ea57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x56114e2a0559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x56114e279266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x56114e286cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x56114e262c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x56114e262c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fcf10f9bd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fcf10f9be3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x56114e1a4454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000001,sig:04,src:000003,time:2724,execs:2361,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x561843a3633c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x561843a3633c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x561843a30a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x561843a1f29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x561843a1f29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5618439b8a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5618439da559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5618439b3266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5618439c0cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x56184399cc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x56184399cc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fcfdbf14d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fcfdbf14e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5618438de454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55d17daf833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55d17daf833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55d17daf2a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55d17dae129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55d17dae129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55d17da7aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55d17da9c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55d17da75266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55d17da82cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55d17da5ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55d17da5ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f1c756a5d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f1c756a5e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55d17d9a0454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000002,sig:04,src:000003,time:4497,execs:3610,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x555cbde8633c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x555cbde8633c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x555cbde80a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x555cbde6f29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x555cbde6f29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x555cbde08a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x555cbde2a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x555cbde03266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x555cbde10cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x555cbddecc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x555cbddecc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f9e3ee59d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f9e3ee59e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x555cbdd2e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55db3e99833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55db3e99833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55db3e992a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55db3e98129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55db3e98129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55db3e91aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55db3e93c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55db3e915266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55db3e922cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55db3e8fec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55db3e8fec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fb8392c3d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fb8392c3e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55db3e840454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000003,sig:04,src:000003,time:6603,execs:5628,op:havoc,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55776374a33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55776374a33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x557763744a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55776373329a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55776373329a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5577636cca57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5577636ee559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5577636c7266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5577636d4cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5577636b0c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5577636b0c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f5b23d61d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f5b23d61e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5577635f2454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x557eb063533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x557eb063533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x557eb062fa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x557eb061e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x557eb061e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x557eb05b7a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x557eb05d9559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x557eb05b2266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x557eb05bfcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x557eb059bc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x557eb059bc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fc28b8abd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fc28b8abe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x557eb04dd454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000004,sig:04,src:000003,time:6903,execs:5858,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55f0dcde433c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55f0dcde433c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55f0dcddea5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55f0dcdcd29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55f0dcdcd29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55f0dcd66a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55f0dcd88559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55f0dcd61266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55f0dcd6ecee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55f0dcd4ac78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55f0dcd4ac78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fa68fd9fd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fa68fd9fe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55f0dcc8c454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x563c5a23933c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x563c5a23933c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x563c5a233a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x563c5a22229a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x563c5a22229a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x563c5a1bba57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x563c5a1dd559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x563c5a1b6266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x563c5a1c3cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x563c5a19fc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x563c5a19fc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fdfbad98d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fdfbad98e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x563c5a0e1454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000005,sig:04,src:000003,time:7089,execs:6009,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x556ecc3a733c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x556ecc3a733c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x556ecc3a1a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x556ecc39029a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x556ecc39029a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x556ecc329a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x556ecc34b559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x556ecc324266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x556ecc331cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x556ecc30dc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x556ecc30dc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fb671817d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fb671817e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x556ecc24f454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55f32aece33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55f32aece33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55f32aec8a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55f32aeb729a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55f32aeb729a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55f32ae50a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55f32ae72559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55f32ae4b266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55f32ae58cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55f32ae34c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55f32ae34c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7faafed26d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7faafed26e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55f32ad76454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000006,sig:04,src:000003,time:8442,execs:7270,op:havoc,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x564654aad33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x564654aad33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x564654aa7a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x564654a9629a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x564654a9629a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x564654a2fa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x564654a51559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x564654a2a266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x564654a37cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x564654a13c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x564654a13c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fd02cf7ed8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fd02cf7ee3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x564654955454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x56324f50b33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x56324f50b33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x56324f505a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x56324f4f429a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x56324f4f429a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x56324f48da57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x56324f4af559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x56324f488266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x56324f495cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x56324f471c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x56324f471c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f18950f9d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f18950f9e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x56324f3b3454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000007,sig:04,src:000003,time:8469,execs:7296,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x55d985e568d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x55d985e568d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55d985deda57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55d985e0f559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55d985de8266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55d985df5cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55d985dd1c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x55d985dd1c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7f73c9e51d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7f73c9e51e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x55d985d13454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x5619ebfa28d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x5619ebfa28d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x5619ebf39a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x5619ebf5b559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x5619ebf34266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x5619ebf41cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x5619ebf1dc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x5619ebf1dc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7f060e69fd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7f060e69fe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x5619ebe5f454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000008,sig:04,src:000003,time:10875,execs:8551,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55f9a5f6633c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55f9a5f6633c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55f9a5f60a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55f9a5f4f29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55f9a5f4f29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55f9a5ee8a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55f9a5f0a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55f9a5ee3266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55f9a5ef0cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55f9a5eccc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55f9a5eccc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f33c76c9d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f33c76c9e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55f9a5e0e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55da55a0233c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55da55a0233c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55da559fca5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55da559eb29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55da559eb29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55da55984a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55da559a6559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55da5597f266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55da5598ccee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55da55968c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55da55968c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fc5e1f9ad8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fc5e1f9ae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55da558aa454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000009,sig:04,src:000003,time:18523,execs:15546,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x56085376133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x56085376133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x56085375ba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x56085374a29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x56085374a29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5608536e3a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x560853705559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5608536de266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5608536ebcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5608536c7c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5608536c7c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f853a016d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f853a016e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x560853609454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55acde0c133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55acde0c133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55acde0bba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55acde0aa29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55acde0aa29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55acde043a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55acde065559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55acde03e266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55acde04bcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55acde027c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55acde027c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f9806ab2d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f9806ab2e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55acddf69454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000010,sig:04,src:000003,time:20854,execs:17802,op:havoc,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x563610b4533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x563610b4533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x563610b3fa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x563610b2e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x563610b2e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x563610ac7a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x563610ae9559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x563610ac2266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x563610acfcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x563610aabc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x563610aabc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fcc4686dd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fcc4686de3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5636109ed454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5605409d033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5605409d033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5605409caa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5605409b929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5605409b929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x560540952a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x560540974559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x56054094d266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x56054095acee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x560540936c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x560540936c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f11d7659d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f11d7659e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x560540878454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000011,sig:04,src:000003,time:21406,execs:18399,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x557c7505333c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x557c7505333c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x557c7504da5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x557c7503c29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x557c7503c29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x557c74fd5a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x557c74ff7559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x557c74fd0266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x557c74fddcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x557c74fb9c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x557c74fb9c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f9c7a6acd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f9c7a6ace3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x557c74efb454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5565fe2d533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5565fe2d533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5565fe2cfa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5565fe2be29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5565fe2be29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5565fe257a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5565fe279559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5565fe252266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5565fe25fcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5565fe23bc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5565fe23bc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f2778d2dd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f2778d2de3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5565fe17d454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000012,sig:04,src:000003,time:22896,execs:19563,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5587e31ea33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5587e31ea33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5587e31e4a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5587e31d329a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5587e31d329a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5587e316ca57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5587e318e559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5587e3167266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5587e3174cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5587e3150c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5587e3150c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7eff6ca08d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7eff6ca08e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5587e3092454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55d49688933c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55d49688933c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55d496883a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55d49687229a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55d49687229a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55d49680ba57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55d49682d559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55d496806266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55d496813cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55d4967efc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55d4967efc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fbb1d4f5d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fbb1d4f5e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55d496731454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000013,sig:04,src:000003,time:24378,execs:21057,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x55b4321ff8d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x55b4321ff8d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55b432196a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55b4321b8559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55b432191266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55b43219ecee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55b43217ac78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x55b43217ac78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7f6c0ff02d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7f6c0ff02e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x55b4320bc454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x5649534d18d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x5649534d18d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x564953468a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x56495348a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x564953463266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x564953470cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x56495344cc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x56495344cc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7f0914606d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7f0914606e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x56495338e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000014,sig:04,src:000003,time:25310,execs:22000,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55be6dced33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55be6dced33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55be6dce7a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55be6dcd629a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55be6dcd629a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55be6dc6fa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55be6dc91559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55be6dc6a266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55be6dc77cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55be6dc53c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55be6dc53c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fa263560d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fa263560e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55be6db95454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55c4775b633c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55c4775b633c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55c4775b0a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55c47759f29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55c47759f29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55c477538a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55c47755a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55c477533266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55c477540cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55c47751cc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55c47751cc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f00cd9fed8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f00cd9fee3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55c47745e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000015,sig:04,src:000003,time:28559,execs:25375,op:havoc,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55cda954533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55cda954533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55cda953fa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55cda952e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55cda952e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55cda94c7a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55cda94e9559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55cda94c2266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55cda94cfcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55cda94abc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55cda94abc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fc5e7875d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fc5e7875e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55cda93ed454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55e5bc97633c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55e5bc97633c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55e5bc970a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55e5bc95f29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55e5bc95f29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55e5bc8f8a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55e5bc91a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55e5bc8f3266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55e5bc900cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55e5bc8dcc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55e5bc8dcc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f8c07e02d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f8c07e02e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55e5bc81e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000016,sig:04,src:000003,time:30979,execs:26892,op:havoc,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x564030a5533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x564030a5533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x564030a4fa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x564030a3e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x564030a3e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5640309d7a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5640309f9559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5640309d2266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5640309dfcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5640309bbc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5640309bbc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fed8f631d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fed8f631e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5640308fd454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x559617e4033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x559617e4033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x559617e3aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x559617e2929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x559617e2929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x559617dc2a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x559617de4559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x559617dbd266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x559617dcacee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x559617da6c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x559617da6c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f6e38da0d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f6e38da0e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x559617ce8454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000017,sig:04,src:000003,time:32273,execs:28191,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5607be29d33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5607be29d33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5607be297a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5607be28629a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5607be28629a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5607be21fa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5607be241559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5607be21a266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5607be227cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5607be203c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5607be203c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f9b69171d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f9b69171e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5607be145454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55a75354f33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55a75354f33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55a753549a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55a75353829a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55a75353829a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55a7534d1a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55a7534f3559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55a7534cc266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55a7534d9cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55a7534b5c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55a7534b5c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f0fe05bdd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f0fe05bde3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55a7533f7454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000018,sig:04,src:000003,time:32318,execs:28238,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55f7868c833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55f7868c833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55f7868c2a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55f7868b129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55f7868b129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55f78684aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55f78686c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55f786845266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55f786852cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55f78682ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55f78682ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f417a800d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f417a800e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55f786770454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x56336a88033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x56336a88033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x56336a87aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x56336a86929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x56336a86929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x56336a802a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x56336a824559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x56336a7fd266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x56336a80acee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x56336a7e6c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x56336a7e6c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f1c5c347d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f1c5c347e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x56336a728454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000019,sig:04,src:000003+000489,time:36493,execs:32043,op:splice,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5625e967033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5625e967033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5625e966aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5625e965929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5625e965929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5625e95f2a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5625e9614559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5625e95ed266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5625e95facee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5625e95d6c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5625e95d6c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f64940bbd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f64940bbe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5625e9518454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x556dbc9e933c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x556dbc9e933c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x556dbc9e3a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x556dbc9d229a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x556dbc9d229a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x556dbc96ba57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x556dbc98d559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x556dbc966266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x556dbc973cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x556dbc94fc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x556dbc94fc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7efc44c8ed8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7efc44c8ee3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x556dbc891454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000020,sig:04,src:000003+000354,time:52690,execs:43659,op:splice,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5603ad69833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5603ad69833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5603ad692a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5603ad68129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5603ad68129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5603ad61aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5603ad63c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5603ad615266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5603ad622cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5603ad5fec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5603ad5fec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f23133bdd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f23133bde3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5603ad540454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55e63b5d033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55e63b5d033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55e63b5caa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55e63b5b929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55e63b5b929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55e63b552a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55e63b574559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55e63b54d266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55e63b55acee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55e63b536c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55e63b536c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f7150cdad8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f7150cdae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55e63b478454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000021,sig:04,sync:main,src:000490
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x55eb801b18c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x55eb801b18c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55eb80148a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55eb8016a559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55eb80143266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55eb80150cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55eb80179a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x55eb8012cc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x55eb8012cc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7f06a46fbd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7f06a46fbe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x55eb8006e454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000022,sig:04,sync:main,src:000627
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x55abdf3c38c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x55abdf3c38c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55abdf35aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55abdf37c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55abdf355266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55abdf362cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55abdf38ba12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x55abdf33ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x55abdf33ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7fc500828d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7fc500828e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x55abdf280454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x5573a21098c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x5573a21098c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x5573a20a0a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x5573a20c2559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x5573a209b266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x5573a20a8cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x5573a20d1a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x5573a2084c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x5573a2084c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7fc0e5151d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7fc0e5151e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x5573a1fc6454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000023,sig:04,sync:main,src:000636
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x559f87e588c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x559f87e588c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x559f87defa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x559f87e11559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x559f87dea266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x559f87df7cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x559f87e20a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x559f87dd3c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x559f87dd3c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7fa87ffe1d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7fa87ffe1e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x559f87d15454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x55aa25c768c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x55aa25c768c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55aa25c0da57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55aa25c2f559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55aa25c08266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55aa25c15cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55aa25c3ea12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x55aa25bf1c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x55aa25bf1c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7f6daf66dd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7f6daf66de3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x55aa25b33454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000024,sig:04,sync:main,src:000651
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x5652aa2348c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x5652aa2348c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x5652aa1cba57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x5652aa1ed559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x5652aa1c6266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x5652aa1d3cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x5652aa1fca12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x5652aa1afc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x5652aa1afc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7f2c66ef8d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7f2c66ef8e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x5652aa0f1454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x55dc06b878c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x55dc06b878c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55dc06b1ea57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55dc06b40559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55dc06b19266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55dc06b26cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55dc06b4fa12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x55dc06b02c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x55dc06b02c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7fb86e05fd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7fb86e05fe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x55dc06a44454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000025,sig:04,sync:main,src:000666
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x56455810a8c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x56455810a8c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x5645580a1a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x5645580c3559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x56455809c266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x5645580a9cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x5645580d2a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x564558085c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x564558085c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7fcd2e1ffd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7fcd2e1ffe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x564557fc7454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31: runtime error: applying zero offset to null pointer
+    #0 0x55fb52d588c6 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31
+    #1 0x55fb52d588c6 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55fb52cefa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55fb52d11559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55fb52cea266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55fb52cf7cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55fb52d20a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #7 0x55fb52cd3c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #8 0x55fb52cd3c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #9 0x7f2f32a0dd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #10 0x7f2f32a0de3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #11 0x55fb52c15454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2245:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000026,sig:04,sync:main,src:000690
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x562af01b533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x562af01b533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x562af01afa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x562af019e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x562af019e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x562af0137a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x562af0159559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x562af0132266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x562af013fcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x562af0168a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #10 0x562af011bc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #11 0x562af011bc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #12 0x7f2db48a0d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #13 0x7f2db48a0e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #14 0x562af005d454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55a50cdac33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55a50cdac33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55a50cda6a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55a50cd9529a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55a50cd9529a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55a50cd2ea57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55a50cd50559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55a50cd29266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55a50cd36cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55a50cd5fa12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #10 0x55a50cd12c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #11 0x55a50cd12c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #12 0x7fe8a2117d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #13 0x7fe8a2117e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #14 0x55a50cc54454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000027,sig:04,src:000127,time:57853,execs:47169,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55637837033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55637837033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55637836aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55637835929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55637835929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5563782f2a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x556378314559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5563782ed266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5563782facee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5563782d6c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5563782d6c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fe380e78d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fe380e78e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x556378218454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x564dd89f333c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x564dd89f333c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x564dd89eda5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x564dd89dc29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x564dd89dc29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x564dd8975a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x564dd8997559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x564dd8970266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x564dd897dcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x564dd8959c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x564dd8959c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f75f6085d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f75f6085e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x564dd889b454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000028,sig:04,src:000578,time:67666,execs:64037,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x56221de0a8d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x56221de0a8d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x56221dda1a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x56221ddc3559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x56221dd9c266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x56221dda9cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x56221dd85c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x56221dd85c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7f8e01969d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7f8e01969e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x56221dcc7454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x55c2ba9e58d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x55c2ba9e58d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55c2ba97ca57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55c2ba99e559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55c2ba977266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55c2ba984cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55c2ba960c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x55c2ba960c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7fab9bf6dd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7fab9bf6de3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x55c2ba8a2454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000029,sig:04,src:000002+000772,time:78442,execs:83092,op:splice,rep:8
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5608e3c1033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5608e3c1033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5608e3c0aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5608e3bf929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5608e3bf929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5608e3b92a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5608e3bb4559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5608e3b8d266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5608e3b9acee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5608e3bc3a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #10 0x5608e3b76c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #11 0x5608e3b76c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #12 0x7fe6f20ead8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #13 0x7fe6f20eae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #14 0x5608e3ab8454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5642c9fd533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5642c9fd533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5642c9fcfa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5642c9fbe29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5642c9fbe29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5642c9f57a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5642c9f79559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5642c9f52266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5642c9f5fcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5642c9f88a12 in opj_jp2_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/jp2.c:1603:11
+    #10 0x5642c9f3bc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #11 0x5642c9f3bc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #12 0x7fccf8bc2d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #13 0x7fccf8bc2e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #14 0x5642c9e7d454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000030,sig:04,src:000518,time:87235,execs:100677,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x561ff290133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x561ff290133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x561ff28fba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x561ff28ea29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x561ff28ea29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x561ff2883a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x561ff28a5559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x561ff287e266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x561ff288bcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x561ff2867c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x561ff2867c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f193203fd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f193203fe3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x561ff27a9454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55893e2d833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55893e2d833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55893e2d2a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55893e2c129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55893e2c129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55893e25aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55893e27c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55893e255266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55893e262cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55893e23ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55893e23ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f16af7f4d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f16af7f4e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55893e180454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000031,sig:04,src:000518,time:87275,execs:100721,op:havoc,rep:2
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55e14514133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55e14514133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55e14513ba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55e14512a29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55e14512a29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55e1450c3a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55e1450e5559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55e1450be266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55e1450cbcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55e1450a7c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55e1450a7c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fcdc0252d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fcdc0252e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55e144fe9454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x557e83ad833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x557e83ad833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x557e83ad2a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x557e83ac129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x557e83ac129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x557e83a5aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x557e83a7c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x557e83a55266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x557e83a62cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x557e83a3ec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x557e83a3ec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fc544a81d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fc544a81e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x557e83980454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000032,sig:04,src:000518,time:87281,execs:100728,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5578a437533c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5578a437533c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5578a436fa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5578a435e29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5578a435e29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5578a42f7a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5578a4319559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5578a42f2266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5578a42ffcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5578a42dbc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5578a42dbc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fbd003f5d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fbd003f5e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5578a421d454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55b5323f133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55b5323f133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55b5323eba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55b5323da29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55b5323da29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55b532373a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55b532395559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55b53236e266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55b53237bcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55b532357c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55b532357c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fbc38b2cd8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fbc38b2ce3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55b532299454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000033,sig:04,src:000518,time:87392,execs:100840,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55d305aa133c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55d305aa133c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55d305a9ba5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55d305a8a29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55d305a8a29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55d305a23a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55d305a45559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55d305a1e266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55d305a2bcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55d305a07c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55d305a07c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f44a8546d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f44a8546e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55d305949454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55b6693dc33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55b6693dc33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55b6693d6a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55b6693c529a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55b6693c529a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55b66935ea57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55b669380559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55b669359266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55b669366cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55b669342c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55b669342c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fcef9e34d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fcef9e34e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55b669284454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000034,sig:04,src:000518,time:87592,execs:101002,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x560bf492033c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x560bf492033c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x560bf491aa5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x560bf490929a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x560bf490929a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x560bf48a2a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x560bf48c4559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x560bf489d266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x560bf48aacee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x560bf4886c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x560bf4886c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f0389cc7d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f0389cc7e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x560bf47c8454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55aef213733c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55aef213733c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55aef2131a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55aef212029a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55aef212029a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55aef20b9a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55aef20db559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55aef20b4266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55aef20c1cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55aef209dc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55aef209dc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f17614b0d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f17614b0e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55aef1fdf454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000035,sig:04,src:000518,time:88034,execs:101337,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x563cbf58e33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x563cbf58e33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x563cbf588a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x563cbf57729a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x563cbf57729a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x563cbf510a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x563cbf532559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x563cbf50b266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x563cbf518cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x563cbf4f4c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x563cbf4f4c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7fae2337ad8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7fae2337ae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x563cbf436454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55d09795a33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55d09795a33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55d097954a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55d09794329a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55d09794329a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55d0978dca57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55d0978fe559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55d0978d7266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55d0978e4cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55d0978c0c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55d0978c0c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f9f039d4d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f9f039d4e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55d097802454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000036,sig:04,src:000518,time:91640,execs:104371,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x557bc6f9d33c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x557bc6f9d33c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x557bc6f97a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x557bc6f8629a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x557bc6f8629a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x557bc6f1fa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x557bc6f41559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x557bc6f1a266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x557bc6f27cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x557bc6f03c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x557bc6f03c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7efebbb8ad8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7efebbb8ae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x557bc6e45454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x563fede2733c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x563fede2733c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x563fede21a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x563fede1029a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x563fede1029a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x563fedda9a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x563feddcb559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x563fedda4266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x563feddb1cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x563fedd8dc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x563fedd8dc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f89d8ca8d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f89d8ca8e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x563fedccf454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000037,sig:04,src:000518,time:93974,execs:106306,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55d32c75333c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55d32c75333c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55d32c74da5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55d32c73c29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55d32c73c29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55d32c6d5a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55d32c6f7559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55d32c6d0266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55d32c6ddcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55d32c6b9c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55d32c6b9c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f4469f72d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f4469f72e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55d32c5fb454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55860169833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55860169833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x558601692a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55860168129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55860168129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55860161aa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55860163c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x558601615266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x558601622cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5586015fec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5586015fec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7ff9aa6cad8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7ff9aa6cae3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x558601540454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000038,sig:04,src:000518,time:94010,execs:106347,op:havoc,rep:16
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x55b06dc7833c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x55b06dc7833c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x55b06dc72a5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x55b06dc6129a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x55b06dc6129a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x55b06dbfaa57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x55b06dc1c559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x55b06dbf5266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x55b06dc02cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x55b06dbdec78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x55b06dbdec78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f5f16198d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f5f16198e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x55b06db20454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66: runtime error: signed integer overflow: -1094795586 + -1094795586 cannot be represented in type 'int'
+    #0 0x5562af41433c in opj_dwt_decode_partial_1_parallel /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66
+    #1 0x5562af41433c in opj_dwt_decode_partial_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:2134:13
+    #2 0x5562af40ea5c in opj_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1212:16
+    #3 0x5562af3fd29a in opj_tcd_dwt_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1999:19
+    #4 0x5562af3fd29a in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1675:8
+    #5 0x5562af396a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #6 0x5562af3b8559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #7 0x5562af391266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #8 0x5562af39ecee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #9 0x5562af37ac78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #10 0x5562af37ac78 in main /workspace/fuzz/directed_harness.c:294:21
+    #11 0x7f65bed87d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #12 0x7f65bed87e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #13 0x5562af2bc454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/dwt.c:1713:66 in 
+======================================================================
+CRASH FILE: /workspace/corpus/afl_overnight_v2.3.1_findings/ubsan/crashes/id:000039,sig:04,src:000518,time:94413,execs:106712,op:havoc,rep:4
+======================================================================
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x55a6d25b08d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x55a6d25b08d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55a6d2547a57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55a6d2569559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55a6d2542266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55a6d254fcee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55a6d252bc78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x55a6d252bc78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7fdcd74e9d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7fdcd74e9e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x55a6d246d454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 
+/workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31: runtime error: applying zero offset to null pointer
+    #0 0x55aa1bb578d5 in opj_tcd_dc_level_shift_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31
+    #1 0x55aa1bb578d5 in opj_tcd_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:1690:8
+    #2 0x55aa1baeea57 in opj_j2k_decode_tile /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8947:11
+    #3 0x55aa1bb10559 in opj_j2k_decode_tiles /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:10734:15
+    #4 0x55aa1bae9266 in opj_j2k_exec /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:8105:33
+    #5 0x55aa1baf6cee in opj_j2k_decode /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/j2k.c:11029:11
+    #6 0x55aa1bad2c78 in fuzz_one_input /workspace/fuzz/directed_harness.c
+    #7 0x55aa1bad2c78 in main /workspace/fuzz/directed_harness.c:294:21
+    #8 0x7efef8dd9d8f in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #9 0x7efef8dd9e3f in __libc_start_main csu/../csu/libc-start.c:392:3
+    #10 0x55aa1ba14454 in _start (/workspace/target/build-v2.3.1-overnight-triage/directed_harness_triage+0xa7454) (BuildId: c5b2825949316b7bae47a3d19de768ae85722436)
+
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior /workspace/target/openjpeg-v2.3.1/src/lib/openjp2/tcd.c:2227:31 in 

@@ -1,0 +1,81 @@
+<mxfile>
+  <diagram id="2ZgKH5PnxDX_HeyXP8JO" name="Page-1">
+    <mxGraphModel dx="1280" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="460" math="0" shadow="0" background="#FFFFFF">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- Col 1: Seed Corpus -->
+    <mxCell id="corpus" value="&lt;b&gt;Seed Corpus&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;overnight_seeds + jp2.dict&lt;/font&gt;" style="sketch=0;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#1B4D7E;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.office.databases.database_public_folder;labelPerimeter=1;" vertex="1" parent="1">
+      <mxGeometry x="45" y="195" width="54" height="54" as="geometry" />
+    </mxCell>
+
+    <!-- Col 2: 4-Core AFL++ Sync Cluster -->
+    <mxCell id="cluster" value="4-Core AFL++ Directed Campaign (8h · 236.7M execs)" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;dashPattern=6 4;verticalAlign=top;align=center;spacingTop=10;fontSize=11;fontStyle=1;fontColor=#1E293B;container=1;collapsible=0;" vertex="1" parent="1">
+      <mxGeometry x="210" y="20" width="350" height="420" as="geometry" />
+    </mxCell>
+
+    <mxCell id="w_main" value="&lt;b&gt;main&lt;/b&gt; (-p fast · ASan)&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;36.3M execs · 59.5% · 53 cycles&lt;/font&gt;" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2E75B6;strokeWidth=1.3;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=46;" vertex="1" parent="cluster">
+      <mxGeometry x="22" y="46" width="306" height="62" as="geometry" />
+    </mxCell>
+    <mxCell id="w_main_ico" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#1B4D7E;shape=mxgraph.azure.automation;" vertex="1" parent="cluster">
+      <mxGeometry x="34" y="64" width="28" height="25" as="geometry" />
+    </mxCell>
+
+    <mxCell id="w_cmplog" value="&lt;b&gt;cmplog&lt;/b&gt; (-c · ASan)&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;84.4M execs · 60.0% · 7,515 seeds&lt;/font&gt;" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#0F766E;strokeWidth=1.5;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=46;" vertex="1" parent="cluster">
+      <mxGeometry x="22" y="130" width="306" height="62" as="geometry" />
+    </mxCell>
+    <mxCell id="w_cmplog_ico" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#0F766E;shape=mxgraph.azure.automation;" vertex="1" parent="cluster">
+      <mxGeometry x="34" y="148" width="28" height="25" as="geometry" />
+    </mxCell>
+
+    <mxCell id="w_mopt" value="&lt;b&gt;mopt&lt;/b&gt; (-L 0 -p rare · ASan)&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;40.7M execs · 59.5% · 29 hangs&lt;/font&gt;" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.3;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=46;" vertex="1" parent="cluster">
+      <mxGeometry x="22" y="214" width="306" height="62" as="geometry" />
+    </mxCell>
+    <mxCell id="w_mopt_ico" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#D97706;shape=mxgraph.azure.automation;" vertex="1" parent="cluster">
+      <mxGeometry x="34" y="232" width="28" height="25" as="geometry" />
+    </mxCell>
+
+    <mxCell id="w_ubsan" value="&lt;b&gt;ubsan&lt;/b&gt; (-p coe · UBSan)&lt;br&gt;&lt;font color=&quot;#991B1B&quot;&gt;75.3M execs · 488 crashes · 31 hangs&lt;/font&gt;" style="rounded=1;absoluteArcSize=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#B91C1C;strokeWidth=1.5;fontSize=11;fontColor=#0F172A;align=left;spacingLeft=46;" vertex="1" parent="cluster">
+      <mxGeometry x="22" y="298" width="306" height="62" as="geometry" />
+    </mxCell>
+    <mxCell id="w_ubsan_ico" value="" style="sketch=0;outlineConnect=0;gradientColor=none;fillColor=#B91C1C;strokeColor=none;dashed=0;aspect=fixed;shape=mxgraph.aws4.shield_shield_advanced;" vertex="1" parent="cluster">
+      <mxGeometry x="35" y="315" width="25" height="28" as="geometry" />
+    </mxCell>
+
+    <mxCell id="sync_note" value="Shared queue sync · 8,219 exec/s combined" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;fontColor=#64748B;" vertex="1" parent="cluster">
+      <mxGeometry x="22" y="378" width="306" height="24" as="geometry" />
+    </mxCell>
+
+    <!-- Col 3: Instrumented Target -->
+    <mxCell id="target" value="&lt;b&gt;directed_harness&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;OpenJPEG v2.3.1 · 9,192 edges&lt;br&gt;t1 · t2 · pi · j2k · jp2 · tcd · mct · dwt&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#2E75B6;fontSize=11;fontColor=#0F172A;spacingTop=6;shape=mxgraph.azure.code_file;labelPerimeter=1;" vertex="1" parent="1">
+      <mxGeometry x="695" y="193" width="52" height="56" as="geometry" />
+    </mxCell>
+
+    <!-- Col 4: Triage -->
+    <mxCell id="triage" value="&lt;b&gt;ASan + UBSan Triage&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;488 / 488 crashes replayed&lt;/font&gt;" style="sketch=0;outlineConnect=0;fontColor=#0F172A;gradientColor=none;fillColor=#B91C1C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;spacingTop=5;aspect=fixed;shape=mxgraph.aws4.shield_shield_advanced;labelPerimeter=1;" vertex="1" parent="1">
+      <mxGeometry x="920" y="191" width="52" height="58" as="geometry" />
+    </mxCell>
+
+    <!-- Col 5: Deduplicated Findings -->
+    <mxCell id="findings" value="&lt;b&gt;14 Unique UBSan Sites&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;7 dwt.c Overflow · 7 Null-Offset&lt;br&gt;0 ASan · 125 Hangs (&amp;gt;1s)&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#0F766E;fontSize=11;fontColor=#0F172A;spacingTop=6;shape=mxgraph.azure.sql_reporting;labelPerimeter=1;" vertex="1" parent="1">
+      <mxGeometry x="1125" y="192" width="46" height="56" as="geometry" />
+    </mxCell>
+
+    <!-- Edges (clean horizontal side-to-side, zero label collisions) -->
+    <mxCell id="e_c1" value="" style="strokeColor=#475569;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="corpus" target="cluster">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="155" y="222" /><mxPoint x="155" y="230" /></Array></mxGeometry></mxCell>
+    <mxCell id="e_c2" value="persistent&#xa;shmem" style="strokeColor=#1B4D7E;strokeWidth=1.8;endArrow=block;endFill=1;fontSize=10;fontColor=#1B4D7E;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="cluster" target="target">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="620" y="230" /><mxPoint x="620" y="221" /></Array></mxGeometry></mxCell>
+    <mxCell id="e_c3" value="488 sig:04" style="strokeColor=#B91C1C;strokeWidth=1.6;endArrow=block;endFill=1;fontSize=10;fontColor=#B91C1C;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;verticalAlign=bottom;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="target" target="triage">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="834" y="221" /><mxPoint x="834" y="220" /></Array></mxGeometry></mxCell>
+    <mxCell id="e_c4" value="dedup" style="strokeColor=#0F766E;strokeWidth=1.6;endArrow=block;endFill=1;fontSize=10;fontColor=#0F766E;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;verticalAlign=bottom;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="triage" target="findings">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
+  </diagram>
+</mxfile>

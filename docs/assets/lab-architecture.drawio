@@ -1,0 +1,96 @@
+<mxfile>
+  <diagram id="ka6cXZ5Z3JcE7wSd2Rfx" name="Page-1">
+    <mxGraphModel dx="1280" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="480" math="0" shadow="0" background="#FFFFFF">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- Outer Docker Container Boundary -->
+    <mxCell id="docker_env" value="Docker · Ubuntu 22.04 (linux/amd64)" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;dashPattern=6 4;verticalAlign=top;align=left;spacingLeft=44;spacingTop=10;fontSize=12;fontStyle=1;fontColor=#334155;container=1;collapsible=0;" vertex="1" parent="1">
+      <mxGeometry x="20" y="20" width="1180" height="440" as="geometry" />
+    </mxCell>
+    <mxCell id="docker_icon" value="" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#2496ED;strokeColor=none;shape=mxgraph.alibaba_cloud.acr_cloud_container_registry;" vertex="1" parent="docker_env">
+      <mxGeometry x="14" y="8" width="22" height="25" as="geometry" />
+    </mxCell>
+
+    <!-- Group: Target Under Test -->
+    <mxCell id="target_group" value="OpenJPEG Target (v2.5.4 · v2.3.1)" style="rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;strokeWidth=1.3;verticalAlign=top;align=center;spacingTop=8;fontSize=11;fontStyle=1;fontColor=#1E3A8A;container=1;collapsible=0;" vertex="1" parent="docker_env">
+      <mxGeometry x="455" y="55" width="350" height="350" as="geometry" />
+    </mxCell>
+
+    <!-- Col 1: Inputs -->
+    <mxCell id="seeds" value="&lt;b&gt;JP2 / J2K Corpus&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;Valid &amp;amp; malformed seeds&lt;/font&gt;" style="sketch=0;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#1B4D7E;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.office.databases.database_public_folder;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="55" y="135" width="52" height="52" as="geometry" />
+    </mxCell>
+    <mxCell id="config" value="&lt;b&gt;Dict &amp;amp; Allowlist&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;jp2.dict · 8 core modules&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#2E75B6;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.cloud_services_configuration_file;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="58" y="295" width="46" height="48" as="geometry" />
+    </mxCell>
+
+    <!-- Col 2: Analysis Engines -->
+    <mxCell id="cppcheck" value="&lt;b&gt;Cppcheck 2.7&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;Static AST audit&lt;/font&gt;" style="sketch=0;outlineConnect=0;fontColor=#0F172A;gradientColor=none;fillColor=#0F766E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;spacingTop=5;aspect=fixed;shape=mxgraph.aws4.magnifying_glass_2;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="265" y="65" width="48" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="radamsa" value="&lt;b&gt;Radamsa 0.8a&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;Mutation baseline&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#D97706;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.automation;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="263" y="185" width="52" height="46" as="geometry" />
+    </mxCell>
+    <mxCell id="aflpp" value="&lt;b&gt;AFL++ 4.00c&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;4-core directed DGF&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#1B4D7E;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.automation;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="263" y="305" width="52" height="46" as="geometry" />
+    </mxCell>
+
+    <!-- Col 3: Target Internals (inside target_group) -->
+    <mxCell id="cli_entry" value="&lt;b&gt;CLI &amp;amp; Harness&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;opj_decompress / harness&lt;/font&gt;" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fontSize=11;fontColor=#0F172A;spacingTop=6;fillColor=#1B4D7E;shape=mxgraph.mscae.system_center.admin_console;labelPerimeter=1;" vertex="1" parent="target_group">
+      <mxGeometry x="45" y="150" width="56" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="parser" value="&lt;b&gt;Container &amp;amp; Header&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;jp2.c · j2k.c · pi.c&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#2E75B6;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.code_file;labelPerimeter=1;" vertex="1" parent="target_group">
+      <mxGeometry x="230" y="65" width="46" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="core_codec" value="&lt;b&gt;Tile &amp;amp; Wavelet Core&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#475569&quot;&gt;t1.c · t2.c · tcd.c · dwt.c&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#1D4ED8;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.code_file;labelPerimeter=1;" vertex="1" parent="target_group">
+      <mxGeometry x="230" y="215" width="46" height="48" as="geometry" />
+    </mxCell>
+
+    <!-- Col 4 & 5: Oracles & Evidence (Horizontal, zero label crossing) -->
+    <mxCell id="sanitizers" value="&lt;b&gt;ASan + UBSan&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;Runtime oracle &amp;amp; triage&lt;/font&gt;" style="sketch=0;outlineConnect=0;fontColor=#0F172A;gradientColor=none;fillColor=#B91C1C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;spacingTop=5;aspect=fixed;shape=mxgraph.aws4.shield_shield_advanced;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="900" y="195" width="50" height="56" as="geometry" />
+    </mxCell>
+    <mxCell id="evidence" value="&lt;b&gt;Evidence &amp;amp; Report&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#64748B&quot;&gt;metrics · logs · main.pdf&lt;/font&gt;" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#0F766E;fontSize=11;fontColor=#0F172A;spacingTop=5;shape=mxgraph.azure.sql_reporting;labelPerimeter=1;" vertex="1" parent="docker_env">
+      <mxGeometry x="1075" y="196" width="44" height="54" as="geometry" />
+    </mxCell>
+
+    <!-- Edges (explicit side ports so arrows never cut across text labels) -->
+    <mxCell id="e1" value="" style="strokeColor=#475569;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="seeds" target="radamsa">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="192" y="161" /><mxPoint x="192" y="208" /></Array></mxGeometry></mxCell>
+    <mxCell id="e2" value="" style="strokeColor=#475569;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="seeds" target="aflpp">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="178" y="174" /><mxPoint x="178" y="317" /></Array></mxGeometry></mxCell>
+    <mxCell id="e3" value="" style="strokeColor=#2E75B6;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="config" target="aflpp">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="184" y="319" /><mxPoint x="184" y="337" /></Array></mxGeometry></mxCell>
+    <mxCell id="e4" value="source" style="strokeColor=#0F766E;strokeWidth=1.5;dashed=1;endArrow=block;endFill=1;fontSize=10;fontColor=#0F766E;labelBackgroundColor=#F8FAFC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="cppcheck" target="parser">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="384" y="89" /><mxPoint x="384" y="137" /></Array></mxGeometry></mxCell>
+    <mxCell id="e5" value="" style="strokeColor=#D97706;strokeWidth=1.6;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="radamsa" target="cli_entry">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="408" y="208" /><mxPoint x="408" y="219" /></Array></mxGeometry></mxCell>
+    <mxCell id="e6" value="" style="strokeColor=#1B4D7E;strokeWidth=1.8;endArrow=block;endFill=1;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="aflpp" target="cli_entry">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="385" y="321" /><mxPoint x="385" y="235" /></Array></mxGeometry></mxCell>
+    <mxCell id="e7" value="" style="strokeColor=#1E3A8A;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.65;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="target_group" source="cli_entry" target="parser">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="166" y="162" /><mxPoint x="166" y="96" /></Array></mxGeometry></mxCell>
+    <mxCell id="e8" value="" style="strokeColor=#1E3A8A;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="target_group" source="cli_entry" target="core_codec">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="166" y="178" /><mxPoint x="166" y="232" /></Array></mxGeometry></mxCell>
+    <mxCell id="e9" value="crashes / UB" style="strokeColor=#B91C1C;strokeWidth=1.6;endArrow=block;endFill=1;fontSize=10;fontColor=#B91C1C;labelBackgroundColor=#F8FAFC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="target_group" target="sanitizers">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="852" y="230" /><mxPoint x="852" y="223" /></Array></mxGeometry></mxCell>
+    <mxCell id="e10" value="coverage feedback" style="strokeColor=#1B4D7E;strokeWidth=1.3;dashed=1;endArrow=block;endFill=1;fontSize=10;fontColor=#1B4D7E;labelBackgroundColor=#F8FAFC;exitX=0;exitY=0.82;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="target_group" target="aflpp">
+      
+    <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="385" y="342" /><mxPoint x="385" y="340" /></Array></mxGeometry></mxCell>
+    <mxCell id="e11" value="triage" style="strokeColor=#0F766E;strokeWidth=1.6;endArrow=block;endFill=1;fontSize=10;fontColor=#0F766E;labelBackgroundColor=#F8FAFC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;verticalAlign=bottom;labelPlacement=auto;edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="docker_env" source="sanitizers" target="evidence">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
+  </diagram>
+</mxfile>

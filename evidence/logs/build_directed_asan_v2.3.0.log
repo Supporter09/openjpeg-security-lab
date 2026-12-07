@@ -1,0 +1,43 @@
+[  4%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/event.c.o
+[  9%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/thread.c.o
+[ 13%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/cio.c.o
+[ 22%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/bio.c.o
+[ 18%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/dwt.c.o
+[ 31%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/invert.c.o
+[ 31%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/image.c.o
+[ 40%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/jp2.c.o
+[ 40%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/j2k.c.o
+[ 45%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/mct.c.o
+[ 50%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/mqc.c.o
+[ 59%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/t1.c.o
+[ 59%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/openjpeg.c.o
+[ 63%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/pi.c.o
+[ 68%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/opj_clock.c.o
+[ 72%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/t2.c.o
+[ 77%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/tcd.c.o
+[ 81%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/tgt.c.o
+/workspace/target/openjpeg-v2.3.0/src/lib/openjp2/j2k.c:6924:29: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            if (temp_size > INT_MAX) {
+                          ~ ^~~~~~~
+/usr/lib/llvm-14/lib/clang/14.0.0/include/limits.h:46:19: note: expanded from macro 'INT_MAX'
+#define INT_MAX   __INT_MAX__
+                  ^~~~~~~~~~~
+<built-in>:45:21: note: expanded from here
+#define __INT_MAX__ 2147483647
+                    ^~~~~~~~~~
+/workspace/target/openjpeg-v2.3.0/src/lib/openjp2/tcd.c:2227:35: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+                    if (l_value > INT_MAX) {
+                                ~ ^~~~~~~
+/usr/lib/llvm-14/lib/clang/14.0.0/include/limits.h:46:19: note: expanded from macro 'INT_MAX'
+#define INT_MAX   __INT_MAX__
+                  ^~~~~~~~~~~
+<built-in>:45:21: note: expanded from here
+#define __INT_MAX__ 2147483647
+                    ^~~~~~~~~~
+[ 86%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/function_list.c.o
+[ 90%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/opj_malloc.c.o
+[ 95%] Building C object src/lib/openjp2/CMakeFiles/openjp2_static.dir/sparse_array.c.o
+1 warning generated.
+1 warning generated.
+[100%] Linking C static library ../../../bin/libopenjp2.a
+[100%] Built target openjp2_static

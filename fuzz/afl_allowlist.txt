@@ -1,0 +1,21 @@
+# AFL++ LLVM Allowlist (Directed Instrumentation)
+# Focuses coverage instrumentation on OpenJPEG core modules associated with
+# historical memory-corruption CVEs in v2.3.0 / v2.3.1:
+#   - t1.c  : CVE-2020-6851, CVE-2020-8112 (Heap Buffer Overflow in opj_t1_clbl_decode_processor)
+#   - t2.c  : CVE-2020-27842, CVE-2020-27843 (OOB Read/Write in Tier-2 packet decoding)
+#   - pi.c  : CVE-2020-27841, CVE-2020-27845, CVE-2018-20846 (Integer/Heap Overflow in packet iterator)
+#   - j2k.c : CVE-2020-6851 (opj_j2k_update_image_dimensions), codestream parser
+#   - jp2.c : JP2 box parser & color/palette handling
+#   - tcd.c : Tile-component decoder & buffer sizing
+#   - mct.c : CVE-2020-27814 (Heap Buffer Overflow in opj_mct_decode)
+#   - dwt.c : Discrete Wavelet Transform memory access
+
+src:*/src/lib/openjp2/t1.c
+src:*/src/lib/openjp2/t2.c
+src:*/src/lib/openjp2/pi.c
+src:*/src/lib/openjp2/j2k.c
+src:*/src/lib/openjp2/jp2.c
+src:*/src/lib/openjp2/tcd.c
+src:*/src/lib/openjp2/mct.c
+src:*/src/lib/openjp2/dwt.c
+src:*/fuzz/directed_harness.c

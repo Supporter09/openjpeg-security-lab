@@ -1,0 +1,101 @@
+[1;92m[+] [0mLoaded environment variable AFL_SKIP_CPUFREQ with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_NO_AFFINITY with value 1[0m
+[1;92m[+] [0mLoaded environment variable AFL_NO_UI with value 1[0m
+[0;36mafl-fuzz++4.00c[0m based on afl by Michal Zalewski and a large online community
+[1;92m[+] [0mafl++ is maintained by Marc "van Hauser" Heuse, Heiko "hexcoder" Eißfeldt, Andrea Fioraldi and Dominik Maier[0m
+[1;92m[+] [0mafl++ is open source, get it at https://github.com/AFLplusplus/AFLplusplus[0m
+[1;92m[+] [0mNOTE: This is v3.x which changes defaults and behaviours - see README.md[0m
+[1;92m[+] [0mLoaded environment variable ASAN_OPTIONS with value abort_on_error=1:symbolize=0:detect_leaks=0:allocator_may_return_null=1[0m
+[1;92m[+] [0mNo -M/-S set, autoconfiguring for "-S default"[0m
+[1;94m[*] [0mGetting to work...[0m
+[1;92m[+] [0mUsing exponential power schedule (FAST)[0m
+[1;92m[+] [0mEnabled testcache with 50 MB[0m
+[1;94m[*] [0mChecking core_pattern...[0m
+[1;92m[+] [0mDisabling the UI because AFL_NO_UI is set.[0m
+[1;92m[+] [0mYou have 16 CPU cores and 4 runnable tasks (utilization: 25%).[0m
+[1;92m[+] [0mTry parallel jobs - see docs/parallel_fuzzing.md.[0m
+[1;94m[*] [0mSetting up output directories...[0m
+[1;93m[!] [1;97mWARNING: [0mNot binding to a CPU core (AFL_NO_AFFINITY set).[0m
+[1;94m[*] [0mScanning '/workspace/corpus/directed_seeds'...[0m
+[1;92m[+] [0mLoaded a total of 6 seeds.[0m
+[1;94m[*] [0mCreating hard links for all input files...[0m
+[1;94m[*] [0mValidating target binary...[0m
+[1;92m[+] [0m[1;95mPersistent mode binary detected.[0m
+[1;92m[+] [0m[1;95mDeferred forkserver binary detected.[0m
+[1;94m[*] [0mSpinning up the fork server...[0m
+[1;92m[+] [0mAll right - fork server is up.[0m
+[1;94m[*] [0mUsing SHARED MEMORY FUZZING feature.[0m
+[1;94m[*] [0mTarget map size: 9170[0m
+[1;94m[*] [0mNo auto-generated dictionary tokens to reuse.[0m
+[1;94m[*] [0mLoading extra dictionary from '/workspace/corpus/jp2.dict' (level 0)...[0m
+[1;94m[*] [0mLoaded 38 extra tokens, size range 2 B to 4 B.[0m
+[1;92m[+] [0mLoaded a total of 38 extras.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000000,time:0,execs:0,orig:file9.jp2'...[0m
+[1;93m[!] [1;97mWARNING: [0minstability detected during calibration[0m
+[1;90m    len = 300208, map size = 2007, exec speed = 13875 us
+[0m[1;93m[!] [1;97mWARNING: [0mInstrumentation output varies across runs.[0m
+[1;94m[*] [0mAttempting dry run with 'id:000001,time:0,execs:0,orig:file8.jp2'...[0m
+[1;90m    len = 150619, map size = 2060, exec speed = 6239 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000002,time:0,execs:0,orig:file6.jp2'...[0m
+[1;90m    len = 394542, map size = 1317, exec speed = 3683 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000003,time:0,execs:0,orig:file4.jp2'...[0m
+[1;90m    len = 220443, map size = 1960, exec speed = 14144 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000004,time:0,execs:0,orig:file3.jp2'...[0m
+[1;90m    len = 242213, map size = 2163, exec speed = 20316 us
+[0m[1;94m[*] [0mAttempting dry run with 'id:000005,time:0,execs:0,orig:file2.jp2'...[0m
+[1;90m    len = 452004, map size = 1398, exec speed = 8810 us
+[0m[1;92m[+] [0mAll test cases processed.[0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mThe target binary is pretty slow! See docs/perf_tips.md.[0m
+[1;93m[!] [1;97mWARNING: [0m[1;91mSome test cases are huge (441 kB) - see docs/perf_tips.md![0m
+[1;92m[+] [0mHere are some useful stats:
+
+[1;90m    Test case count : [0m6 favored, 1 variable, 0 ignored, 6 total
+[1;90m       Bitmap range : [0m1317 to 2163 bits (average: 1817.50 bits)
+[1;90m        Exec timing : [0m3683 to 20.3k us (average: 11.7k us)
+[0m
+[1;94m[*] [0mNo -t option specified, so I'll use an exec timeout of 40 ms.[0m
+[1;92m[+] [0mAll set and ready to roll![0m
+[1;94m[*] [0mEntering queue cycle 1.[0m
+[1;94m[*] [0mFuzzing test case #1 (6 total, 0 crashes saved, perf_score=100, exec_us=6239, hits=0, map=2060, ascii=0)...[0m
+[1;93m[!] [1;97mWARNING: [0minstability detected during calibration[0m
+[1;94m[*] [0mFuzzing test case #1363 (1367 total, 0 crashes saved, perf_score=75, exec_us=261, hits=1, map=124, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1350 (1368 total, 0 crashes saved, perf_score=300, exec_us=832, hits=1, map=1439, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1438 (1453 total, 0 crashes saved, perf_score=75, exec_us=381, hits=1, map=481, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1245 (1543 total, 0 crashes saved, perf_score=75, exec_us=180, hits=2, map=238, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #866 (1545 total, 0 crashes saved, perf_score=75, exec_us=141, hits=17, map=58, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1538 (1545 total, 0 crashes saved, perf_score=150, exec_us=282, hits=1, map=246, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1543 (1555 total, 0 crashes saved, perf_score=75, exec_us=176, hits=24, map=237, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #993 (1555 total, 0 crashes saved, perf_score=75, exec_us=157, hits=2, map=132, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1256 (1555 total, 0 crashes saved, perf_score=225, exec_us=505, hits=1, map=989, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1556 (1583 total, 0 crashes saved, perf_score=150, exec_us=268, hits=1, map=723, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1584 (1592 total, 0 crashes saved, perf_score=300, exec_us=291, hits=48, map=615, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1569 (1597 total, 0 crashes saved, perf_score=225, exec_us=387, hits=72, map=970, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1596 (1602 total, 0 crashes saved, perf_score=300, exec_us=301, hits=95, map=722, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1404 (1602 total, 0 crashes saved, perf_score=300, exec_us=810, hits=1, map=1449, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1603 (1607 total, 0 crashes saved, perf_score=600, exec_us=399, hits=94, map=1336, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #255 (1634 total, 0 crashes saved, perf_score=75, exec_us=192, hits=22, map=59, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1544 (1634 total, 0 crashes saved, perf_score=75, exec_us=176, hits=36, map=194, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1449 (1634 total, 0 crashes saved, perf_score=300, exec_us=736, hits=1, map=1345, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1093 (1654 total, 0 crashes saved, perf_score=75, exec_us=171, hits=3, map=158, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1615 (1654 total, 0 crashes saved, perf_score=600, exec_us=377, hits=1, map=1342, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1303 (1675 total, 0 crashes saved, perf_score=75, exec_us=251, hits=4, map=102, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1612 (1675 total, 0 crashes saved, perf_score=600, exec_us=378, hits=1, map=1381, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #390 (1704 total, 0 crashes saved, perf_score=300, exec_us=767, hits=1, map=1825, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1689 (1705 total, 0 crashes saved, perf_score=600, exec_us=391, hits=1, map=1373, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1623 (1782 total, 0 crashes saved, perf_score=150, exec_us=144, hits=1, map=92, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #878 (1784 total, 0 crashes saved, perf_score=75, exec_us=168, hits=1, map=78, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1782 (1784 total, 0 crashes saved, perf_score=150, exec_us=153, hits=5, map=241, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1785 (1786 total, 0 crashes saved, perf_score=150, exec_us=195, hits=4, map=243, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1469 (1788 total, 0 crashes saved, perf_score=150, exec_us=338, hits=33, map=481, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1735 (1797 total, 0 crashes saved, perf_score=600, exec_us=449, hits=1, map=1484, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1547 (1840 total, 0 crashes saved, perf_score=150, exec_us=400, hits=8, map=489, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1801 (1841 total, 0 crashes saved, perf_score=900, exec_us=324, hits=1, map=1393, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1652 (1879 total, 0 crashes saved, perf_score=600, exec_us=357, hits=91, map=1331, ascii=0)...[0m
+[1;94m[*] [0mFuzzing test case #1667 (1881 total, 0 crashes saved, perf_score=600, exec_us=322, hits=1, map=1350, ascii=0)...[0m
+[?25h[1;91m
+
++++ Testing aborted by user +++
+[0m[1;94m[*] [0mStatistics: 1884 new corpus items found, 41.52% coverage achieved, 0 crashes saved, 0 timeouts saved, total runtime 0 days, 0 hrs, 4 min, 59 sec[0m
+[1;92m[+] [0mWe're done here. Have a nice day!
+[0m
